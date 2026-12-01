@@ -1,6 +1,134 @@
 {
-  "generatedAt": "2026-12-01T03:59:37.294Z",
+  "generatedAt": "2026-12-01T22:15:07.625Z",
   "classique": [
+    {
+      "id": "4298db15-623a-81f7-824d-c46b7f365333",
+      "identifiant": "INA-1134",
+      "titre": "Message d'erreur sur l'envoi de mails depuis les extractions clients & séjours",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-01T14:00:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<div>Un message d'erreur apparaît lorsque :&nbsp;</div><div><br></div><div>1. S'assurer d'avoir une base de données assez volumineuse (dans mon exemple 7000 séjours sur la saison 2026).</div><div>2. S'assurer également d'avoir certaines fiches clients ayant beaucoup de séjours sur la même fiche client // Dans leur cas, voici les deux fiches clients qui ont le + de séjours :&nbsp;</div><div><i>ECG PARTNERS\t179</i></div><div><i>ANDSA\t63</i></div><div>3. Se rendre dans le menu Séjours &gt; Extractions/clients séjours</div><div>4. Lancer une extract de tous les séjours de toute la saison à l'aide de la loupe bleue.</div><div>5. Lorsque la fenêtre extra_result s'affiche, aller dans l'onglet \"Emails\" et cocher la case :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/b583a6562e604067bc7692b24d5bd02d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>NAXI affiche alors le message d'erreur ci dessous :</div><div><br></div><div>2026-12-01 14:43:23. Fonction : Global exception</div><div>2026-12-01 14:43:23. Paramètre 1 : Appel WL :</div><div>Traitement de 'Procédure locale PL_Supprime_Doublon_Client' (extra_result.PROCEDURE.PL_Supprime_Doublon_Client)</div><div><br></div><div>Que s'est-il passé ?</div><div>Votre code a provoqué un dépassement de la pile d'exécution.</div><div><br></div><div>Code erreur : 1058</div><div>Niveau : erreur fatale</div><div><br></div><div>Module : wd260vm.dll (01F260101d - 26.0.480.22)</div><div><br></div><div>Informations de débogage :</div><div>vm.cpp, 1260</div><div>WLanguage stack overflow</div><div>Informations supplémentaires :</div><div>EIT_PILEWL :</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client)</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>...</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>A chaque modification de INT_REGROUPER_MAILS (extra_result.INT_REGROUPER_MAILS), ligne 3</div><div>Procédure locale pl_BTN_Valid_HF (extract_cli_sej.PROCEDURE.pl_BTN_Valid_HF), ligne 879</div><div>Clic sur BT_VALID (extract_cli_sej.BT_VALID), ligne 4</div><div>EIT_DATEHEURE : 01/12/2026 14:43:23</div><div>EIT_TYPE_WDFILE : &lt;2&gt;</div><div>EIT_IDCODE : &lt;458752&gt;</div><div>2026-12-01 14:43:23. Paramètre 2 :&nbsp;</div><div>--------------------------------------</div><div><br></div><div>Je ne reproduis pas sur ma démo en HF avec une fiche client ayant 90 séjours / 350 séjours sur ma saison 2026<br>Mais je ne reproduis pas par manque de volumétrie :(&nbsp;</div><div><br></div><div>Je reproduis par contre sur le serveur des Méditerranées qui ont une volumétrie similaire. Les Méditerranées sont en SQL / Le Roussillonnais&nbsp; en HF (sur la save récupérée)</div><div><br></div><div><b>La base récupérée est disponible sur : /BaseClientBug/Angelique/roussillonais</b></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Message-d-erreur-sur-l-envoi-de-mails-depuis-les-extractions-clients-s-jours-4298db15623a81f7824dc46b7f365333"
+    },
+    {
+      "id": "4298db15-623a-81be-bcad-cbc578eb9885",
+      "identifiant": "INA-1133",
+      "titre": "Gestion des opérateurs : Impossible de bloquer l'accès aux fonctions spécifiques",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-01T11:04:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Le groupe Campasun souhaite que ses salariés n'aient pas accès aux Etats comptables centralisés depuis les fonctions spécifiques.<div><br></div><div>1. Se rendre dans le menu Paramètres &gt; Gestion des opérateurs&nbsp;</div><div>2. Choisir l'opérateur sur lequel on souhaite interdire l'accès et double cliquer dessus pour accéder au paramétrage</div><div>3. Si l'on clique sur le Menu Modules, dans les options, on peut cocher \"Fonctions spécifiques\" pour interdire l'accès.</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/c1ead5d0eb4443c6a896c60688fa1cc1\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div>4. Si on se connecte ensuite sur l'opérateur en question, l'accès au menu Fonctions spécifiques &gt; Etats comptables centralisés est toujours accessible</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/17160dd44b1047a694ae0e8988c30bf0\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b>Reproduit sur base de données de Ciela en 19-05 SQL&nbsp;</b></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Gestion-des-op-rateurs-Impossible-de-bloquer-l-acc-s-aux-fonctions-sp-cifiques-4298db15623a81bebcadcbc578eb9885"
+    },
+    {
+      "id": "4298db15-623a-81f6-93c2-f62997b86ac0",
+      "identifiant": "INA-1132",
+      "titre": "Erreur de syntaxe sur message alerte sur les plannings supérieurs à 13 mois",
+      "classification": "BUG D'USAGE",
+      "statut": null,
+      "priorisation": "Pas urgente",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-01T10:37:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Le message affiché sur la création d'un nouvel exercice n'est pas correct :&nbsp;<div><br></div><div>1. Se rendre dans le menu Administration &gt; Création d'un nouvel Exercice</div><div>2. Saisir un exercice à plus de 13 mois, dans mon exemple 15/10/2027 au 31/12/2028&nbsp;</div><div>3. NAXI affiche alors un message comportant une erreur de syntaxe :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6a1d569ece5d442ea0ffec4a2cab1523\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br><br>Il faut modifier par : <b>Les dates de l'exercice doivent correspondre à une durée supérieure à 12 mois et inférieure à 13 mois</b>.</div><div><br></div><div>J'ai également fait un test sur les paramétrage exercice, le message est également incorrect puisqu'on affiche : Dates plannings supérieures à 13 mois alors que c'est les dates exercice ! Donc à voir pour mettre le même message des deux côtés, ce qui serait plus cohérent.<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/252d7889c5a64c37b31673689b5d9e60\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b>Reproduit sur démo Angélique en 19-05 HF</b></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Erreur-de-syntaxe-sur-message-alerte-sur-les-plannings-sup-rieurs-13-mois-4298db15623a81f693c2f62997b86ac0"
+    },
+    {
+      "id": "4298db15-623a-8193-b684-cf9de0d178c3",
+      "identifiant": "INA-1131",
+      "titre": "Message d'erreur à l'impression du détail  sur l'encours V2",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-01T08:49:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Un message d'erreur apparaît lorsque :&nbsp;<div><br></div><div>1. Se rendre dans le menu Gestion &gt; Encours</div><div>2. Lancer la recherche pour afficher les données</div><div>3. Double cliquer sur la ligne Compteurs ou Ventes réception par exemple pour afficher le détail</div><div>4. Cliquer sur la première imprimante</div><div>5. NAXI affiche alors l'erreur suivante :&nbsp;</div><div><br></div><div><i>Le mécanisme de sécurité du WLangage a détecté une erreur dans l'application EVOCAMP.&nbsp;</i></div><div><i>Contactez le fournisseur de l'application EVOCAMP.</i></div><div><i><br></i></div><div><i>L'élément 'encours_details_V2' n'a pas été trouvé.</i></div><div><i><br></i></div><div><i>Pile des appels :</i></div><div><i>Clic sur b_imprime (encours_details_V2.b_imprime), ligne 2</i></div><div><i>Clic sur BT_DETAIL (encoursV2.BT_DETAIL), ligne 83</i></div><div><i><br></i></div><div><i>Date : 01/12/2026 09:52:52</i></div><div><i>Projet : EVOCAMP (14.1.548.16)</i></div><div><i><br></i></div><div><i>Informations supplémentaires :</i></div><div><i>Code erreur : 1025</i></div><div><i>Module : wd260vm.dll (01F260101d - 26.0.480.22)</i></div><div><i><br></i></div><div><i>Informations de débogage :</i></div><div><i>Chargement de la partie execution d'un objet</i></div><div><i>Nom physique : encours_details_V2</i></div><div><i>Type cherche : 3</i></div><div><i>Fonction (21,0)</i></div><div><i>EIT_TYPE_WDFILE : &lt;2&gt;</i></div><div><i>EIT_IDCODE : &lt;18&gt;</i></div><div><br></div><div><b>Reproduit sur démo HF Angélique en 19-05</b></div><div>Reproduit sur toutes les lignes : compteurs, ventes réceptions, gestion locative...etc.</div><div>Non reproduit si je clique sur les deux autres imprimantes ( \"?\" &amp; \"loupe\")</div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Message-d-erreur-l-impression-du-d-tail-sur-l-encours-V2-4298db15623a8193b684cf9de0d178c3"
+    },
     {
       "id": "4288db15-623a-814f-a643-f3f2932ae29f",
       "identifiant": "INA-1130",
@@ -113,7 +241,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -132,7 +260,7 @@
       "explication": "<img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/4675d9c51ff446b8a55bd26bb80ff101\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/caa573dcda58429b86e48c1038f2a96a\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -249,7 +377,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -268,7 +396,7 @@
       "explication": "Mettre en place le flux de travail sur Gitlab entre les PO, les back et les front",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -561,7 +689,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -580,7 +708,7 @@
       "explication": "Actuellement, il n'y a que les logs d'erreurs sur le projet PaymentSecur. Ce qui empêche de savoir ce qui se passe quand un paiement se passe mal et qu'il n'y a pas de log d'erreur. L'objectif est d'ajouter un peu plus de log d'info pour suivre la transaction.<br><br>Pas de test nécessaire car c'est juste de l'ajout de log qui n'impacte pas le fonctionnement.",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -629,7 +757,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -648,7 +776,7 @@
       "explication": "L'actuelle réservation en ligne est une application historique dont la sécurité ne correspond plus aux standards actuels (versions des langages plus maintenus, failles dangereuses dans le code, etc...). Cette US vise sa mise à niveau de sécurité, sans refonte fonctionnelle du parcours existant.<div><br></div><div><br></div><div><font color=\"#dc2626\"><b>En attente du dev de l'US INA-1114 qui permettra de consulter les logs pour valiser les tests de paiement de cette US</b></font></div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -773,7 +901,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -792,7 +920,7 @@
       "explication": "<div><i><u>Nous avons reçu un mail de Maïlys concernant le CRM (suite aux attaques qu'ils ont subit) </u></i>:&nbsp;</div><div><br></div><div><i>Bonjour Jérôme,</i></div><div><i>&nbsp;</i></div><div><i>Nous allons procéder au renouvellement de tous les mots de passe des utilisateurs webservices, et ajouter en complément lorsque cela est possible une restriction sur une ou plusieurs IP par user WS.</i></div><div><i>&nbsp;</i></div><div><i>Dans cette optique, pourras-tu m’indiquer :</i></div><div><i>Lesquels de ces 3 users sont toujours utilisés :</i></div><div><i>#11 inaxelF &gt; User dédié Flower</i></div><div><i>#17 inaxelM &gt; User dédié Les médit</i></div><div><i>#24 Inaxel3 &gt; User standard, pas de doute sur celui-ci</i></div><div><i>&nbsp;</i></div><div><i>Nous souhaitons mettre en place par ailleurs des IP autorisées, cela n’est possible que si les appels se font uniquement depuis le web. Or pour la fid je pense que les appels sont faits depuis l’établissement directement, mais je vous laisse toutefois confirmer.</i></div><div><i>&nbsp;</i></div><div><i>Le renouvellement des mots de passe devra se faire de manière synchronisée pour éviter une rupture de service.</i></div><div><i>Si ces changements nécessitent un déploiement de version, il est envisageable de créer de nouveaux users le temps que les établissements fassent la mise à jour (quelques jours seulement, les anciens accès seraient supprimés très rapidement dans ce cas).</i></div><div><i>&nbsp;</i></div><div><i>Je te laisse revenir vers moi pour m’indiquer un créneau durant le quel cela serait envisageable pour vous la semaine prochaine (le plus tôt sera clairement le mieux).</i></div><div><i>Si besoin de faire le switch en soirée (avant 22h please) c’est possible pour moi,</i></div><div><br></div><div><br></div><div><u><b>Suite à la réunion du 23.11.2026 (Loic, Jérôme, Angélique, Agathe et Maïlys)</b></u> :&nbsp;</div><div><br></div><div><u><i>Problématique</i></u> : les users et mot de passe (en cryptés) sont présents dans le fichier config.ini de NAXI donc la mise à jour, en si peu de temps, est très compliquée.</div><div><br></div><div><i><u>Il a été convenu</u></i> :&nbsp;</div><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>1. D'envoyer à CTV la liste des méthodes utilisées par NAXI Gestion/NAXIEXPORT/NAXIRESA qui appellent les WS du CRM.</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>2. CTV va développer des users avec une restriction sur les accès (grâce à la liste envoyée précédemment) pour les users qu'on utilise aujourd'hui. Ces users pourront donc être conservés plus longtemps (car accès restrincts).</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>3. CTV va nous créer un nouvel user et mot de passe.&nbsp;</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>4. On va changer le user et le mot de passe sur le web pour tous les envois qui sont faits via l'API du CRM.</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>5. Ensuite, côté NAXI Gestion, on va mettre en place un système de récupération du user et du mot de passe depuis le web, afin de ne plus avoir besoin de faire une version pour changer le config.ini, on pourra les changer directement sur le web (même principe que celui mit en place pour salesAPI).</div></blockquote><div><br></div><div><br></div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -881,7 +1009,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -900,7 +1028,7 @@
       "explication": "Création d'un environnement de production (LB, cluster mks, etc...) pour déployer des services en production chez OVH",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -953,7 +1081,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -972,7 +1100,7 @@
       "explication": "<b>OTA :</b> Pouvoir configurer une d'augmentation de tarif pour les distributeurs pour éviter de dupliquer les tarifs de base dans NAXI<div><ul><li>Mise en place en méthode dynamique, similaire au fonctionnement FLEX =&gt; Envoyer l’information de l’augmentation brute dans un champ au postbooking, plutôt que le détail du calcul, à l’instar du Flex</li><li>Ajout dans le commentaire du montant de la différence tarifaire.&nbsp;</li><li>Ce message devra être toujours visible, y compris en cas d’erreur.&nbsp;</li><li>Envoi du commentaire à CTV dès que possible dans le planning de dev CTV.</li></ul></div><div><br></div><div>Dans Naxi, une catégorie d’hébergement a un tarif de base. Lorsqu’une réservation passe par un Tour Opérateur (TO), les campings dupliquent aujourd’hui la catégorie en augmentant son tarif, afin d’absorber la commission du TO. Cette pratique est lourde à maintenir et source d’erreurs.</div><div><br></div><div>L’objectif est de gérer cette disparité tarifaire de façon native : le WEB transmet l’augmentation appliquée, et Naxi recalcule le prix du séjour en conséquence. Le fonctionnement est identique à celui déjà en place pour CTV lorsque la réservation provient d’un TO, et s’appuie sur le même mécanisme que le tarif flex, sans pour autant créer de tarif flex.</div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -1005,7 +1133,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<br><div><br></div><div>Certains validateurs affichent les règles BR-FXEXT-Z-* à titre informatif (Warning)</div><div>Le préfixe FXEXT indique une règle spécifique au profil Factur-X Extended (urn:factur-x.eu:1p0:extended). Dès qu'une facture utilise le code TVA Z (Zero Rated / taux zéro), certains moteurs de validation remontent un avertissement pour signaler l'usage de ce code particulier et rappeler la règle de contrôle associée.</div><div><br></div><div>En France, le code Z est rarement approprié pour une taxe de séjour</div><div><br></div><div>Le code Z signifie « soumise à la TVA au taux de 0 % » (cas très spécifiques comme les exportations ou livraisons intracommunautaires exonérées ouvrant droit à déduction).</div><div><br></div><div>Une taxe de séjour collectée pour le compte d'une commune est généralement hors champ de la TVA (code O – Not subject to VAT) ou exonérée (code E), et non taxée à 0 % (Z).</div><div><br></div><div>De plus, dans votre XML, le motif est rédigé en allemand (« nach dem Nullsatz zu versteuernde Waren »), ce qui est typique d'un paramétrage par défaut d'une bibliothèque Factur-X (comme Mustangproject) lorsqu'on choisit la catégorie Z.</div><div><br></div><div><b>Que faire selon le statut dans votre validateur ?</b></div><div>Si c'est un simple avertissement (WARNING / INFO) : la facture est techniquement conforme sur le plan arithmétique (2.80 = 2.80) et ne sera pas rejetée pour ce calcul.</div><div><br></div><div>Si vous souhaitez supprimer l'avertissement et être fiscalement propre (en France) :</div><div><br></div><div><br></div><div><br></div><div><b>Attention :</b> si vous passez la ligne 6 en code O (Not subject to VAT), la norme EN 16931 impose que toute la facture soit en code O (on ne peut pas mélanger S et O sur une même facture). Si vous devez garder des lignes à 10 % (S) sur la même facture, le code E (Exempt from tax — exonéré de TVA, avec un motif d'exonération en français) est généralement utilisé à la place de Z pour éviter l'usage du taux zéro Z et son libellé allemand par défaut.</div>",
+      "explication": "<div>Certains validateurs affichent les règles BR-FXEXT-Z-* à titre informatif (Warning)</div><div>Le préfixe FXEXT indique une règle spécifique au profil Factur-X Extended (urn:factur-x.eu:1p0:extended). Dès qu'une facture utilise le code TVA Z (Zero Rated / taux zéro), certains moteurs de validation remontent un avertissement pour signaler l'usage de ce code particulier et rappeler la règle de contrôle associée.</div><div><br></div><div>En France, le code Z est rarement approprié pour une taxe de séjour</div><div><br></div><div>Le code Z signifie « soumise à la TVA au taux de 0 % » (cas très spécifiques comme les exportations ou livraisons intracommunautaires exonérées ouvrant droit à déduction).</div><div><br></div><div>Une taxe de séjour collectée pour le compte d'une commune est généralement hors champ de la TVA (code O – Not subject to VAT) ou exonérée (code E), et non taxée à 0 % (Z).</div><div><br></div><div>De plus, dans votre XML, le motif est rédigé en allemand (« nach dem Nullsatz zu versteuernde Waren »), ce qui est typique d'un paramétrage par défaut d'une bibliothèque Factur-X (comme Mustangproject) lorsqu'on choisit la catégorie Z.</div><div><br></div><div><b>Que faire selon le statut dans votre validateur ?</b></div><div>Si c'est un simple avertissement (WARNING / INFO) : la facture est techniquement conforme sur le plan arithmétique (2.80 = 2.80) et ne sera pas rejetée pour ce calcul.</div><div><br></div><div>Si vous souhaitez supprimer l'avertissement et être fiscalement propre (en France) :</div><div><br></div><div><br></div><div><br></div><div><b>Attention :</b> si vous passez la ligne 6 en code O (Not subject to VAT), la norme EN 16931 impose que toute la facture soit en code O (on ne peut pas mélanger S et O sur une même facture). Si vous devez garder des lignes à 10 % (S) sur la même facture, le code E (Exempt from tax — exonéré de TVA, avec un motif d'exonération en français) est généralement utilisé à la place de Z pour éviter l'usage du taux zéro Z et son libellé allemand par défaut.</div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -1097,7 +1225,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -1116,7 +1244,7 @@
       "explication": "Suite à la publication d'une faille critique sur Java, faire un upgrade de l'image de preprod de Tomcat9",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -1309,7 +1437,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -1328,7 +1456,7 @@
       "explication": "Suite au scan ASV, CNPP nous fait remonter des failles critiques sur RabbitMQ",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -1597,7 +1725,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -1616,7 +1744,7 @@
       "explication": "<div>Un client nous a signalé que certains de ces clients réalisent plusieurs fois un paiement ce qui l'oblige à les rembourser ensuite car :&nbsp;<br><br>1. Le client va sur son espace client</div><div>2. Il paie son acompte ou solde sur Payline</div><div>3. Le paiement est bien validé sur Payline</div><div>4. Sauf que le client, lui est redirigé vers l'espace client avec une erreur 500 comme ci dessous</div><div>5. Le client pense donc que le paiement a échoué et donc il refait son paiement générant un doublon</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/fa01a9b8059d4192bbff51633f3f5b27\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b><u>Après analyse</u></b>, j'ai isolé un cas précis pour faciliter les recherches :&nbsp;</div><div><br></div><div>Cas constaté sur le camping LES COUDOULETS (codsoc = coudoulets) :&nbsp;<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/0d306c42587243acb15f78fe6a1dd90c\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Le client a fait une première tentative de paiement à 11h34 le 13/11/2026.<br><br>Côté Payline, j'ai bien le dowebpayment :&nbsp;<br><b><u><i>Requête</i></u></b></div><div>&lt;ns1:doWebPaymentRequest xmlns:SOAP-ENV=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://impl.ws.payline.experian.com\" xmlns:ns2=\"http://obj.ws.payline.experian.com\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"&gt;</div><div>&nbsp; &lt;ns1:version&gt;28&lt;/ns1:version&gt;</div><div>&nbsp; &lt;ns1:payment&gt;</div><div>&nbsp; &nbsp; &lt;ns2:amount&gt;33275&lt;/ns2:amount&gt;</div><div>&nbsp; &nbsp; &lt;ns2:currency&gt;978&lt;/ns2:currency&gt;</div><div>&nbsp; &nbsp; &lt;ns2:action&gt;100&lt;/ns2:action&gt;</div><div>&nbsp; &nbsp; &lt;ns2:mode&gt;CPT&lt;/ns2:mode&gt;</div><div>&nbsp; &nbsp; &lt;ns2:contractNumber&gt;3341395&lt;/ns2:contractNumber&gt;</div><div>&nbsp; &nbsp; &lt;ns2:differedActionDate xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:method xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;/ns1:payment&gt;</div><div>&nbsp; &lt;ns1:returnURL&gt;https://api.inaxel.com/services/payment/payline/return/cb959b12d18d7f44fb240ebf83ecb1ec&lt;/ns1:returnURL&gt;</div><div>&nbsp; &lt;ns1:cancelURL&gt;https://api.inaxel.com/services/payment/payline/cancel/cb959b12d18d7f44fb240ebf83ecb1ec&lt;/ns1:cancelURL&gt;</div><div>&nbsp; &lt;ns1:order&gt;</div><div>&nbsp; &nbsp; &lt;ns2:ref&gt;1229583887&lt;/ns2:ref&gt;</div><div>&nbsp; &nbsp; &lt;ns2:origin xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:country xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:taxes xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:amount&gt;33275&lt;/ns2:amount&gt;</div><div>&nbsp; &nbsp; &lt;ns2:currency&gt;978&lt;/ns2:currency&gt;</div><div>&nbsp; &nbsp; &lt;ns2:date&gt;13/11/2026 11:33&lt;/ns2:date&gt;</div><div>&nbsp; &nbsp; &lt;ns2:details/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:deliveryTime xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:deliveryMode xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:deliveryExpectedDate xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:deliveryExpectedDelay xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;/ns1:order&gt;</div><div>&nbsp; &lt;ns1:notificationURL&gt;https://api.inaxel.com/services/payment/payline/notify/cb959b12d18d7f44fb240ebf83ecb1ec&lt;/ns1:notificationURL&gt;</div><div>&nbsp; &lt;ns1:selectedContractList&gt;</div><div>&nbsp; &nbsp; &lt;ns2:selectedContract&gt;3341395&lt;/ns2:selectedContract&gt;</div><div>&nbsp; &lt;/ns1:selectedContractList&gt;</div><div>&nbsp; &lt;ns1:secondSelectedContractList xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;ns1:privateDataList/&gt;</div><div>&nbsp; &lt;ns1:languageCode&gt;fr&lt;/ns1:languageCode&gt;</div><div>&nbsp; &lt;ns1:customPaymentPageCode xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;ns1:buyer&gt;</div><div>&nbsp; &nbsp; &lt;ns2:title xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:lastName&gt;BREMER&lt;/ns2:lastName&gt;</div><div>&nbsp; &nbsp; &lt;ns2:firstName xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:email xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:shippingAdress&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:title xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:name xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:firstName xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:lastName xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:street1 xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:street2 xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:cityName xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:zipCode xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:country xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:phone xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:state xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:county xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:phoneType xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;/ns2:shippingAdress&gt;</div><div>&nbsp; &nbsp; &lt;ns2:billingAddress&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:title xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:name xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:firstName xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:lastName xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:street1 xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:street2 xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:cityName xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:zipCode xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:country xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:phone xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:state xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:county xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &nbsp; &lt;ns2:phoneType xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;/ns2:billingAddress&gt;</div><div>&nbsp; &nbsp; &lt;ns2:accountCreateDate xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:accountAverageAmount xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:accountOrderCount xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:walletId xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:walletDisplayed xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:walletSecured xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:walletCardInd xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:ip xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:mobilePhone xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:customerId xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:legalStatus xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:legalDocument xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:birthDate xsi:nil=\"true\"/&gt;</div><div>&nbsp; &nbsp; &lt;ns2:fingerprintID xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;/ns1:buyer&gt;</div><div>&nbsp; &lt;ns1:owner xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;ns1:securityMode xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;ns1:recurring xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;ns1:customPaymentTemplateURL xsi:nil=\"true\"/&gt;</div><div>&nbsp; &lt;ns1:contractNumberWalletList xsi:nil=\"true\"/&gt;</div><div>&lt;/ns1:doWebPaymentRequest&gt;</div><div><br></div><div>Et la réponse :&nbsp;</div><div><br></div><div>&lt;doWebPaymentResponse xmlns=\"http://impl.ws.payline.experian.com\" xmlns:obj=\"http://obj.ws.payline.experian.com\"&gt;</div><div>&nbsp; &lt;result&gt;</div><div>&nbsp; &nbsp; &lt;obj:code&gt;00000&lt;/obj:code&gt;</div><div>&nbsp; &nbsp; &lt;obj:shortMessage&gt;ACCEPTED&lt;/obj:shortMessage&gt;</div><div>&nbsp; &nbsp; &lt;obj:longMessage&gt;Transaction approved&lt;/obj:longMessage&gt;</div><div>&nbsp; &lt;/result&gt;</div><div>&nbsp; &lt;token&gt;1YhJdcfPPqrOwAYNt2501794566017090&lt;/token&gt;</div><div>&nbsp; &lt;redirectURL&gt;https://webpayment.payline.com/v2/?token=1YhJdcfPPqrOwAYNt2501794566017090&lt;/redirectURL&gt;</div><div>&lt;/doWebPaymentResponse&gt;</div><div><br></div><div>En revanche, nous avons en effet eu une erreur 500 sur les logs apache :&nbsp;<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/5e03d399a8bd42998f2a34a8dc2f25dc\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br><br>En regardant sur le weekend, nous avons eu cette même erreur plus de 30 fois :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6e1df61849c441c6b2d494d0dacfcc36\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -1633,7 +1761,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -1652,7 +1780,7 @@
       "explication": "Bug repéré dans les comparaisons de résultats de calculs de prix effectués avec WS _RESA (windev) de WS_NAXITO.<div><br></div><div>Détail du bug :</div><div><br></div><div>Models/Advanced/Price.php : ligne 1374...                                    for($i = $start_for; $i &lt; $end_for; $i++) {if ($params['company_id'] == \"lignon43\") {  file_put_contents(\"/tmp/price.log\", __LINE__ . \" : \" . $pu . \" : \" . $duration_rate. \" : \" . ($pu / $duration_rate) . \" : \" . round($pu / $duration_rate, $round_decimal) . \" \\n\", FILE_APPEND);}                                        $params['tab_prix_par_nuit'][$i] = round($pu / $duration_rate, $round_decimal);                                        $params['tab_pers_inclus'][$i] = intval($params['tab_nb_pers'][$count_nb_pers]);                                    }...</div><div><br></div><div>Calcul du prix par nuit :</div><div><br></div><div>Numéro de ligne du log : tarif de base : nuitées : prix nuitée brut : prix nuitée arrondi1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64</div><div><br></div><div>==&gt; Le code arrondi en entier le prix par nuit, donc les calculs qui sont effectués sur ces prix sont faussés</div><div><br></div><div>7 * 64 =&gt; 448 * (20/100) = 89.6 ==&gt; FAUX</div><div><br></div><div>7 * 64.285714285714 =&gt; 450 * (20/100) = 90 ==&gt; VRAI ( identique à WS_RESA)<br><br><font color=\"#ea580c\">==&gt;</font> Après avoir fait des tests avec la même config que le camping ayant l'erreur, on s'est aperçu que quand on paramètre la calcul de promo à 2 décimales, on a pas le même montant du tarif de promo à la resa et sur Naxi<br><b>RESA WEB :</b><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6bb05b9f2c1e45b1863603b75ce4a78c\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><b>NAXI :&nbsp;</b><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/7123823c4dcb4f5ab9752e72b95eee72\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -1777,7 +1905,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -1796,7 +1924,7 @@
       "explication": "Actuellement, NAXI reçoit et affiche les mises à jour de statut des factures B2B. Cependant, lorsqu'une facture sort de son cycle de vie normal (cas de rejet ou de refus), le motif explicatif reçu dans le flux n'est pas restitué à l'utilisateur",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -1957,7 +2085,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -1976,7 +2104,7 @@
       "explication": "Suite à l'ETU-19 c'est la solution n°2 qui a été retenue.<div><br></div><div>L'url qui pose problème est :&nbsp;</div><div><br></div><div>http://resa8.inaxel.com/EVORESA_WEB/dataresa/naxipremium/assurances_gritchen.php</div><div><br></div><div>Les 2 principaux problèmes de cette url :&nbsp;</div><div>&nbsp;1 - elle pointe sur le serveur de PREPROD \"resa8\" alors quelle sert pour la PRODUCTION</div><div>&nbsp;2 - elle est hébergée sur un serveur WEBDEV qu'on cherche à supprimer</div><div><br></div><div>SOLUTION :&nbsp;</div><div><br></div><div>&nbsp;- Développer le script \"assurances_gritchen.php\" et l'exposer sur un vrai serveur de PRODUCTION (PartnersApi, par exemple)</div><div>&nbsp; =&gt; le développement est simple car il s'agit juste d'un script de redirection des données par l'intermédiaire d'un objet CURL php.</div><div>&nbsp;- Modifier l'url dans NaxiGestion par quelque chose comme :&nbsp;</div><div>&nbsp; =&gt; POST https://partners-api.inaxel.com/services/partners/gritchen/insurance</div><div><br>Suite aux développements effectués, il faut supprimer l'URL <b>http://resa8.inaxel.com/EVORESA_WEB/dataresa/naxipremium/assurances_gritchen.php</b></div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -2853,7 +2981,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -2872,7 +3000,7 @@
       "explication": "Mettre en place les endpoints et traitements des fiches TO, CE et VACAF. Il s'agit de : renvoyer les séjours des clients et les linéaires de l'organisme avec la part de l'organisme ; calculer les parts selon le paramétrage de l'organisme ; séparer les paiements et factures de l'organisme de ceux du client ; refuser toute modification réservée à un séjour non facturé dès qu'une des deux parts est facturée ; contrôler les droits de l'opérateur.",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -2889,7 +3017,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -2908,7 +3036,7 @@
       "explication": "Développer l'interface des fiches TO, CE et VACAF : liste des séjours des clients et des linéaires avec la part de l'organisme, ouverture d'un séjour dans la fiche de l'organisme (bandeau au nom du client, cases par payeur, actions grisées, paiements et échéancier du client en lecture seule), séjours linéaires et blocage des modifications dès qu'une part est facturée, ainsi que les restrictions selon les droits de l'opérateur.",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -2997,7 +3125,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -3016,7 +3144,7 @@
       "explication": "La suppression des répartitions paiements est très longue lorsque :&nbsp;<div><br></div><div>1. Sur une fiche d'un client, saisir beaucoup de prestations et beaucoup de paiements associés ( dans le cas remonté, il y a 40 paiements au total à \"dé-répartir\")</div><div>2. Se rendre ensuite dans l'onglet \"Compte\" de la fiche client</div><div>3. Cliquer sur un paiement&nbsp;</div><div>4. Cliquer ensuite sur l'icône \"Répartir\"</div><div>5. Cliquer ensuite sur la corbeille pour supprimer toutes les répartitions</div><div><br></div><div><u><b>Résultat </b></u>: NAXI se met en ne répond pas et finit le traitement en 5/6 minutes.</div><div><br></div><div>En analysant le serveur SQL, on voit en effet que la requête n'est pas du tout optimisée :&nbsp;</div><div><br></div><div><i>SELECT `tfcodsoc`,`tfcodexe`,`tfid`,`tfclient`,`tfdate`,`tfmont`,`tfsens`,`tfbanque`,`tfref`,`tftireur`,`tfnumrem`,`tfcompta`,`tfetat`,`tfmodpai`,`tfoper`,`tfdatrem`,`tftype`,`tfheure`,`tfreparti`,`tfanul_oper`,`tfanul_date`,`tfanul_heure`,`tfvirement`,`tfcaution`,`tfvaleurs`,`tfprelev`,`tflibelle`,`tfchequenbr`,`tftpv`,`tfautres`,`tfexpsrv`,`tfposte`,`tflibmodepai`,`tf_cloture`,`tf_cloture_num`,`tf_cloturemens`,`tf_cloturemens_num`,`tf_clotureexe`,`tf_clotureexe_num`,`tfexecompta`,`tfidexecompta` FROM `transfi` WHERE `tfcodsoc`&gt;'ESCALE' OR `tfcodsoc`='ESCALE' AND (`tfcodexe`&gt;'2026' OR `tfcodexe`='2026' AND (`tfclient`&gt;483684 OR `tfclient`=483684 AND (`tfdate`&gt;'2026-07-17' OR `tfdate`='2026-07-17' AND (`tfid`&gt;3967 OR `tfid`=3967 AND (`tfexpsrv`&gt;'0' OR `tfexpsrv`='0' AND (`tfmont`&gt;2 OR `tfmont`=2 AND (`tfsens`&gt;1 OR `tfsens`=1 AND (`tfbanque`&gt;'' OR `tfbanque`='' AND (`tfref`&gt;'' OR `tfref`='' AND (`tftireur`&gt;'CLIENTS DIVERS-BOUTIQUE/EPICER' OR `tftireur`='CLIENTS DIVERS-BOUTIQUE/EPICER' AND (`tfnumrem`&gt;550 OR `tfnumrem`=550 AND (`tfcompta`&gt;11 OR `tfcompta`=11 AND (`tfetat`&gt;0 OR `tfetat`=0 AND (`tfmodpai`&gt;14 OR `tfmodpai`=14 AND (`tfoper`&gt;'CHLOEM' OR `tfoper`='CHLOEM' AND (`tfdatrem`&gt;'2026-07-17' OR `tfdatrem`='2026-07-17' AND (`tftype`&gt;'CL' OR `tftype`='CL' AND (TIME_FORMAT(`tfheure`,'%H%i%S')&gt;'130247' OR TIME_FORMAT(`tfheure`,'%H%i%S')='130247' AND (`tfreparti`&gt;2 OR `tfreparti`=2 AND (`tfanul_oper`&gt;'' OR `tfanul_oper`='' AND (`tfanul_date` IS NOT NULL OR `tfanul_date` IS NULL AND (TIME_FORMAT(`tfanul_heure`,'%H%i') IS NOT NULL OR TIME_FORMAT(`tfanul_heure`,'%H%i') IS NULL AND (`tfvirement`&gt;0 OR `tfvirement`=0 AND (`tfcaution`&gt;0 OR `tfcaution`=0 AND (`tfvaleurs`&gt;'' OR `tfvaleurs`='' AND (`tfprelev`&gt;0 OR `tfprelev`=0 AND (`tflibelle`&gt;'' OR `tflibelle`='' AND (`tfchequenbr`&gt;'' OR `tfchequenbr`='' AND (`tftpv`&gt;0 OR `tftpv`=0 AND (`tfautres`&gt;'' OR `tfautres`='' AND (`tfposte`&gt;'ODAFLINA-APP-01' OR `tfposte`='ODAFLINA-APP-01' AND (`tflibmodepai`&gt;'CBS' OR `tflibmodepai`='CBS' AND (`tf_cloture`&gt;'1' OR `tf_cloture`='1' AND (`tf_cloture_num`&gt;206 OR `tf_cloture_num`=206 AND (`tf_cloturemens`&gt;'1' OR `tf_cloturemens`='1' AND (`tf_cloturemens_num`&gt;221 OR `tf_cloturemens_num`=221 AND (`tf_clotureexe`&gt;'' OR `tf_clotureexe`='' AND (`tf_clotureexe_num`&gt;0 OR `tf_clotureexe_num`=0 AND (`tfexecompta`&gt;'2026' OR `tfexecompta`='2026' AND `tfidexecompta`&gt;33003967 ))))))))))))))))))))))))))))))))))))))) ORDER BY 1 , 2 , 4 , 5 , 3 , 31 , 6 , 7 , 8 , 9 , 10 , 11 , 12 , 13 , 14 , 15 , 16 , 17 , 18 , 19 , 20 , 21 , 22 , 23 , 24 , 25 , 26 , 27 , 28 , 29 , 30 , 32 , 33 , 34 , 35 , 36 , 37 , 38 , 39 , 40 , 41</i></div><div><i><br></i></div><div>Reproduit sur base de Flower Exploit en 18-37 *- SQL</div><div><br></div><div>❓&nbsp;<b><font color=\"#16a34a\">A voir si on ne peut pas optimiser par ProxySQL avec Ludwig</font></b></div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -4349,7 +4477,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -4368,7 +4496,7 @@
       "explication": "Depuis passage en 18.37, certains campings ne peuvent plus se connecter à Pennylane.<div><br></div><div>Visiblement, les clients étant sous le statut juridique \"Entreprise individuelle\" avait coché la case \"Non asujetti à ces trois mentions\" car ils n'ont pas de capital.</div><div><br></div><div>NAXI n'autorise pas la saisie d'un capital à 0.00e raison pour laquelle cette case avait été cochée à l'époque.</div><div><br></div><div><b><u>Il faudrait donc autoriser la saisie d'un capital à 0.00€ pour ce type d'entreprise car ce ne sont pas des campings municipaux et ils ont besoin de se connecter à Pennylane.</u></b><br><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/cf2e985aa02d41219b9121670306c9b3\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br><br>-&gt; En attendant le correctif, j'ai modifié le capital en base de données pour le forcer à 0.00€ afin que le camping puisse tout de même se brancher à Pennylane<br><br></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -4733,7 +4861,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -4769,7 +4897,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -4841,7 +4969,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -4877,7 +5005,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -4949,7 +5077,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -4985,7 +5113,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5057,7 +5185,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5093,7 +5221,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5165,7 +5293,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5201,7 +5329,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5273,7 +5401,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5309,7 +5437,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5381,7 +5509,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5417,7 +5545,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5489,7 +5617,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5508,7 +5636,7 @@
       "explication": "Développer l'interface de l'onglet « Autres infos » de la vue séjour : dossier du séjour (code de paiement du solde à copier, traitement automatique de la validation), origine du séjour avec la fenêtre « Récapitulatif de la réservation », bloc Inventaire, bloc Contrôle d'accès selon la licence du camping et tableau de l'historique du séjour.",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -5525,7 +5653,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5544,7 +5672,7 @@
       "explication": "Mettre en place les endpoints et traitements nécessaires pour charger les informations complémentaires du séjour (code de paiement du solde, traitement automatique de la validation, origine du séjour et récapitulatif de la réservation en ligne, rendez-vous d'inventaire, accès au contrôle d'accès selon la licence) et pour tenir l'historique du séjour, en enregistrant chaque modification et en exécutant le traitement automatique à la validation.",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -5849,7 +5977,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -5885,7 +6013,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -6277,7 +6405,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -6381,7 +6509,7 @@
       "statut": null,
       "priorisation": "Pas urgente",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -6400,7 +6528,7 @@
       "explication": "<div>Suite à une mise en place de CRM, Solenne m'a indiqué ne pas recevoir les données de la saison 2027.</div><div><br></div><div>Après analyse de la base de données du camping, ce dernier avait configuré après notre mise en place, des gammes sur les catégories d'emplacements :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6b15ad799524422189d94c9584a036c7\" alt=\"capture\" style=\"opacity: 1; max-width: 100%;\"></div><div><br></div><div>Or, lorsque des gammes sont configurées, l'envoi des catégories vers SH est impossible et donc les séjours et les clients ne s'envoient plus :&nbsp;</div><div><br></div><div>Requête envoyée au CRM :&nbsp;<br><br>{</div><div>&nbsp; \"requestName\": \"SetSeasonProducts\",</div><div>&nbsp; \"body\": {</div><div>&nbsp; &nbsp; \"SetSeasonProducts\": {</div><div>&nbsp; &nbsp; &nbsp; \"season\": {</div><div>&nbsp; &nbsp; &nbsp; &nbsp; \"PmsId\": 23,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; \"PmsEstablishmentId\": \"gallouette\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; \"PmsSeasonId\": \"2027\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; \"StartDate\": \"2027-03-26T00:00:00+01:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; \"EndDate\": \"2027-10-31T00:00:00+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; \"Products\": [</div><div><br></div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Reference\": \"MH4\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Name\": \"Mobil Home Vue sur Mer Confort 4 pers 2 chambres\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Year\": 2027,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Quantity\": 1,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"PmsProductId\": \"3\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ShProductId\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"TypeCode\": \"MH\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ModelCode\": \"XX\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"PitchTypeCode\": \"LOC\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ProductRangeCode\": \"05\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LocationCode\": \"\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Surface\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"NbSleepingPlace\": null,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"NbBedRoom\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"WithSanitary\": null,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"WithTerrace\": true,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"StartDateTariff\": \"2027-03-26T10:53:43+01:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"EndDateTariff\": \"2027-10-31T10:53:43+01:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LastUpdate\": \"2026-10-09T10:53:43+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"IsActive\": true,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LocationDetail\": \"\"</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; },</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Reference\": \"MH4\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Name\": \"Espace Terrasse 2sdb/dim\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Year\": 2027,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Quantity\": 1,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"PmsProductId\": \"39\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ShProductId\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"TypeCode\": \"MH\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ModelCode\": \"XX\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"PitchTypeCode\": \"LOC\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ProductRangeCode\": \"04\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LocationCode\": \"\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Surface\": 33,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"NbSleepingPlace\": null,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"NbBedRoom\": 2,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"WithSanitary\": null,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"WithTerrace\": true,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"StartDateTariff\": \"2027-03-26T10:53:43+01:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"EndDateTariff\": \"2027-10-31T10:53:43+01:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LastUpdate\": \"2026-10-09T10:53:43+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"IsActive\": true,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LocationDetail\": \"\"</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; },</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Reference\": \"XXXXXXXXXXSXTXXXXX\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Name\": \"\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Year\": 2027,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Quantity\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"PmsProductId\": \"-1\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ShProductId\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"TypeCode\": \"AU\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ModelCode\": \"XX\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"PitchTypeCode\": \"NU\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ProductRangeCode\": \"\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LocationCode\": \"\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Surface\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"NbSleepingPlace\": null,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"NbBedRoom\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"WithSanitary\": null,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"WithTerrace\": false,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"StartDateTariff\": \"2026-10-09T10:53:43+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"EndDateTariff\": \"2026-10-09T10:53:43+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LastUpdate\": \"2026-10-09T10:53:43+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"IsActive\": true,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LocationDetail\": \"\"</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; },</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Reference\": \"XXXXXXXXXXSXTXXXXX\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Name\": \"\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Year\": 2027,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Quantity\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"PmsProductId\": \"-2\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ShProductId\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"TypeCode\": \"AU\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ModelCode\": \"XX\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"PitchTypeCode\": \"LOC\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"ProductRangeCode\": \"\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LocationCode\": \"\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"Surface\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"NbSleepingPlace\": null,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"NbBedRoom\": 0,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"WithSanitary\": null,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"WithTerrace\": false,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"StartDateTariff\": \"2026-10-09T10:53:43+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"EndDateTariff\": \"2026-10-09T10:53:43+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LastUpdate\": \"2026-10-09T10:53:43+02:00\",</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"IsActive\": true,</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \"LocationDetail\": \"\"</div><div>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</div><div>&nbsp; &nbsp; &nbsp; &nbsp; ]</div><div>&nbsp; &nbsp; &nbsp; }</div><div>&nbsp; &nbsp; }</div><div>&nbsp; },</div><div>&nbsp; \"headers\": null</div><div>}</div><div><br></div><div><u><b>Réponse à la requête :&nbsp;</b></u></div><div><br></div><div>{</div><div>&nbsp; \"message\": \"SetSeasonProducts: Product range code '05' does not exists for product [3] Mobil Home Vue sur Mer Confort 4 pers 2 chambres. Please use the web service GetProductRange to get available codes. ---&gt; SetSeasonProducts: Product range code '05' does not exists for product [3] Mobil Home Vue sur Mer Confort 4 pers 2 chambres. Please use the web service GetProductRange to get available codes.\",</div><div>&nbsp; \"code\": \"CrmException\"</div><div>}</div><div><br></div><div>Vu avec Mailys / En effet, si les gammes ne sont pas crées côté SH cela génère cette erreur.</div><div>Le soucis c'est que les gammes ne sont pas aussi facilement paramétrable côté SH.</div><div>Actuellement, chez SH il existe que un Getproductrange / Il faudrait donc que SH créer un SetProductRange pour qu'ensuite, ce qui est crée dans NAXI soit envoyé à SH et que cela ne bloque plus l'envoi des séjours vers le CRM</div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -6597,7 +6725,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -6616,7 +6744,7 @@
       "explication": "<i>Suite à l'ETU-19 c'est la solution n°2 qui a été retenue.</i><div><br></div><div>L'url qui pose problème est :&nbsp;</div><div><br></div><div><b>http://resa8.inaxel.com/EVORESA_WEB/dataresa/naxipremium/assurances_gritchen.php</b></div><div><br></div><div><b>Les 2 principaux problèmes de cette url :&nbsp;</b></div><div>&nbsp;1 - elle pointe sur le serveur de PREPROD \"resa8\" alors quelle sert pour la PRODUCTION</div><div>&nbsp;2 - elle est hébergée sur un serveur WEBDEV qu'on cherche à supprimer</div><div><br></div><div>SOLUTION :&nbsp;</div><div><br></div><div>&nbsp;- Développer le script \"assurances_gritchen.php\" et l'exposer sur un vrai serveur de PRODUCTION (PartnersApi, par exemple)</div><div>&nbsp; =&gt; le développement est simple car il s'agit juste d'un script de redirection des données par l'intermédiaire d'un objet CURL php.</div><div>&nbsp;- Modifier l'url dans NaxiGestion par quelque chose comme :&nbsp;</div><div>&nbsp; =&gt; POST https://partners-api.inaxel.com/services/partners/gritchen/insurance</div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -6633,7 +6761,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -6652,7 +6780,7 @@
       "explication": "<i>Suite à l'ETU-19 c'est la solution n°2 qui a été retenue.</i><br><br>L'url qui pose problème est :&nbsp;<div><br></div><div><b>http://resa8.inaxel.com/EVORESA_WEB/dataresa/naxipremium/assurances_gritchen.php</b></div><div><b><br></b></div><div><b>Les 2 principaux problèmes de cette url :&nbsp;</b></div><div>&nbsp;1 - elle pointe sur le serveur de PREPROD \"resa8\" alors quelle sert pour la PRODUCTION</div><div>&nbsp;2 - elle est hébergée sur un serveur WEBDEV qu'on cherche à supprimer<br><br><b>SOLUTION :&nbsp;</b><br><br>&nbsp;- Développer le script \"assurances_gritchen.php\" et l'exposer sur un vrai serveur de PRODUCTION (PartnersApi, par exemple)<div>&nbsp; =&gt; le développement est simple car il s'agit juste d'un script de redirection des données par l'intermédiaire d'un objet CURL php.</div><div>&nbsp;- Modifier l'url dans NaxiGestion par quelque chose comme :&nbsp;</div><div>&nbsp; =&gt; POST https://partners-api.inaxel.com/services/partners/gritchen/insurance<br><br></div></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -7589,7 +7717,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -7608,7 +7736,7 @@
       "explication": "<div>Gritchen nous a contacté au sujet de plusieurs établissements qui n'envoient pas leur séjours 2027 à l'assureur.</div><div><br></div><div>Après analyse, les clients en question n'ont pas ouvert leur réservation en ligne, et donc la synchronisation ne se fait pas.</div><div><br></div><div>On ne peut pas nous plus lancer une synchronisation manuelle puisque le bouton de synchro est masquée lorsque la résa web est fermée :&nbsp;</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/e3d6e79d8dda4c938b7414b3c2a1fd7d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b><u>Extrait du code </u></b>:&nbsp;</div><div><br></div><div><b>SI Combo4 &gt; 1 _ET_ gp_webouvert ALORS</b></div><div>&nbsp;SI OuiNon(\"Confirmez-vous la re-synchronisation de tous les dossiers d'assurance annulation ?\") ALORS</div><div>&nbsp; HRAZ(SYNCHRO)</div><div>&nbsp; SYNCHRO.sycodsoc\t= Gp_codsoc</div><div>&nbsp; SYNCHRO.sycodexe\t= Gp_codexe</div><div>&nbsp; SYNCHRO.syaction\t= \"M\"</div><div>&nbsp; SELON Combo4</div><div><br></div><div>-&gt; Il faudrait pouvoir envoyer les assurances annulations même si la réservation web est fermée.</div><div><br></div><div><b><u>Complément PO</u></b> :&nbsp;</div><div><br></div><div>Après recherche en 2023, une modification a été faite dans ce sens -&gt; Voir US <b>https://inaxel.atlassian.net/browse/CONNECT-53</b>, ou le changement suivant a été fait :&nbsp;</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/ae43d6336d794a39a3f10f765829e7da\" alt=\"capture\" style=\"opacity: 1; max-width: 100%; width: 82.4443%; height: auto;\"></div><div><br></div><div><br></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -7801,7 +7929,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -7837,7 +7965,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -7856,7 +7984,7 @@
       "explication": "L'intégration des critères clients ne se fait plus correctement lorsque :&nbsp;<div><br></div><div>1. S'assurer d'avoir un répertoire de fichier txt provenant d'Eseason</div><div>2. Sur une entreprise, se rendre dans le menu Administration &gt; Maintenance Inaxel</div><div>3. Choisir la moulinette \"Importer clients &amp; paramètres depuis fichier txt\"</div><div>4. Sur la fenêtre qui s'ouvre sélectionner le répertoire de données à importer</div><div>5. Lancer l'import : ok</div><div>6. Après import, si on regarde la table CLASSCLI, celle ci comporte beaucoup de doublons, et par conséquent des données sont manquantes.</div><div><br></div><div>Le cas a été reproduit sur beaucoup de paramétrages, j'ai pris pour test la base du camping ROBINSON 34 :&nbsp;</div><div>Fichiers disponibles sur H:\\2027\\Robinson - 34\\Récupération Eseason\\Fichiers E-Season</div><div><br></div><div>-&gt; Si on regarde le fichier Eseason, on voit 7 critères :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/530fa3bb00af4c558199a7638a330bed\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Après import dans NAXI, la table CLASSCLI ne mentionne uniquement la classe \"Animateur\" :</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/79f3c7bc7a3446b78354004a40c73d5d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Il manque donc toutes les autres classes.</div><div><br></div><div><b>Reproduit sur démo Angélique en HF 18.35&nbsp;</b></div><div><br></div><div><br></div><div><br></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -8229,7 +8357,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -8265,7 +8393,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -8284,7 +8412,7 @@
       "explication": "Développer le bouton « Traitement automatique » du header : icône, pastille de notification conditionnelle, bulle d'information au survol et ouverture de la version classique dans un nouvel onglet, directement sur la fenêtre des traitements automatiques de l'opérateur connecté.",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -8549,7 +8677,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -8721,7 +8849,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -8793,7 +8921,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -9433,7 +9561,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -9681,7 +9809,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -9717,7 +9845,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -9825,7 +9953,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -9861,7 +9989,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10145,7 +10273,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10181,7 +10309,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10253,7 +10381,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10289,7 +10417,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10325,7 +10453,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10465,7 +10593,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10501,7 +10629,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10681,7 +10809,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10700,7 +10828,7 @@
       "explication": "",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -10717,7 +10845,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -10753,7 +10881,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -11005,7 +11133,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -11149,7 +11277,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -11185,7 +11313,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -11257,7 +11385,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -11293,7 +11421,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -11365,7 +11493,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -11401,7 +11529,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -11581,7 +11709,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -12085,7 +12213,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -12157,7 +12285,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -12193,7 +12321,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -12409,7 +12537,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -12625,7 +12753,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -12733,7 +12861,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -12913,7 +13041,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -14285,7 +14413,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -14319,7 +14447,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -14385,7 +14513,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -14419,7 +14547,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -14811,7 +14939,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -15041,7 +15169,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -15867,7 +15995,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -15901,7 +16029,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -16029,7 +16157,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -16063,7 +16191,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -16129,7 +16257,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -16163,7 +16291,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -16197,7 +16325,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -16493,7 +16621,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -16885,7 +17013,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17317,7 +17445,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17383,7 +17511,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17619,7 +17747,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17653,7 +17781,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17687,7 +17815,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17721,7 +17849,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17755,7 +17883,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17917,7 +18045,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -17951,7 +18079,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -18017,7 +18145,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [],
@@ -18753,7 +18881,7 @@
       "statut": null,
       "priorisation": "Pas urgente",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -18772,7 +18900,7 @@
       "explication": "L'heure d'arrivée d'un client n'est pas mémorisée dans le séjour lorsque :&nbsp;<div><br></div><div>1. Créer un séjour ayant pour date d'arrivée la date du jour.</div><div>2. Se rendre ensuite dans le menu Séjours &gt; Arrivées/Départs.</div><div>3. Passer le séjour crée précédemment en statut \"Arrivée\"&nbsp;</div><div><br></div><div><b><u>Résultat obtenu :&nbsp;</u></b></div><div><br></div><div>Sur le tableau des arrivées/départs, l'heure d'arrivée s'affiche sans problème. En revanche, si on ouvre le séjour le champs 'heure d'arrivée' est vide :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/64e75ae28ab44f029479a28c7e0d9891\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><b><br></b></div><div><b>Si je revalide manuellement le séjour en statut Arrivé, l'heure se mémorise correctement.</b></div><div><b>Reproduit sur démo HF et SQL / 18.27</b><br><i>Lorsque le champs Arrivée à est renseigné, il est censé se mémoriser dans la table <b>command.cmautres</b> à la 8ème position. Lorsque l'on passe le séjour en Arrivé depuis le menu Arrivées/Départ, la 8ème position est vide.</i></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -18895,7 +19023,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -19101,7 +19229,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -19424,7 +19552,7 @@
       "statut": null,
       "priorisation": "Pas urgente",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -19443,7 +19571,7 @@
       "explication": "<b>Client impacté : CHAMPS NEUF</b><div><i>Version : 18-26 / SQL&nbsp;</i><br><br><u><b>Détails :&nbsp;</b></u></div><div><br></div><div>1. S'assurer d'être en SQL / Bug non reproduit sur une base HF</div><div>2. Se rendre dans le menu Gestion &gt; Export comptable</div><div>3. Cliquer sur l'icône représentant des outils bleus et choisir un export vers ISACOMPTA</div><div>4. Puis, dans l'onglet \"Factures\", paramétrer comme ci dessous :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/a1a8634c63404bf7aee93c1150a80d0f\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br>5. Se rendre ensuite dans le menu Ventes Réception &gt; Saisie des ventes</div><div>6. Saisir une vente et encaisser</div><div>7. Puis retourner dans le menu Gestion &gt; Export comptable</div><div>8. Lancer la recherche à l'aide de la loupe bleue : NAXI affiche alors le message d'erreur ci dessous :&nbsp;<br><div><i><br></i></div><div><i>&nbsp;Le mécanisme de sécurité du WLangage a détecté une erreur dans l'application EVOCAMP.&nbsp;</i></div><div><i>Contactez le fournisseur de l'application EVOCAMP.&nbsp;&lt;vedate&gt; n'est ni une rubrique ni un paramètre de la requête &lt;L_sdVente&gt;. De nouveaux paramètres ne doivent pas être déclarés après la préparation d'une requête. Vérifier également qu'il n'y a pas d'erreur de syntaxe dans le nom de la rubrique ou du paramètre.&nbsp;Pile des appels :</i></div><p><i>Procédure locale pl_Traitement_Ticket_SQL (export_compta.PROCEDURE.pl_Traitement_Ticket_SQL), ligne 68</i></p><p><i>Clic sur BT_REC (export_compta.BT_REC), ligne 72&nbsp;Date : 08/07/2026 10:28:21</i></p><p><i>Projet : EVOCAMP (14.1.546.16)&nbsp;Informations supplémentaires :</i></p><p><i>Code erreur : 70202</i></p><p><i>Code erreur WD55 : 202</i></p><p><i>Module : wd260hf.dll (01F260101d - 26.0.313.5)&nbsp;Informations de débogage :</i></p><p><br></p><p><b>Reproduit sur démo Angélique SQL en 18.25</b><br><b><u>Lien JAM</u></b> : https://jam.dev/c/c81d583e-1a9e-46d9-9652-e4a77d6fa196</p><p><b><font color=\"#16a34a\">Non reproduit</font></b> si je modifie la configuration des mes factures comme ceci :&nbsp;<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/57c17232b98a45f0ba49d783d939ede4\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br><b>Non reproduit sur les autres logiciels comme EBP ou SAGE</b></p></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -19560,7 +19688,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -19579,7 +19707,7 @@
       "explication": "Malgré ce qui a été fait dans les US https://inaxel.atlassian.net/browse/BUG-1110 et https://inaxel.atlassian.net/browse/BUG-1129, il manque toujours des commandes et clients sur web.<div><br></div><div>L'idée est donc de mettre en place un système qui renvoi tous les séjours et clients créés et/ou modifiés la veille afin de s'assurer qu'ils soient bien sur le web.</div><div><br></div><div><br><div><br></div><div><br></div></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -19828,7 +19956,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -19958,7 +20086,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -20130,7 +20258,7 @@
       "statut": null,
       "priorisation": "Pas urgente",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -20148,7 +20276,9 @@
       "pointsBlocage": "",
       "explication": "Le camping Arbre d'Or a signalé avoir un phénomène de \"NAXI qui fige\" de façon aléatoire.<div><br></div><div>Après analyse, il s'avère que nous avons un comportement différent sur les Saas qui pourrait expliquer le soucis, à savoir :&nbsp;</div><div><br></div><div>1. Créer une extraction client et séjour avec automatisation \"Envoyer un email à tous les clients de la liste\"</div><div>2. Se rendre ensuite dans le menu Paramètres &gt; Traitements automatiques</div><div>3. Lancer le traitement automatique correspondant à la l'extraction automatisée</div><div><br></div><div>Si on regarde dans le répertoire NAXI du camping (donc sur le F:/DATANAXI/Arbre d'Or) :&nbsp;</div><div><br></div><div>On constate que les emails se stockent dans le répertoire temp de l'opérateur, mais un sous dossier au nom de l'opérateur est recrée [temp + operateur + operateur ]:&nbsp;<br><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/551ca973123a4cc2bf3c11300a1b72e7\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br><br>Sur ma démo en local, en réalisant le même test, les fichiers se stockent bien dans le [temp + Nom opérateur]<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/d4003f980ecd4779a84fbb4db3102382\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br><br></div><div>Sur ma démo, après traitement, les emails sont automatiquement supprimés. Sur les saas, je constate sur l'arbre d'or plus de 4700 fichiers sur un opérateur :&nbsp;<br><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/a102bdb6563b4263b03e1b2090272c07\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>-On constate ensuite des logs d'erreur dans le journal d'événements Windows qui confirme les \"NAXI qui fige\"<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/18caf88605384aa7b407600ab1b8ca95\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b><font color=\"#16a34a\">Sur Arbre d'Or, j'ai vidé le fichier temp des opérateurs concernés le 30.06 à 21h00.<br>Le 01/07 à 14h17, toujours aucun plantage donc il semblerait qu'il y ait un lien entre les deux</font></b><br><br></div><div><br></div><div><b>Reproduit sur Saas RDP01 / Base test SQL Angélique 18.22</b></div><div><b><i>Lien JAM </i></b>:&nbsp;&nbsp;<a href=\"https://jam.dev/c/ef78b4ad-db56-462c-9155-c49579583b01\">https://jam.dev/c/ef78b4ad-db56-462c-9155-c49579583b01</a></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Débord sprint"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -20300,7 +20430,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -21139,7 +21269,7 @@
       "statut": null,
       "priorisation": "Pas urgente",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -21159,7 +21289,7 @@
       "explication": "La synchro des ROMANEE bouclait en erreur sur la redescente d’un événement à cause de caractères saisis dans le champs prénom<br><br>Les caractères spéciaux pouvant poser problème sont à exclure du champs prénom, un message apparait au moment de la validation indiquant que les caractères spéciaux (.....) sont interdits.<br>Indiquer la listes des caractères interdits.",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -22052,7 +22182,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -22071,7 +22201,7 @@
       "explication": "Depuis passage en 18.15, Coolncamp ne reçoit plus les données de certains campings.&nbsp;<div><br></div><div>Après analyse, le soucis provient des clients en Saas puisqu’on recherche un fichier (le config.ini) dans le C:\\NAXI alors qu’en Saas ils n’ont pas de C:\\NAXI.<div><br></div><div>Dans le wiki (https://wiki.inaxel.com/fr/Developpement/07-Documentation_Technique/PARTENAIRES/Relation_Client/CoolNCamp), on peut voir que NAXI Gestion a besoin d'une balise dans le config.ini, or les campings étant en SAAS n'ont pas de dossier C:/NAXI donc le config.ini n'est pas lu.</div></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -22572,7 +22702,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -28896,7 +29026,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -28915,7 +29045,7 @@
       "explication": "<b><u>Détails</u></b>:<div><br></div><div>==&gt; Mode de fonctionnement en déporté avec SynchroAccesControlAPI</div><div><br></div><div>Dans NaxiCode il est possible de se mettre en mode “Test” ce qui doit nous permettre d’utiliser les environnements de Preprod.</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/f1f8da42fa6147cda66797e2a2b7f70b\" style=\"opacity: 1; max-width: 100%; width: 75%; height: auto;\" alt=\"capture\"></div><div>Il a été observé que la gestion des environnements ne fonctionnait pas correctement pour certaines fonctionnalités:</div><div><br></div><div><ul><li>Lorsqu’on créer un code depuis NaxiCode en mode Test, il est pourtant enregistrer sur la db de prod</li></ul><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/7ac4773b064344e4aefc24b26110b52c\" style=\"opacity: 1; max-width: 100%; width: 50%; height: auto;\" alt=\"capture\"></div></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/ecf80836686b4b74b14c57b737154ae0\" style=\"opacity: 1; max-width: 100%; width: 89.0884%; height: auto;\" alt=\"capture\"></div><div>Pourtant la conf est ok&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6d30b30409f64546bac974740469d8ef\" style=\"opacity: 1; max-width: 100%; width: 50%; height: auto;\" alt=\"capture\"></div><div><ul><li><b style=\"background-color: rgb(191, 219, 254);\">Il faudrait également vérifier et faire une passe pour s’assurer qu’il n’y ai pas d’autres fonctionnalités dans le logiciel qui ne prennent pas correctement en compte l’environnement</b></li></ul></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -29639,7 +29769,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -29658,7 +29788,7 @@
       "explication": "<div>En tant que gérant de camping,</div><div>je souhaite que si ma promotion possède plusieurs périodes d’application, que ces périodes soient intégrées dans NAXI lors de l’import de la promotion.&nbsp;</div><div>------------------</div><div><br></div><div>Dans l<i>’US CONNECT-674: [WINDEV] CTV/PROMOS : Import des Promos pour tous les Campings,&nbsp;</i>on a fait en sorte que tous les campings puissent importer des promotions (pas uniquement les FLOWER)</div><div><b><br></b></div><div><b>Problème :&nbsp;</b></div><div><br></div><div>Si la promotion paramétrée chez CTV, possède plusieurs périodes d’application, ces périodes ne sont pas reportées dans NAXI Gestion lors de l’import. On a ce genre de message qui s’affiche (message qui a été modifié) :&nbsp;</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/9945228442e44eb79273cadc5d96720d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -31197,7 +31327,7 @@
       "statut": null,
       "priorisation": "Pas urgente",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -31217,7 +31347,7 @@
       "explication": "<u><b>Client&nbsp;</b></u>: Moulin de la salle (HF V18.07)<div><br></div><div><b><u>Détails</u></b>:</div><div><br></div><div>1. Se rendre dans le menu Paramètres &gt; Clients</div><div>2. Aller dans l’onglet Véhicules</div><div>3. Ajouter une nouvelle marque/modèle</div><div>4. Cliquer sur Valider</div><div>5. NAXI affiche un message d’erreur de doublon de ce type&nbsp;:&nbsp;</div><div><i><br></i></div><div><i>Que s'est-il passé ?</i></div><div><i>Erreur de doublon lors de l'ajout dans le fichier &lt;TYPEVEHI&gt;.</i></div><div><i>Cet ajout aurait provoqué un doublon sur la clé &lt;tvnum&gt; avec l'enregistrement &lt;130&gt;.</i></div><div><i>Code erreur : 70010</i></div><div><i>Niveau : erreur non fatale</i></div><div><i>Code erreur WD55 : 10</i></div><div><i>Module : wd260hf.dll (01F260101d - 26.0.313.5)</i></div><div><i>Informations de débogage :</i></div><div><i>IEWDHF=37.4</i></div><div><i>Module=&lt;WDHF&gt;</i></div><div><i>Version=&lt;26.0.313.5&gt;</i></div><div><i>Informations supplémentaires :</i></div><div><i>EIT_LOGICALTABLENAME : &lt;TYPEVEHI&gt;</i></div><div><i>EIT_ITEMNAME : &lt;tvnum&gt;</i></div><div><i>EIT_RECNUM : &lt;130&gt;</i></div><div><i>EIT_PATHFIC : &lt;C:\\NAXI\\TYPEVEHI.FIC&gt;</i></div><div><i>EIT_PATHNDX : &lt;C:\\NAXI\\TYPEVEHI.ndx&gt;</i></div><div><br></div><div><br></div><div>Reproduit sur base de données CIELA en 18.05 SQL</div><div>Reproduit sur démo Angélique en 18.07 HF&nbsp;</div><div>Lien JAM : https://jam.dev/c/b07f2371-4147-4e34-bccf-a1c131512213&nbsp;</div><div><br></div><div><br></div><div><b><u>+ Infos</u></b> :</div><div><br></div><div>Reproduit sur base de données HF version client 18.07 (C:\\NAXI) de Nina mais pas reproduit sur toutes les bases des autres PO - il doit donc y avoir une spécificité</div><div><br></div><div><u>Attention à vérifier&nbsp;</u>:</div><div><br></div><div>- s’il n’y a pas un soucis sur les enregistrements, est ce qu’ils se font bien sur le TYPEVEHI.fic présent dans la base de données et non pas sur le TYPEVEHI.fic qui est présent dans le répertoire d’installation</div><div>- s’il n’y a pas une problématique entre N° enr. et tvnum dans la table (au vue des fichiers ci joint base Nina)</div><div><br></div><div><i>Que s'est-il passé ?</i></div><div><i>Erreur de doublon lors de l'ajout dans le fichier &lt;TYPEVEHI&gt;.</i></div><div><i>Cet ajout aurait provoqué un doublon sur la clé &lt;tvnum&gt; avec l'enregistrement &lt;1&gt;.</i></div><div><i><br></i></div><div><i>Code erreur : 70010</i></div><div><i>Niveau : erreur non fatale</i></div><div><i>Code erreur WD55 : 10</i></div><div><i><br></i></div><div><i>Module : wd260hf.dll (01F260101d - 26.0.313.5)</i></div><div><i><br></i></div><div><i>Informations de débogage :</i></div><div><i>IEWDHF=37.4</i></div><div><i>Module=&lt;WDHF&gt;</i></div><div><i>Version=&lt;26.0.313.5&gt;</i></div><div><i>Informations supplémentaires :</i></div><div><i>EIT_LOGICALTABLENAME : &lt;TYPEVEHI&gt;</i></div><div><i>EIT_ITEMNAME : &lt;tvnum&gt;</i></div><div><i>EIT_RECNUM : &lt;1&gt;</i></div><div><i>EIT_PATHFIC : &lt;C:\\NAXI\\TYPEVEHI.FIC&gt;</i></div><div><i>EIT_PATHNDX : &lt;C:\\NAXI\\TYPEVEHI.ndx&gt;</i></div><div><i><br></i></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/c0ef723ed6334aca8142e85d4f73262d\" style=\"opacity: 1; max-width: 100%; width: 34.6388%; height: auto;\" alt=\"capture\"><i></i></div><div><br></div><div>https://inaxel.atlassian.net/browse/BUG-1031</div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -31306,7 +31436,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "NOVEMBRE 26"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -31327,7 +31457,7 @@
       "explication": "<div><b>OTA</b> : Pouvoir configurer une d'augmentation de tarif pour les distributeurs pour éviter de dupliquer les tarifs de base dans NAXI</div><ul><li>Mise en place en méthode dynamique, similaire au fonctionnement FLEX =&gt; Envoyer l’information de l’augmentation brute dans un champ au postbooking, plutôt que le détail du calcul, à l’instar du Flex</li><li>Ajout dans le commentaire du montant de la différence tarifaire.&nbsp;</li><li>Ce message devra être toujours visible, y compris en cas d’erreur.&nbsp;</li><li>Envoi du commentaire à CTV dès que possible dans le planning de dev CTV. <br><br>Dans Naxi, une catégorie d’hébergement a un tarif de base. Lorsqu’une réservation passe par un Tour Opérateur (TO), les campings dupliquent aujourd’hui la catégorie en augmentant son tarif, afin d’absorber la commission du TO. Cette pratique est lourde à maintenir et source d’erreurs.</li></ul><div>L’objectif est de gérer cette disparité tarifaire de façon native : le WEB transmet l’augmentation appliquée, et Naxi recalcule le prix du séjour en conséquence. Le fonctionnement est identique à celui déjà en place pour CTV lorsque la réservation provient d’un TO, et s’appuie sur le même mécanisme que le tarif flex, sans pour autant créer de tarif flex.</div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Débord sprint"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -48604,7 +48734,7 @@
     ]
   },
   "counts": {
-    "classique": 914,
+    "classique": 918,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
