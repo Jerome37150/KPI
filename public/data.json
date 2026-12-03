@@ -1,19 +1,1173 @@
 {
-  "generatedAt": "2026-12-02T17:27:15.229Z",
+  "generatedAt": "2026-12-03T18:57:04.979Z",
   "classique": [
     {
-      "id": "42a8db15-623a-81b2-8e99-ccf19f395494",
-      "identifiant": "INA-1140",
-      "titre": "[WEB] CHECK IN SCAN : Créer le script de récupération des “guests” manquants qui pourra tourner en background (la nuit pas exemple)",
+      "id": "42b8db15-623a-81af-b9ce-d758a85ddc93",
+      "identifiant": "INA-1176",
+      "titre": "V1 — Onglet \"Devis\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [],
       "fonctions": null,
-      "produits": [],
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:38:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture les devis d'un client et leur contenu, sans les traitements de création, modification, envoi, annulation et transformation en séjour, livrés avec le lot V3.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Devis-42b8db15623a81afb9ced758a85ddc93"
+    },
+    {
+      "id": "42b8db15-623a-816d-91dd-fb2aacbbb4cc",
+      "identifiant": "INA-1175",
+      "titre": "V1 — Onglet \"Devis\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:38:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Onglet « Devis » pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Devis-42b8db15623a816d91ddfb2aacbbb4cc"
+    },
+    {
+      "id": "42b8db15-623a-8173-b858-e73011a63e57",
+      "identifiant": "INA-1174",
+      "titre": "V1 — Onglet \"Devis\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:38:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Onglet « Devis » : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Devis-42b8db15623a8173b858e73011a63e57"
+    },
+    {
+      "id": "42b8db15-623a-81af-88a9-dab8f2a2a115",
+      "identifiant": "INA-1173",
+      "titre": "V1 — Demandes à traiter",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:37:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer le nombre de demandes à traiter en attente pour le compteur du rail droit ; la liste et le traitement des demandes restent dans la version classique jusqu'au lot V3.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Demandes-traiter-42b8db15623a81af88a9dab8f2a2a115"
+    },
+    {
+      "id": "42b8db15-623a-813b-9915-df56d574b543",
+      "identifiant": "INA-1172",
+      "titre": "V1 — Demandes à traiter",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:37:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer le bouton « Demandes à traiter » du rail droit avec le compteur des demandes en attente et l'ouverture de la version classique au clic, sans le panneau des demandes.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Demandes-traiter-42b8db15623a813b9915df56d574b543"
+    },
+    {
+      "id": "42b8db15-623a-8145-b199-c29916d079dd",
+      "identifiant": "INA-1171",
+      "titre": "V1 — Demandes à traiter",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:37:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Demandes à traiter : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Demandes-traiter-42b8db15623a8145b199c29916d079dd"
+    },
+    {
+      "id": "42b8db15-623a-81b4-a27d-dcbf0bb329aa",
+      "identifiant": "INA-1170",
+      "titre": "V1 — Statut Ménage dans Bandeau Séjour",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:37:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer l'étape et le statut de préparation de l'hébergement d'un séjour pour la pastille du bandeau, sans modification possible depuis le séjour.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Statut-M-nage-dans-Bandeau-S-jour-42b8db15623a81b4a27ddcbf0bb329aa"
+    },
+    {
+      "id": "42b8db15-623a-819a-b1df-c531cbda312e",
+      "identifiant": "INA-1169",
+      "titre": "V1 — Statut Ménage dans Bandeau Séjour",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:37:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer l'affichage de la pastille de statut ménage dans le bandeau de la vue séjour (étape, statut, couleur, « Ménage ✓ »), en simple information, pour la V1.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Statut-M-nage-dans-Bandeau-S-jour-42b8db15623a819ab1dfc531cbda312e"
+    },
+    {
+      "id": "42b8db15-623a-813a-b50b-e10373e14fd7",
+      "identifiant": "INA-1168",
+      "titre": "V1 — Statut Ménage dans Bandeau Séjour",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:37:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Statut ménage dans le bandeau séjour : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Statut-M-nage-dans-Bandeau-S-jour-42b8db15623a813ab50be10373e14fd7"
+    },
+    {
+      "id": "42b8db15-623a-814c-8b45-f976aac4e468",
+      "identifiant": "INA-1167",
+      "titre": "V1 — Compte commerce (Naxi Commerce)",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:36:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture le compte commerce d'un client (solde, badges, ventes, historique), sans les traitements de création, badges, crédit, remboursement, encaissement et suppression, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Compte-commerce-Naxi-Commerce-42b8db15623a814c8b45f976aac4e468"
+    },
+    {
+      "id": "42b8db15-623a-8189-a64b-dae1c583a39d",
+      "identifiant": "INA-1166",
+      "titre": "V1 — Compte commerce (Naxi Commerce)",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:36:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Compte commerce (Naxi Commerce) pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Compte-commerce-Naxi-Commerce-42b8db15623a8189a64bdae1c583a39d"
+    },
+    {
+      "id": "42b8db15-623a-811b-9758-e7f9e62ab36b",
+      "identifiant": "INA-1165",
+      "titre": "V1 — Compte commerce (Naxi Commerce)",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:36:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Compte commerce (Naxi Commerce) : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Compte-commerce-Naxi-Commerce-42b8db15623a811b9758e7f9e62ab36b"
+    },
+    {
+      "id": "42b8db15-623a-8107-97d8-fc62f6deb850",
+      "identifiant": "INA-1164",
+      "titre": "V1 — Inventaire (onglet \"Autres Infos\")",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:36:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture le rendez-vous d'inventaire d'un séjour, sans le paramétrage de la journée d'inventaire ni la prise, la modification et la suppression de rendez-vous, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Inventaire-onglet-Autres-Infos-42b8db15623a810797d8fc62f6deb850"
+    },
+    {
+      "id": "42b8db15-623a-8156-ab7b-c2666a910ca8",
+      "identifiant": "INA-1163",
+      "titre": "V1 — Inventaire (onglet \"Autres Infos\")",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:36:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Inventaire (onglet « Autres infos ») pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Inventaire-onglet-Autres-Infos-42b8db15623a8156ab7bc2666a910ca8"
+    },
+    {
+      "id": "42b8db15-623a-81cf-aecd-e624311d83b9",
+      "identifiant": "INA-1162",
+      "titre": "V1 — Inventaire (onglet \"Autres Infos\")",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:36:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Inventaire (onglet « Autres infos ») : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Inventaire-onglet-Autres-Infos-42b8db15623a81cfaecde624311d83b9"
+    },
+    {
+      "id": "42b8db15-623a-81ac-ace5-fb6eae6eb368",
+      "identifiant": "INA-1161",
+      "titre": "V1 — Onglet \"Echéancier\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:35:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture les échéances d'un séjour et leur synthèse, sans les traitements de création, modification et facturation des échéances, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Ech-ancier-42b8db15623a81acace5fb6eae6eb368"
+    },
+    {
+      "id": "42b8db15-623a-817f-9a91-d20a793e0a95",
+      "identifiant": "INA-1160",
+      "titre": "V1 — Onglet \"Echéancier\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:35:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Onglet « Échéancier » pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Ech-ancier-42b8db15623a817f9a91d20a793e0a95"
+    },
+    {
+      "id": "42b8db15-623a-8124-b28b-e96ce9ddaec5",
+      "identifiant": "INA-1159",
+      "titre": "V1 — Onglet \"Echéancier\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:35:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Onglet « Échéancier » : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Ech-ancier-42b8db15623a8124b28be96ce9ddaec5"
+    },
+    {
+      "id": "42b8db15-623a-8160-9a05-e608941c7e80",
+      "identifiant": "INA-1158",
+      "titre": "V1 — Commande diverse",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:34:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture les commandes diverses d'un client et leur détail, sans les traitements de création, modification, encaissement, facturation et annulation, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Commande-diverse-42b8db15623a81609a05e608941c7e80"
+    },
+    {
+      "id": "42b8db15-623a-8196-afa1-c75cc8eab333",
+      "identifiant": "INA-1157",
+      "titre": "V1 — Commande diverse",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:34:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Commande diverse pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Commande-diverse-42b8db15623a8196afa1c75cc8eab333"
+    },
+    {
+      "id": "42b8db15-623a-8186-86d0-fac211aaf97d",
+      "identifiant": "INA-1156",
+      "titre": "V1 — Commande diverse",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:34:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Commande diverse : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Commande-diverse-42b8db15623a818686d0fac211aaf97d"
+    },
+    {
+      "id": "42b8db15-623a-8114-98a2-c18005730854",
+      "identifiant": "INA-1155",
+      "titre": "V1 — Suppléments Hors Séjour",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:34:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture les suppléments hors séjour d'un client et le contenu de leurs onglets, sans les traitements de création, modification, encaissement, facturation, annulation et revalidation, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Suppl-ments-Hors-S-jour-42b8db15623a811498a2c18005730854"
+    },
+    {
+      "id": "42b8db15-623a-8124-bffb-d0b3cdc376fb",
+      "identifiant": "INA-1154",
+      "titre": "V1 — Suppléments Hors Séjour",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:34:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Suppléments hors séjour pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Suppl-ments-Hors-S-jour-42b8db15623a8124bffbd0b3cdc376fb"
+    },
+    {
+      "id": "42b8db15-623a-816a-8c65-e2cd070109f5",
+      "identifiant": "INA-1153",
+      "titre": "V1 — Suppléments Hors Séjour",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:34:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Suppléments hors séjour : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Suppl-ments-Hors-S-jour-42b8db15623a816a8c65e2cd070109f5"
+    },
+    {
+      "id": "42b8db15-623a-8175-a5e9-d0c13ed11c21",
+      "identifiant": "INA-1152",
+      "titre": "V1 — Ventes Réception (Hors Séjour)",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:33:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture les ventes réception d'un client et leur détail, sans les traitements de caisse, de modification, d'encaissement, de facturation et d'annulation, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Ventes-R-ception-Hors-S-jour-42b8db15623a8175a5e9d0c13ed11c21"
+    },
+    {
+      "id": "42b8db15-623a-813b-a3b7-f005e79d0c84",
+      "identifiant": "INA-1151",
+      "titre": "V1 — Ventes Réception (Hors Séjour)",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:33:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Ventes réception (hors séjour) pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Ventes-R-ception-Hors-S-jour-42b8db15623a813ba3b7f005e79d0c84"
+    },
+    {
+      "id": "42b8db15-623a-81f9-9183-da11a3256495",
+      "identifiant": "INA-1150",
+      "titre": "V1 — Ventes Réception (Hors Séjour)",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:33:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Ventes réception (hors séjour) : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Ventes-R-ception-Hors-S-jour-42b8db15623a81f99183da11a3256495"
+    },
+    {
+      "id": "42b8db15-623a-81fa-94b2-f1b8412c2f34",
+      "identifiant": "INA-1149",
+      "titre": "V1 — Action : \"Annulation séjour\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:32:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture le statut « Annulé » d'un séjour et ses informations d'annulation, sans les traitements d'annulation et de revalidation, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Action-Annulation-s-jour-42b8db15623a81fa94b2f1b8412c2f34"
+    },
+    {
+      "id": "42b8db15-623a-8122-8206-e7a336a74f78",
+      "identifiant": "INA-1148",
+      "titre": "V1 — Action : \"Annulation séjour\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:32:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Action « Annuler le séjour » pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Action-Annulation-s-jour-42b8db15623a81228206e7a336a74f78"
+    },
+    {
+      "id": "42b8db15-623a-817c-9135-eed68cdc2867",
+      "identifiant": "INA-1147",
+      "titre": "V1 — Action : \"Annulation séjour\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:32:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Action « Annuler le séjour » : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Action-Annulation-s-jour-42b8db15623a817c9135eed68cdc2867"
+    },
+    {
+      "id": "42b8db15-623a-815c-9b90-f9c91b014c96",
+      "identifiant": "INA-1146",
+      "titre": "V1 — Onglet \"Communication\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:32:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture l'historique des courriers d'un client (e-mails et SMS) et les documents envoyés, sans les traitements d'envoi et de suppression, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Communication-42b8db15623a815c9b90f9c91b014c96"
+    },
+    {
+      "id": "42b8db15-623a-812d-8b48-e0cb887a6182",
+      "identifiant": "INA-1145",
+      "titre": "V1 — Onglet \"Communication\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:32:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Onglet « Communication » pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Communication-42b8db15623a812d8b48e0cb887a6182"
+    },
+    {
+      "id": "42b8db15-623a-81ae-8451-fb817fff7764",
+      "identifiant": "INA-1144",
+      "titre": "V1 — Onglet \"Communication\"",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:32:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Onglet « Communication » : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Onglet-Communication-42b8db15623a81ae8451fb817fff7764"
+    },
+    {
+      "id": "42b8db15-623a-8181-9366-c6af13c551aa",
+      "identifiant": "INA-1143",
+      "titre": "V1 — Compteur",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:31:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Exposer en lecture les compteurs d'un client et leurs relevés, sans les traitements de création, modification, encaissement, facturation et annulation, livrés avec le lot V2.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Compteur-42b8db15623a81819366c6af13c551aa"
+    },
+    {
+      "id": "42b8db15-623a-818f-87f3-f607816a00a0",
+      "identifiant": "INA-1142",
+      "titre": "V1 — Compteur",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:31:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la consultation seule de Compteurs pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Compteur-42b8db15623a818f87f3f607816a00a0"
+    },
+    {
+      "id": "42b8db15-623a-81ba-8c9e-c158a88eebbb",
+      "identifiant": "INA-1141",
+      "titre": "V1 — Compteur",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-03T16:31:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype la version V1 de Compteurs : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Compteur-42b8db15623a81ba8c9ec158a88eebbb"
+    },
+    {
+      "id": "42a8db15-623a-81b2-8e99-ccf19f395494",
+      "identifiant": "INA-1140",
+      "titre": "CHECK IN SCAN : Créer le script de récupération des “guests” manquants qui pourra tourner en background (la nuit pas exemple)",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
       "client": "",
       "dateCreation": "2026-12-02T15:01:00.000Z",
-      "estimBack": 5,
+      "estimBack": 0,
       "estimFront": 0,
       "estimPoTest": 0,
       "persBack": [],
@@ -29,21 +1183,23 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/WEB-CHECK-IN-SCAN-Cr-er-le-script-de-r-cup-ration-des-guests-manquants-qui-pourra-tourner-en-ba-42a8db15623a81b28e99ccf19f395494"
+      "url": "https://app.notion.com/p/CHECK-IN-SCAN-Cr-er-le-script-de-r-cup-ration-des-guests-manquants-qui-pourra-tourner-en-backgro-42a8db15623a81b28e99ccf19f395494"
     },
     {
       "id": "42a8db15-623a-81bb-b136-db1dca5b3f62",
       "identifiant": "INA-1139",
-      "titre": "[WEB] CHECK IN SCAN : Créer les routes de synchronisation des données des guests",
-      "classification": null,
+      "titre": "CHECK IN SCAN : Créer les routes de synchronisation des données des guests",
+      "classification": "DEV sans CC",
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [],
       "fonctions": null,
-      "produits": [],
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
       "client": "",
       "dateCreation": "2026-12-02T15:01:00.000Z",
-      "estimBack": 5,
+      "estimBack": 0,
       "estimFront": 0,
       "estimPoTest": 0,
       "persBack": [],
@@ -59,21 +1215,23 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/WEB-CHECK-IN-SCAN-Cr-er-les-routes-de-synchronisation-des-donn-es-des-guests-42a8db15623a81bbb136db1dca5b3f62"
+      "url": "https://app.notion.com/p/CHECK-IN-SCAN-Cr-er-les-routes-de-synchronisation-des-donn-es-des-guests-42a8db15623a81bbb136db1dca5b3f62"
     },
     {
       "id": "42a8db15-623a-81a1-88cd-d09b157dc2c0",
       "identifiant": "INA-1138",
-      "titre": "[WEB] CHECK IN SCAN : Créer la route de webhook dans Partners Api",
-      "classification": null,
+      "titre": "CHECK IN SCAN : Créer la route de webhook dans Partners Api",
+      "classification": "DEV sans CC",
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [],
       "fonctions": null,
-      "produits": [],
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
       "client": "",
       "dateCreation": "2026-12-02T15:01:00.000Z",
-      "estimBack": 8,
+      "estimBack": 0,
       "estimFront": 0,
       "estimPoTest": 0,
       "persBack": [],
@@ -89,7 +1247,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/WEB-CHECK-IN-SCAN-Cr-er-la-route-de-webhook-dans-Partners-Api-42a8db15623a81a188cdd09b157dc2c0"
+      "url": "https://app.notion.com/p/CHECK-IN-SCAN-Cr-er-la-route-de-webhook-dans-Partners-Api-42a8db15623a81a188cdd09b157dc2c0"
     },
     {
       "id": "42a8db15-623a-8172-8705-c77057e0a2ca",
@@ -502,7 +1660,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -519,7 +1679,9 @@
       "pointsBlocage": "",
       "explication": "<div>- Mettre à jour pour les deux APIs de l'EPIC la CI pour faire tourner les tests</div><div>- Lancer le pentest</div><div>- Voir où stocker le pentest</div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -534,7 +1696,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -551,7 +1715,9 @@
       "pointsBlocage": "",
       "explication": "<div>Lister tous les produits utilisés par INAXEL<br>Etudier comment récupérer la version de tous les produits</div><div>Regarder comment connecter l'api EOL</div><div>Etudier comment récupérer les failles de sécurité</div><div>Regarde comment envoyer des alertes lors d'une faille de sécurité</div><div>Réutiliser le HTML déjà produit pour le rendu finale de l'étude</div><div><br></div><div>L'objectif de l'US est d'avoir lister toutes les technos via le HTML et d'avoir écrit toutes les US pour mener ce projet à terme.</div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -706,7 +1872,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -723,7 +1891,9 @@
       "pointsBlocage": "",
       "explication": "",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2171,7 +3341,7 @@
       ],
       "fonctions": null,
       "produits": [
-        "Naxi Cod & Cam"
+        "Naxi Gestion PMS"
       ],
       "client": "",
       "dateCreation": "2026-11-12T10:57:00.000Z",
@@ -2342,7 +3512,7 @@
     {
       "id": "4108db15-623a-81f9-aa05-fb5fb2058031",
       "identifiant": "INA-1073",
-      "titre": "Onglet \"Echéancier\"",
+      "titre": "V2 — Onglet \"Echéancier\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -2363,7 +3533,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place l'enregistrement de l'échéancier sur le séjour et les traitements serveur associés : création à parts égales et calcul des dates proposées, répartition de l'écart lors d'une saisie, calcul du réglé, du facturé, du reste à payer et de l'état de chaque échéance, et facturation de la prochaine échéance due.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Echéancier\" » (EPIC-129, US INA-1159 · INA-1160 · INA-1161, test TEST-94) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Mettre en place l'enregistrement de l'échéancier sur le séjour et les traitements serveur associés : création à parts égales et calcul des dates proposées, répartition de l'écart lors d'une saisie, calcul du réglé, du facturé, du reste à payer et de l'état de chaque échéance, et facturation de la prochaine échéance due.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -2373,12 +3543,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Ech-ancier-4108db15623a81f9aa05fb5fb2058031"
+      "url": "https://app.notion.com/p/V2-Onglet-Ech-ancier-4108db15623a81f9aa05fb5fb2058031"
     },
     {
       "id": "4108db15-623a-8178-a824-e7727aa3bb42",
       "identifiant": "INA-1072",
-      "titre": "Onglet \"Echéancier\"",
+      "titre": "V2 — Onglet \"Echéancier\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -2399,7 +3569,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer l'interface de l'onglet Échéancier de la vue séjour : création d'un échéancier de 1 à 12 échéances, saisie des dates et des valeurs en pourcentage ou en montant avec répartition automatique de l'écart, suivi du réglé, du reste à payer et du facturé de chaque échéance, facturation de la prochaine échéance due, et onglet grisé sur un séjour annulé.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Echéancier\" » (EPIC-129, US INA-1159 · INA-1160 · INA-1161, test TEST-94) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Développer l'interface de l'onglet Échéancier de la vue séjour : création d'un échéancier de 1 à 12 échéances, saisie des dates et des valeurs en pourcentage ou en montant avec répartition automatique de l'écart, suivi du réglé, du reste à payer et du facturé de chaque échéance, facturation de la prochaine échéance due, et onglet grisé sur un séjour annulé.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -2409,12 +3579,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Ech-ancier-4108db15623a8178a824e7727aa3bb42"
+      "url": "https://app.notion.com/p/V2-Onglet-Ech-ancier-4108db15623a8178a824e7727aa3bb42"
     },
     {
       "id": "4108db15-623a-812d-a391-d8ba5408a246",
       "identifiant": "INA-1071",
-      "titre": "Onglet \"Echéancier\"",
+      "titre": "V2 — Onglet \"Echéancier\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -2435,7 +3605,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Echéancier\" » (EPIC-129, US INA-1159 · INA-1160 · INA-1161, test TEST-94) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Ajout en cours"
@@ -2445,7 +3615,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Ech-ancier-4108db15623a812da391d8ba5408a246"
+      "url": "https://app.notion.com/p/V2-Onglet-Ech-ancier-4108db15623a812da391d8ba5408a246"
     },
     {
       "id": "4108db15-623a-817a-a091-e91dea859d4c",
@@ -2594,7 +3764,7 @@
     {
       "id": "40f8db15-623a-81c1-bb88-fd7e51dc03b1",
       "identifiant": "INA-1066",
-      "titre": "Inventaire (onglet \"Autres Infos\")",
+      "titre": "V2 — Inventaire (onglet \"Autres Infos\")",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -2615,7 +3785,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Afficher le bloc « Inventaire » dans l'onglet Autres infos du séjour, avec le rendez-vous actuel et les actions possibles. Ajouter la fenêtre « Paramètres de la journée d'inventaire », qui s'ouvre la première fois qu'on prend rendez-vous pour une journée, et la fenêtre « Prise de rendez-vous pour inventaire », avec les créneaux du jour du départ. Afficher l'icône verte d'inventaire dans le bandeau du séjour quand un rendez-vous existe.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Inventaire (onglet \"Autres Infos\") » (EPIC-130, US INA-1162 · INA-1163 · INA-1164, test TEST-95) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Afficher le bloc « Inventaire » dans l'onglet Autres infos du séjour, avec le rendez-vous actuel et les actions possibles. Ajouter la fenêtre « Paramètres de la journée d'inventaire », qui s'ouvre la première fois qu'on prend rendez-vous pour une journée, et la fenêtre « Prise de rendez-vous pour inventaire », avec les créneaux du jour du départ. Afficher l'icône verte d'inventaire dans le bandeau du séjour quand un rendez-vous existe.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -2625,12 +3795,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Inventaire-onglet-Autres-Infos-40f8db15623a81c1bb88fd7e51dc03b1"
+      "url": "https://app.notion.com/p/V2-Inventaire-onglet-Autres-Infos-40f8db15623a81c1bb88fd7e51dc03b1"
     },
     {
       "id": "40f8db15-623a-81ea-932a-de1064ff8186",
       "identifiant": "INA-1065",
-      "titre": "Inventaire (onglet \"Autres Infos\")",
+      "titre": "V2 — Inventaire (onglet \"Autres Infos\")",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -2651,7 +3821,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Inventaire (onglet \"Autres Infos\") » (EPIC-130, US INA-1162 · INA-1163 · INA-1164, test TEST-95) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Ajout en cours"
@@ -2661,12 +3831,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Inventaire-onglet-Autres-Infos-40f8db15623a81ea932ade1064ff8186"
+      "url": "https://app.notion.com/p/V2-Inventaire-onglet-Autres-Infos-40f8db15623a81ea932ade1064ff8186"
     },
     {
       "id": "40f8db15-623a-8119-96b5-ccc8acbe7e5e",
       "identifiant": "INA-1064",
-      "titre": "Inventaire (onglet \"Autres Infos\")",
+      "titre": "V2 — Inventaire (onglet \"Autres Infos\")",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -2687,7 +3857,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Le serveur doit fournir et enregistrer : les journées d'inventaire (plage horaire, durée, statut et nombre de personnes) ; les créneaux du jour du départ, avec les rendez-vous pris et les places libres ; le rendez-vous d'inventaire du séjour (prise, déplacement et suppression). Il supprime aussi le rendez-vous quand la date de départ change ou quand le séjour est annulé. Il contrôle enfin les règles : emplacement obligatoire, séjour ni annulé ni parti, créneau non complet.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Inventaire (onglet \"Autres Infos\") » (EPIC-130, US INA-1162 · INA-1163 · INA-1164, test TEST-95) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Le serveur doit fournir et enregistrer : les journées d'inventaire (plage horaire, durée, statut et nombre de personnes) ; les créneaux du jour du départ, avec les rendez-vous pris et les places libres ; le rendez-vous d'inventaire du séjour (prise, déplacement et suppression). Il supprime aussi le rendez-vous quand la date de départ change ou quand le séjour est annulé. Il contrôle enfin les règles : emplacement obligatoire, séjour ni annulé ni parti, créneau non complet.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -2697,7 +3867,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Inventaire-onglet-Autres-Infos-40f8db15623a811996b5ccc8acbe7e5e"
+      "url": "https://app.notion.com/p/V2-Inventaire-onglet-Autres-Infos-40f8db15623a811996b5ccc8acbe7e5e"
     },
     {
       "id": "40f8db15-623a-81c7-805b-e09ed6f4b8b9",
@@ -2831,7 +4001,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements pour lire, créer, modifier et supprimer les immatriculations et les codes ou cartes d'accès au niveau du client (tous ses séjours non annulés et le client sans séjour), enregistrer le nombre de véhicules simultanés du client et renvoyer l'historique des passages de toutes ces lignes.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bouton Contrôle d'accès (porte) du bandeau client n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div>Mettre en place les endpoints et traitements pour lire, créer, modifier et supprimer les immatriculations et les codes ou cartes d'accès au niveau du client (tous ses séjours non annulés et le client sans séjour), enregistrer le nombre de véhicules simultanés du client et renvoyer l'historique des passages de toutes ces lignes.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -2867,7 +4037,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer l'icône Contrôle d'accès du bandeau client et l'ouverture de la fenêtre « Gestion du contrôle d'accès » pour tout le client : lignes de tous ses séjours non annulés et du client sans séjour, nouvelle ligne rattachée au client seul, nombre de véhicules simultanés commun et historiques de toutes les lignes affichées.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bouton Contrôle d'accès (porte) du bandeau client n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div>Développer l'icône Contrôle d'accès du bandeau client et l'ouverture de la fenêtre « Gestion du contrôle d'accès » pour tout le client : lignes de tous ses séjours non annulés et du client sans séjour, nouvelle ligne rattachée au client seul, nombre de véhicules simultanés commun et historiques de toutes les lignes affichées.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -2903,7 +4073,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bouton Contrôle d'accès (porte) du bandeau client n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Ajout en cours"
@@ -2971,7 +4141,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements pour lire, créer, modifier et supprimer les immatriculations et les codes ou cartes d'accès d'un séjour, enregistrer le nombre de véhicules simultanés, transmettre les autorisations au système de contrôle d'accès et exposer les licences, les points d'accès et l'historique des passages.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bloc « Contrôle d'accès » de l'onglet Autres infos du séjour n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div>Mettre en place les endpoints et traitements pour lire, créer, modifier et supprimer les immatriculations et les codes ou cartes d'accès d'un séjour, enregistrer le nombre de véhicules simultanés, transmettre les autorisations au système de contrôle d'accès et exposer les licences, les points d'accès et l'historique des passages.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -3007,7 +4177,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer l'interface de la fenêtre « Gestion du contrôle d'accès » ouverte depuis le bloc de l'onglet Autres infos du séjour : onglets Caméra et Codes / Cartes selon les licences, tableaux des immatriculations et des codes ou cartes, zone de saisie dans le tableau pour l'ajout et la modification, suppression, nombre de véhicules simultanés et historiques des passages.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bloc « Contrôle d'accès » de l'onglet Autres infos du séjour n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div>Développer l'interface de la fenêtre « Gestion du contrôle d'accès » ouverte depuis le bloc de l'onglet Autres infos du séjour : onglets Caméra et Codes / Cartes selon les licences, tableaux des immatriculations et des codes ou cartes, zone de saisie dans le tableau pour l'ajout et la modification, suppression, nombre de véhicules simultanés et historiques des passages.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -3043,7 +4213,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bloc « Contrôle d'accès » de l'onglet Autres infos du séjour n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Ajout en cours"
@@ -4798,7 +5968,7 @@
     {
       "id": "3fa8db15-623a-8109-83b5-c9b98362742b",
       "identifiant": "INA-1004",
-      "titre": "Compteur",
+      "titre": "V2 — Compteur",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -4819,7 +5989,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer le compteur de la fiche client. Cela couvre : les fenêtres « Nouveau compteur » et « Modifier le compteur », avec leurs contrôles et leurs questions affichés dans la fenêtre ; le calcul de la consommation ; la ligne de l'onglet Prestations et son menu ⋮ ; les fenêtres « Voir compteur » et « Annuler le compteur ».",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Compteur » (EPIC-123, US INA-1141 · INA-1142 · INA-1143, test TEST-88) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Développer le compteur de la fiche client. Cela couvre : les fenêtres « Nouveau compteur » et « Modifier le compteur », avec leurs contrôles et leurs questions affichés dans la fenêtre ; le calcul de la consommation ; la ligne de l'onglet Prestations et son menu ⋮ ; les fenêtres « Voir compteur » et « Annuler le compteur ».",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -4829,12 +5999,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Compteur-3fa8db15623a810983b5c9b98362742b"
+      "url": "https://app.notion.com/p/V2-Compteur-3fa8db15623a810983b5c9b98362742b"
     },
     {
       "id": "3fa8db15-623a-8129-972a-d7f34cf6807b",
       "identifiant": "INA-1003",
-      "titre": "Compteur",
+      "titre": "V2 — Compteur",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -4855,7 +6025,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements du compteur. Il s'agit de : renvoyer les types et les tarifs du paramétrage ; contrôler les relevés sur tous les compteurs du camping ; enregistrer et modifier le compteur, et calculer sa consommation et son montant ; ouvrir le relevé suivant ; contrôler l'encaissement, la facturation et l'annulation, avec le paiement gardé en non réparti.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Compteur » (EPIC-123, US INA-1141 · INA-1142 · INA-1143, test TEST-88) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Mettre en place les endpoints et traitements du compteur. Il s'agit de : renvoyer les types et les tarifs du paramétrage ; contrôler les relevés sur tous les compteurs du camping ; enregistrer et modifier le compteur, et calculer sa consommation et son montant ; ouvrir le relevé suivant ; contrôler l'encaissement, la facturation et l'annulation, avec le paiement gardé en non réparti.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -4865,12 +6035,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Compteur-3fa8db15623a8129972ad7f34cf6807b"
+      "url": "https://app.notion.com/p/V2-Compteur-3fa8db15623a8129972ad7f34cf6807b"
     },
     {
       "id": "3fa8db15-623a-81bc-b306-e28887693e45",
       "identifiant": "INA-1002",
-      "titre": "Compteur",
+      "titre": "V2 — Compteur",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -4891,7 +6061,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Compteur » (EPIC-123, US INA-1141 · INA-1142 · INA-1143, test TEST-88) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -4901,7 +6071,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Compteur-3fa8db15623a81bcb306e28887693e45"
+      "url": "https://app.notion.com/p/V2-Compteur-3fa8db15623a81bcb306e28887693e45"
     },
     {
       "id": "3fa8db15-623a-819c-aa7c-e4b7ac468c8a",
@@ -4938,7 +6108,7 @@
     {
       "id": "3fa8db15-623a-8141-aa53-cbaa198569e0",
       "identifiant": "INA-1000",
-      "titre": "Commande diverse",
+      "titre": "V2 — Commande diverse",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -4959,7 +6129,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements de la commande diverse. Il s'agit de : renvoyer le paramétrage (produits, comptes de vente, TVA, natures) ; enregistrer et modifier la commande avec ses lignes dans l'ordre choisi ; calculer les totaux ; contrôler l'encaissement, la facturation et l'annulation, avec le paiement gardé en non réparti.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Commande diverse » (EPIC-128, US INA-1156 · INA-1157 · INA-1158, test TEST-93) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Mettre en place les endpoints et traitements de la commande diverse. Il s'agit de : renvoyer le paramétrage (produits, comptes de vente, TVA, natures) ; enregistrer et modifier la commande avec ses lignes dans l'ordre choisi ; calculer les totaux ; contrôler l'encaissement, la facturation et l'annulation, avec le paiement gardé en non réparti.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -4969,12 +6139,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Commande-diverse-3fa8db15623a8141aa53cbaa198569e0"
+      "url": "https://app.notion.com/p/V2-Commande-diverse-3fa8db15623a8141aa53cbaa198569e0"
     },
     {
       "id": "3fa8db15-623a-81f6-bc00-d6ff464ef2ab",
       "identifiant": "INA-999",
-      "titre": "Commande diverse",
+      "titre": "V2 — Commande diverse",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -4995,7 +6165,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Commande diverse » (EPIC-128, US INA-1156 · INA-1157 · INA-1158, test TEST-93) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -5005,12 +6175,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Commande-diverse-3fa8db15623a81f6bc00d6ff464ef2ab"
+      "url": "https://app.notion.com/p/V2-Commande-diverse-3fa8db15623a81f6bc00d6ff464ef2ab"
     },
     {
       "id": "3fa8db15-623a-81e2-b790-cab1a260c344",
       "identifiant": "INA-998",
-      "titre": "Commande diverse",
+      "titre": "V2 — Commande diverse",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -5031,7 +6201,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer la commande diverse de la fiche client. Cela couvre : les fenêtres « Nouvelle commande diverse » et « Modifier la commande diverse » (saisie ligne par ligne, « Ajouter un produit », tableau des lignes modifiable et réordonnable, totaux) ; la ligne de l'onglet Prestations et son menu ⋮ ; les fenêtres « Voir commande diverse » et « Annuler la commande diverse ».",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Commande diverse » (EPIC-128, US INA-1156 · INA-1157 · INA-1158, test TEST-93) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Développer la commande diverse de la fiche client. Cela couvre : les fenêtres « Nouvelle commande diverse » et « Modifier la commande diverse » (saisie ligne par ligne, « Ajouter un produit », tableau des lignes modifiable et réordonnable, totaux) ; la ligne de l'onglet Prestations et son menu ⋮ ; les fenêtres « Voir commande diverse » et « Annuler la commande diverse ».",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -5041,7 +6211,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Commande-diverse-3fa8db15623a81e2b790cab1a260c344"
+      "url": "https://app.notion.com/p/V2-Commande-diverse-3fa8db15623a81e2b790cab1a260c344"
     },
     {
       "id": "3fa8db15-623a-814b-8c91-fe407e8975ce",
@@ -5931,7 +7101,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer l'action « Copier » du menu « + Actions » du séjour et la fenêtre « Copier le séjour » : mode de création (à la suite, aux mêmes dates, option pour l'année prochaine), séjour d'origine, dates et emplacements du nouveau séjour selon le mode avec leurs messages de blocage, récapitulatif, puis retour sur les Prestations où les copies apparaissent en option.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : « Copier » n'apparaît pas dans le menu « + Actions » du séjour. Revient en V3 (plus tard).</div><div><br></div>Développer l'action « Copier » du menu « + Actions » du séjour et la fenêtre « Copier le séjour » : mode de création (à la suite, aux mêmes dates, option pour l'année prochaine), séjour d'origine, dates et emplacements du nouveau séjour selon le mode avec leurs messages de blocage, récapitulatif, puis retour sur les Prestations où les copies apparaissent en option.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -5967,7 +7137,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements nécessaires pour proposer les dates, les catégories, les emplacements libres et les bornes de la saison suivante selon le mode de copie, calculer le montant de chaque copie, et créer les séjours copiés en option avec les suppléments, participants, véhicules, animaux et commentaire du séjour d'origine, en refusant une copie sur un emplacement occupé ou hors saison.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : « Copier » n'apparaît pas dans le menu « + Actions » du séjour. Revient en V3 (plus tard).</div><div><br></div>Mettre en place les endpoints et traitements nécessaires pour proposer les dates, les catégories, les emplacements libres et les bornes de la saison suivante selon le mode de copie, calculer le montant de chaque copie, et créer les séjours copiés en option avec les suppléments, participants, véhicules, animaux et commentaire du séjour d'origine, en refusant une copie sur un emplacement occupé ou hors saison.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -6003,7 +7173,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : « Copier » n'apparaît pas dans le menu « + Actions » du séjour. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -6039,7 +7209,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer l'action « Transférer » du menu « + Actions » du séjour et la fenêtre « Transférer le séjour » : séjour à transférer, recherche ou création du nouveau client, choix du devenir des paiements déjà encaissés, confirmation « Séjour transféré », reprise du transfert après la création d'une fiche, et mise à jour des deux fiches.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : « Transférer » n'apparaît pas dans le menu « + Actions » du séjour. Revient en V3 (plus tard).</div><div><br></div>Développer l'action « Transférer » du menu « + Actions » du séjour et la fenêtre « Transférer le séjour » : séjour à transférer, recherche ou création du nouveau client, choix du devenir des paiements déjà encaissés, confirmation « Séjour transféré », reprise du transfert après la création d'une fiche, et mise à jour des deux fiches.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -6075,7 +7245,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements nécessaires pour vérifier qu'un séjour peut être transféré, rechercher le nouveau client, faire passer le séjour et tout ce qui lui est rattaché sur la fiche du nouveau client, traiter les paiements déjà encaissés (ils suivent le séjour ou restent au compte d'origine), et mettre à jour le planning, les listes et la comptabilité des deux fiches.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : « Transférer » n'apparaît pas dans le menu « + Actions » du séjour. Revient en V3 (plus tard).</div><div><br></div>Mettre en place les endpoints et traitements nécessaires pour vérifier qu'un séjour peut être transféré, rechercher le nouveau client, faire passer le séjour et tout ce qui lui est rattaché sur la fiche du nouveau client, traiter les paiements déjà encaissés (ils suivent le séjour ou restent au compte d'origine), et mettre à jour le planning, les listes et la comptabilité des deux fiches.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -6111,7 +7281,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : « Transférer » n'apparaît pas dans le menu « + Actions » du séjour. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -7834,9 +9004,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [
-        "FEVRIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -7853,9 +9021,7 @@
       "pointsBlocage": "",
       "explication": "Pour la sortie de la version 2 de NAXI Desk, on va avoir besoin de démasquer/dégriser des menus/fonctions pour qu'elles soient accessibles.",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -7870,9 +9036,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [
-        "FEVRIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -7889,9 +9053,7 @@
       "pointsBlocage": "",
       "explication": "Pour la sortie de la version 1 de NAXI Desk, on va avoir besoin de masquer/griser des menus/fonctions pour qu'elles ne soient pas accessibles.",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -9375,7 +10537,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le palier de fidélité (Or / Argent / Bronze) et l'étoile du bandeau client n'apparaissent pas. Reviennent en V2 (V1 adaptée).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -9411,7 +10573,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le palier de fidélité (Or / Argent / Bronze) et l'étoile du bandeau client n'apparaissent pas. Reviennent en V2 (V1 adaptée).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -9447,7 +10609,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le palier de fidélité (Or / Argent / Bronze) et l'étoile du bandeau client n'apparaissent pas. Reviennent en V2 (V1 adaptée).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Ajout en cours"
@@ -10066,7 +11228,7 @@
     {
       "id": "3d08db15-623a-81fb-a48a-cde4225c59e5",
       "identifiant": "INA-854",
-      "titre": "Action : \"Annulation séjour\"",
+      "titre": "V2 — Action : \"Annulation séjour\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -10087,7 +11249,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements de l'annulation d'un séjour. Il s'agit de : dire quel cas s'applique (annulation impossible, acompte facturé, simple confirmation, fenêtre complète) et renvoyer les sommes versées ; contrôler les montants ; passer le séjour au statut Annulé ; créer la commande diverse facturée, le remboursement ou le paiement non réparti ; libérer l'emplacement, restituer les cautions et supprimer le rendez-vous d'inventaire ; revalider un séjour annulé.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Action : \"Annulation séjour\" » (EPIC-125, US INA-1147 · INA-1148 · INA-1149, test TEST-90) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Mettre en place les endpoints et traitements de l'annulation d'un séjour. Il s'agit de : dire quel cas s'applique (annulation impossible, acompte facturé, simple confirmation, fenêtre complète) et renvoyer les sommes versées ; contrôler les montants ; passer le séjour au statut Annulé ; créer la commande diverse facturée, le remboursement ou le paiement non réparti ; libérer l'emplacement, restituer les cautions et supprimer le rendez-vous d'inventaire ; revalider un séjour annulé.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -10097,12 +11259,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Annulation-s-jour-3d08db15623a81fba48acde4225c59e5"
+      "url": "https://app.notion.com/p/V2-Action-Annulation-s-jour-3d08db15623a81fba48acde4225c59e5"
     },
     {
       "id": "3d08db15-623a-81c8-993e-d9d7c39757ac",
       "identifiant": "INA-853",
-      "titre": "Action : \"Annulation séjour\"",
+      "titre": "V2 — Action : \"Annulation séjour\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -10123,7 +11285,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer l'action « Annuler le séjour » de la vue séjour : fenêtre qui s'adapte à l'état du séjour (annulation impossible, simple confirmation, question sur l'acompte facturé, fenêtre complète avec facturation, remboursement ou somme gardée sur le compte), mise à jour de l'affichage après l'annulation, et fenêtre « Revalider le séjour ».",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Action : \"Annulation séjour\" » (EPIC-125, US INA-1147 · INA-1148 · INA-1149, test TEST-90) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Développer l'action « Annuler le séjour » de la vue séjour : fenêtre qui s'adapte à l'état du séjour (annulation impossible, simple confirmation, question sur l'acompte facturé, fenêtre complète avec facturation, remboursement ou somme gardée sur le compte), mise à jour de l'affichage après l'annulation, et fenêtre « Revalider le séjour ».",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -10133,7 +11295,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Annulation-s-jour-3d08db15623a81c8993ed9d7c39757ac"
+      "url": "https://app.notion.com/p/V2-Action-Annulation-s-jour-3d08db15623a81c8993ed9d7c39757ac"
     },
     {
       "id": "3d08db15-623a-81a9-b38b-f56a975508a8",
@@ -10386,7 +11548,7 @@
     {
       "id": "3cf8db15-623a-814f-990e-d8f0b3439c76",
       "identifiant": "INA-844",
-      "titre": "Action : \"Annulation séjour\"",
+      "titre": "V2 — Action : \"Annulation séjour\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -10407,7 +11569,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Action : \"Annulation séjour\" » (EPIC-125, US INA-1147 · INA-1148 · INA-1149, test TEST-90) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -10417,7 +11579,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Annulation-s-jour-3cf8db15623a814f990ed8f0b3439c76"
+      "url": "https://app.notion.com/p/V2-Action-Annulation-s-jour-3cf8db15623a814f990ed8f0b3439c76"
     },
     {
       "id": "3cf8db15-623a-8176-85a1-e163cf5d543d",
@@ -10926,9 +12088,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "FEVRIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -10943,11 +12103,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix à valider). Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -10962,9 +12120,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "FEVRIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -10979,11 +12135,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix à valider). Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -10998,9 +12152,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "DECEMBRE 26"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -11015,11 +12167,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix à valider). Revient en V3 (plus tard).</div><div><br></div>Ne sera pas fait de suite (à voir pour plus tard)",
       "communication": [],
-      "initialeAjout": [
-        "Débord sprint"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -11246,7 +12396,7 @@
     {
       "id": "3ce8db15-623a-8192-addd-cbdef2ed86e6",
       "identifiant": "INA-815",
-      "titre": "Onglet \"Devis\"",
+      "titre": "V3 — Onglet \"Devis\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -11267,7 +12417,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial) et en V1 adaptée, cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Devis\" » (EPIC-134, US INA-1174 · INA-1175 · INA-1176, test TEST-99) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V3, plus tard) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -11277,12 +12427,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Devis-3ce8db15623a8192adddcbdef2ed86e6"
+      "url": "https://app.notion.com/p/V3-Onglet-Devis-3ce8db15623a8192adddcbdef2ed86e6"
     },
     {
       "id": "3ce8db15-623a-81fd-9392-c2242d72f8f8",
       "identifiant": "INA-814",
-      "titre": "Onglet \"Devis\"",
+      "titre": "V3 — Onglet \"Devis\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -11303,7 +12453,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial) et en V1 adaptée, cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Devis\" » (EPIC-134, US INA-1174 · INA-1175 · INA-1176, test TEST-99) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V3, plus tard) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -11313,12 +12463,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Devis-3ce8db15623a81fd9392c2242d72f8f8"
+      "url": "https://app.notion.com/p/V3-Onglet-Devis-3ce8db15623a81fd9392c2242d72f8f8"
     },
     {
       "id": "3ce8db15-623a-8109-b4a7-ec53dcac4636",
       "identifiant": "INA-812",
-      "titre": "Onglet \"Devis\"",
+      "titre": "V3 — Onglet \"Devis\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -11339,7 +12489,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial) et en V1 adaptée, cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Devis\" » (EPIC-134, US INA-1174 · INA-1175 · INA-1176, test TEST-99) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V3, plus tard) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -11349,12 +12499,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Devis-3ce8db15623a8109b4a7ec53dcac4636"
+      "url": "https://app.notion.com/p/V3-Onglet-Devis-3ce8db15623a8109b4a7ec53dcac4636"
     },
     {
       "id": "3ce8db15-623a-818a-99ba-c38e2af7009b",
       "identifiant": "INA-811",
-      "titre": "Onglet \"Communication\"",
+      "titre": "V2 — Onglet \"Communication\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -11375,7 +12525,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les points d'accès et les traitements serveur pour lister l'historique des courriers d'un client, ouvrir les documents envoyés, envoyer un e-mail ou un SMS relatif au client, à un séjour, à une échéance (ou à un compteur pour l'e-mail) à partir des modèles remplis du camping ou en texte libre, avec documents générés et pièces jointes, en l'enregistrant dans l'historique sauf choix contraire, et supprimer définitivement un courrier.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Communication\" » (EPIC-124, US INA-1144 · INA-1145 · INA-1146, test TEST-89) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Mettre en place les points d'accès et les traitements serveur pour lister l'historique des courriers d'un client, ouvrir les documents envoyés, envoyer un e-mail ou un SMS relatif au client, à un séjour, à une échéance (ou à un compteur pour l'e-mail) à partir des modèles remplis du camping ou en texte libre, avec documents générés et pièces jointes, en l'enregistrant dans l'historique sauf choix contraire, et supprimer définitivement un courrier.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -11385,12 +12535,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Communication-3ce8db15623a818a99bac38e2af7009b"
+      "url": "https://app.notion.com/p/V2-Onglet-Communication-3ce8db15623a818a99bac38e2af7009b"
     },
     {
       "id": "3ce8db15-623a-8131-8e5f-f0617f15f603",
       "identifiant": "INA-810",
-      "titre": "Onglet \"Communication\"",
+      "titre": "V2 — Onglet \"Communication\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -11411,7 +12561,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer l'interface de l'onglet Communication de la fiche client : historique des courriers avec tri, cellule des documents envoyés, ouverture directe des documents, fenêtres d'envoi d'un e-mail et d'un SMS (relatif au client, à un séjour ou à une échéance, modèle ou texte libre, documents et pièces jointes) et fenêtre de suppression d'un courrier.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Communication\" » (EPIC-124, US INA-1144 · INA-1145 · INA-1146, test TEST-89) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Développer l'interface de l'onglet Communication de la fiche client : historique des courriers avec tri, cellule des documents envoyés, ouverture directe des documents, fenêtres d'envoi d'un e-mail et d'un SMS (relatif au client, à un séjour ou à une échéance, modèle ou texte libre, documents et pièces jointes) et fenêtre de suppression d'un courrier.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -11421,12 +12571,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Communication-3ce8db15623a81318e5ff0617f15f603"
+      "url": "https://app.notion.com/p/V2-Onglet-Communication-3ce8db15623a81318e5ff0617f15f603"
     },
     {
       "id": "3ce8db15-623a-8195-8327-e8b72ee6f395",
       "identifiant": "INA-808",
-      "titre": "Onglet \"Communication\"",
+      "titre": "V2 — Onglet \"Communication\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -11447,7 +12597,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Communication\" » (EPIC-124, US INA-1144 · INA-1145 · INA-1146, test TEST-89) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -11457,7 +12607,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Communication-3ce8db15623a81958327e8b72ee6f395"
+      "url": "https://app.notion.com/p/V2-Onglet-Communication-3ce8db15623a81958327e8b72ee6f395"
     },
     {
       "id": "3ce8db15-623a-818c-aebf-e0ed0f0f8984",
@@ -12038,7 +13188,7 @@
     {
       "id": "3ce8db15-623a-8113-a5c9-c1f2189dc011",
       "identifiant": "INA-786",
-      "titre": "Compte commerce (Naxi Commerce)",
+      "titre": "V2 — Compte commerce (Naxi Commerce)",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12059,7 +13209,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements du compte commerce. Il s'agit de : appliquer le paramétrage NAXI Commerce du camping ; créer le compte (un par saison) et calculer ses montants comme un compte prépayé ; gérer les badges ; enregistrer les crédits, la mise à disposition du crédit en non réparti et les remboursements ; supprimer un compte sans vente.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Compte commerce (Naxi Commerce) » (EPIC-131, US INA-1165 · INA-1166 · INA-1167, test TEST-96) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Mettre en place les endpoints et traitements du compte commerce. Il s'agit de : appliquer le paramétrage NAXI Commerce du camping ; créer le compte (un par saison) et calculer ses montants comme un compte prépayé ; gérer les badges ; enregistrer les crédits, la mise à disposition du crédit en non réparti et les remboursements ; supprimer un compte sans vente.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12069,12 +13219,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Compte-commerce-Naxi-Commerce-3ce8db15623a8113a5c9c1f2189dc011"
+      "url": "https://app.notion.com/p/V2-Compte-commerce-Naxi-Commerce-3ce8db15623a8113a5c9c1f2189dc011"
     },
     {
       "id": "3ce8db15-623a-814d-bc10-c794a88699b0",
       "identifiant": "INA-784",
-      "titre": "Compte commerce (Naxi Commerce)",
+      "titre": "V2 — Compte commerce (Naxi Commerce)",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12095,7 +13245,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer le compte commerce de la fiche client. Cela couvre : la création, avec ou sans fenêtre de choix selon le paramétrage ; la ligne de l'onglet Prestations et son menu ⋮ ; la fenêtre du compte (montants, badges, détail des ventes) ; les actions Créditer, Rendre disponible et Rembourser ; la suppression du compte.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Compte commerce (Naxi Commerce) » (EPIC-131, US INA-1165 · INA-1166 · INA-1167, test TEST-96) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Développer le compte commerce de la fiche client. Cela couvre : la création, avec ou sans fenêtre de choix selon le paramétrage ; la ligne de l'onglet Prestations et son menu ⋮ ; la fenêtre du compte (montants, badges, détail des ventes) ; les actions Créditer, Rendre disponible et Rembourser ; la suppression du compte.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12105,12 +13255,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Compte-commerce-Naxi-Commerce-3ce8db15623a814dbc10c794a88699b0"
+      "url": "https://app.notion.com/p/V2-Compte-commerce-Naxi-Commerce-3ce8db15623a814dbc10c794a88699b0"
     },
     {
       "id": "3ce8db15-623a-8168-a45a-ec6ba31d832d",
       "identifiant": "INA-783",
-      "titre": "Compte commerce (Naxi Commerce)",
+      "titre": "V2 — Compte commerce (Naxi Commerce)",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12131,7 +13281,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Compte commerce (Naxi Commerce) » (EPIC-131, US INA-1165 · INA-1166 · INA-1167, test TEST-96) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12141,12 +13291,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Compte-commerce-Naxi-Commerce-3ce8db15623a8168a45aec6ba31d832d"
+      "url": "https://app.notion.com/p/V2-Compte-commerce-Naxi-Commerce-3ce8db15623a8168a45aec6ba31d832d"
     },
     {
       "id": "3ce8db15-623a-81d9-957a-dad12f7c439c",
       "identifiant": "INA-782",
-      "titre": "Compte commerce (Naxi Commerce)",
+      "titre": "V2 — Compte commerce (Naxi Commerce)",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12167,7 +13317,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Compte commerce (Naxi Commerce) » (EPIC-131, US INA-1165 · INA-1166 · INA-1167, test TEST-96) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12177,12 +13327,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Compte-commerce-Naxi-Commerce-3ce8db15623a81d9957adad12f7c439c"
+      "url": "https://app.notion.com/p/V2-Compte-commerce-Naxi-Commerce-3ce8db15623a81d9957adad12f7c439c"
     },
     {
       "id": "3ce8db15-623a-814c-891a-cd0f63bb3304",
       "identifiant": "INA-781",
-      "titre": "Suppléments Hors Séjour",
+      "titre": "V2 — Suppléments Hors Séjour",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12203,7 +13353,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Adapter les endpoints et traitements du séjour au supplément hors séjour. Il s'agit de : l'enregistrer sans hébergement, avec son type de supplément, et sans bloquer d'emplacement ; recalculer ses lignes, ses taxes et la part du T.O ; refuser ce qui n'existe pas pour un supplément ; l'annuler et le revalider comme une prestation hors séjour.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Suppléments Hors Séjour » (EPIC-127, US INA-1153 · INA-1154 · INA-1155, test TEST-92) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Adapter les endpoints et traitements du séjour au supplément hors séjour. Il s'agit de : l'enregistrer sans hébergement, avec son type de supplément, et sans bloquer d'emplacement ; recalculer ses lignes, ses taxes et la part du T.O ; refuser ce qui n'existe pas pour un supplément ; l'annuler et le revalider comme une prestation hors séjour.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12213,12 +13363,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Suppl-ments-Hors-S-jour-3ce8db15623a814c891acd0f63bb3304"
+      "url": "https://app.notion.com/p/V2-Suppl-ments-Hors-S-jour-3ce8db15623a814c891acd0f63bb3304"
     },
     {
       "id": "3ce8db15-623a-817e-a6d0-c41f76d2a363",
       "identifiant": "INA-780",
-      "titre": "Suppléments Hors Séjour",
+      "titre": "V2 — Suppléments Hors Séjour",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12239,7 +13389,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Adapter les écrans du séjour au supplément hors séjour : fenêtres de création et de modification sans tarif ni remises, avec le bloc « Type de supplément » ; ligne et menu ⋮ de l'onglet Prestations ; bandeau, onglets et « + Actions » de la vue ; « Détails du supplément », annulation et revalidation ; affichage dans la fiche du T.O.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Suppléments Hors Séjour » (EPIC-127, US INA-1153 · INA-1154 · INA-1155, test TEST-92) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Adapter les écrans du séjour au supplément hors séjour : fenêtres de création et de modification sans tarif ni remises, avec le bloc « Type de supplément » ; ligne et menu ⋮ de l'onglet Prestations ; bandeau, onglets et « + Actions » de la vue ; « Détails du supplément », annulation et revalidation ; affichage dans la fiche du T.O.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12249,12 +13399,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Suppl-ments-Hors-S-jour-3ce8db15623a817ea6d0c41f76d2a363"
+      "url": "https://app.notion.com/p/V2-Suppl-ments-Hors-S-jour-3ce8db15623a817ea6d0c41f76d2a363"
     },
     {
       "id": "3ce8db15-623a-8145-92da-e2cbba6cc2fd",
       "identifiant": "INA-778",
-      "titre": "Suppléments Hors Séjour",
+      "titre": "V2 — Suppléments Hors Séjour",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12275,7 +13425,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Suppléments Hors Séjour » (EPIC-127, US INA-1153 · INA-1154 · INA-1155, test TEST-92) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12285,12 +13435,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Suppl-ments-Hors-S-jour-3ce8db15623a814592dae2cbba6cc2fd"
+      "url": "https://app.notion.com/p/V2-Suppl-ments-Hors-S-jour-3ce8db15623a814592dae2cbba6cc2fd"
     },
     {
       "id": "3ce8db15-623a-81be-a723-f649b8e547c1",
       "identifiant": "INA-777",
-      "titre": "Suppléments Hors Séjour",
+      "titre": "V2 — Suppléments Hors Séjour",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12311,7 +13461,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Suppléments Hors Séjour » (EPIC-127, US INA-1153 · INA-1154 · INA-1155, test TEST-92) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12321,12 +13471,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Suppl-ments-Hors-S-jour-3ce8db15623a81bea723f649b8e547c1"
+      "url": "https://app.notion.com/p/V2-Suppl-ments-Hors-S-jour-3ce8db15623a81bea723f649b8e547c1"
     },
     {
       "id": "3ce8db15-623a-810e-87f6-d63ab0942782",
       "identifiant": "INA-776",
-      "titre": "Ventes Réception (Hors Séjour)",
+      "titre": "V2 — Ventes Réception (Hors Séjour)",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12347,7 +13497,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Ventes Réception (Hors Séjour) » (EPIC-126, US INA-1150 · INA-1151 · INA-1152, test TEST-91) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12357,7 +13507,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Ventes-R-ception-Hors-S-jour-3ce8db15623a810e87f6d63ab0942782"
+      "url": "https://app.notion.com/p/V2-Ventes-R-ception-Hors-S-jour-3ce8db15623a810e87f6d63ab0942782"
     },
     {
       "id": "3ce8db15-623a-8148-b240-fa9765391377",
@@ -12383,7 +13533,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : la partie devis de la pré-réservation (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche) n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12419,7 +13569,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : la partie devis de la pré-réservation (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche) n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12455,7 +13605,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : la partie devis de la pré-réservation (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche) n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12491,7 +13641,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : la partie devis de la pré-réservation (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche) n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12527,7 +13677,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la Liste des devis disparaît du menu, de la recherche du header et de « À faire » ; un accès direct ramène au tableau de bord. Les devis du client restent consultables dans l'onglet Devis de la fiche client. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12542,7 +13692,7 @@
     {
       "id": "3ce8db15-623a-8171-a182-d6cf8fcf003a",
       "identifiant": "INA-769",
-      "titre": "Ventes Réception (Hors Séjour)",
+      "titre": "V2 — Ventes Réception (Hors Séjour)",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12563,7 +13713,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements de la vente réception hors séjour. Il s'agit de : enregistrer la vente sur le compte du client, comme un ticket de l'historique ; renvoyer ses articles et ses paiements ; la modifier tant qu'elle n'est pas entièrement facturée ; contrôler l'encaissement, la facturation et l'annulation, avec le paiement gardé en non réparti.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Ventes Réception (Hors Séjour) » (EPIC-126, US INA-1150 · INA-1151 · INA-1152, test TEST-91) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Mettre en place les endpoints et traitements de la vente réception hors séjour. Il s'agit de : enregistrer la vente sur le compte du client, comme un ticket de l'historique ; renvoyer ses articles et ses paiements ; la modifier tant qu'elle n'est pas entièrement facturée ; contrôler l'encaissement, la facturation et l'annulation, avec le paiement gardé en non réparti.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12573,12 +13723,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Ventes-R-ception-Hors-S-jour-3ce8db15623a8171a182d6cf8fcf003a"
+      "url": "https://app.notion.com/p/V2-Ventes-R-ception-Hors-S-jour-3ce8db15623a8171a182d6cf8fcf003a"
     },
     {
       "id": "3ce8db15-623a-81b2-8c4e-cd13f77ea85b",
       "identifiant": "INA-768",
-      "titre": "Ventes Réception (Hors Séjour)",
+      "titre": "V2 — Ventes Réception (Hors Séjour)",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12599,7 +13749,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer la vente réception hors séjour dans la fiche client. Cela couvre : la création depuis « Nouvelle prestation », avec le transfert imposé sur le client de la fiche, et le transfert depuis la caisse ; la ligne de l'onglet Prestations et son menu ⋮ ; la modification dans le panneau de la caisse ; les fenêtres « Voir vente » et « Annuler la vente réception ».",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Ventes Réception (Hors Séjour) » (EPIC-126, US INA-1150 · INA-1151 · INA-1152, test TEST-91) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>Développer la vente réception hors séjour dans la fiche client. Cela couvre : la création depuis « Nouvelle prestation », avec le transfert imposé sur le client de la fiche, et le transfert depuis la caisse ; la ligne de l'onglet Prestations et son menu ⋮ ; la modification dans le panneau de la caisse ; les fenêtres « Voir vente » et « Annuler la vente réception ».",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12609,7 +13759,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Ventes-R-ception-Hors-S-jour-3ce8db15623a81b28c4ecd13f77ea85b"
+      "url": "https://app.notion.com/p/V2-Ventes-R-ception-Hors-S-jour-3ce8db15623a81b28c4ecd13f77ea85b"
     },
     {
       "id": "3ce8db15-623a-81c5-882a-d28f2be90062",
@@ -12635,7 +13785,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la Liste des devis disparaît du menu, de la recherche du header et de « À faire » ; un accès direct ramène au tableau de bord. Les devis du client restent consultables dans l'onglet Devis de la fiche client. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12650,7 +13800,7 @@
     {
       "id": "3ce8db15-623a-8144-9459-e5d20a153ca9",
       "identifiant": "INA-765",
-      "titre": "Ventes Réception (Hors Séjour)",
+      "titre": "V2 — Ventes Réception (Hors Séjour)",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12671,7 +13821,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), cette fonctionnalité est livrée en consultation seule par le lot « V1 — Ventes Réception (Hors Séjour) » (EPIC-126, US INA-1150 · INA-1151 · INA-1152, test TEST-91) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V2, V1 adaptée) apporte les actions.</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12681,7 +13831,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Ventes-R-ception-Hors-S-jour-3ce8db15623a81449459e5d20a153ca9"
+      "url": "https://app.notion.com/p/V2-Ventes-R-ception-Hors-S-jour-3ce8db15623a81449459e5d20a153ca9"
     },
     {
       "id": "3ce8db15-623a-8193-a220-c40f6bb3b35b",
@@ -12707,7 +13857,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la Liste des devis disparaît du menu, de la recherche du header et de « À faire » ; un accès direct ramène au tableau de bord. Les devis du client restent consultables dans l'onglet Devis de la fiche client. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12743,7 +13893,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la Liste des devis disparaît du menu, de la recherche du header et de « À faire » ; un accès direct ramène au tableau de bord. Les devis du client restent consultables dans l'onglet Devis de la fiche client. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12779,7 +13929,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements de la pré-réservation. Il s'agit de : rechercher et créer le client ; enregistrer un séjour en Option (avec ou sans emplacement) ou un devis, y compris sans fiche client ; envoyer le devis par mail avec le modèle choisi ; contrôler les règles de ventes et les organismes autorisés. Les calculs sont communs avec « Nouveau séjour ».",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 (lien commercial) : le bouton « + » Pré-réservation du rail droit n'apparaît pas, et dans le planning le choix « Préréservation » de « Nouvelle période » est remplacé par « Séjour ». La pré-réservation revient en V2 (V1 adaptée) sans sa partie devis (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche), qui ne revient qu'avec les devis (V3, plus tard).</div><div><br></div>Mettre en place les endpoints et traitements de la pré-réservation. Il s'agit de : rechercher et créer le client ; enregistrer un séjour en Option (avec ou sans emplacement) ou un devis, y compris sans fiche client ; envoyer le devis par mail avec le modèle choisi ; contrôler les règles de ventes et les organismes autorisés. Les calculs sont communs avec « Nouveau séjour ».",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12815,7 +13965,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer la pré-réservation : panneau du rail de droite et fenêtre ouverte depuis le planning, bloc Client (recherche, nouveau client, devis sans fiche client), enregistrement en séjour ou en devis, écrans « Séjour enregistré » et « Devis enregistré » avec l'envoi du devis par mail, saisie gardée et retour à l'écran d'origine. Les blocs communs reprennent ceux de « Nouveau séjour ».",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 (lien commercial) : le bouton « + » Pré-réservation du rail droit n'apparaît pas, et dans le planning le choix « Préréservation » de « Nouvelle période » est remplacé par « Séjour ». La pré-réservation revient en V2 (V1 adaptée) sans sa partie devis (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche), qui ne revient qu'avec les devis (V3, plus tard).</div><div><br></div>Développer la pré-réservation : panneau du rail de droite et fenêtre ouverte depuis le planning, bloc Client (recherche, nouveau client, devis sans fiche client), enregistrement en séjour ou en devis, écrans « Séjour enregistré » et « Devis enregistré » avec l'envoi du devis par mail, saisie gardée et retour à l'écran d'origine. Les blocs communs reprennent ceux de « Nouveau séjour ».",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12851,7 +14001,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 (lien commercial) : le bouton « + » Pré-réservation du rail droit n'apparaît pas, et dans le planning le choix « Préréservation » de « Nouvelle période » est remplacé par « Séjour ». La pré-réservation revient en V2 (V1 adaptée) sans sa partie devis (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche), qui ne revient qu'avec les devis (V3, plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -12887,7 +14037,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Indisponibilités » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12923,7 +14073,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Indisponibilités » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -12942,9 +14092,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "DECEMBRE 26"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -12959,11 +14107,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Indisponibilités » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Débord sprint"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -12978,9 +14124,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "JANVIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -12995,11 +14139,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Cautions » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -13014,9 +14156,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "JANVIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -13031,11 +14171,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Cautions » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -13050,9 +14188,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "DECEMBRE 26"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -13067,11 +14203,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Cautions » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Débord sprint"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -13086,9 +14220,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "JANVIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -13103,11 +14235,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Recherche disponibilité » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -13122,9 +14252,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "JANVIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -13139,11 +14267,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Recherche disponibilité » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -13570,7 +14696,7 @@
     {
       "id": "3bc8db15-623a-81d8-a90c-fa4a7ca59ea5",
       "identifiant": "INA-733",
-      "titre": "Demandes à traiter",
+      "titre": "V3 — Demandes à traiter",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -13591,7 +14717,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Mettre en place les endpoints et traitements nécessaires pour charger les demandes à traiter avec leurs données complètes, rapprocher et mettre à jour les fiches clients, calculer les disponibilités d'emplacements et les tarifs, persister les validations et refus par type de demande et déclencher les traitements associés (e-mail, paiement, facturation).",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 et en V1 adaptée, seul le bouton du rail avec le nombre de demandes en attente est livré, par le lot « V1 — Demandes à traiter » (EPIC-133, US INA-1171 · INA-1172 · INA-1173, test TEST-98) ; le clic ouvre la version classique. Ce lot-ci (V3, plus tard) apporte le panneau complet.</div><div><br></div>Mettre en place les endpoints et traitements nécessaires pour charger les demandes à traiter avec leurs données complètes, rapprocher et mettre à jour les fiches clients, calculer les disponibilités d'emplacements et les tarifs, persister les validations et refus par type de demande et déclencher les traitements associés (e-mail, paiement, facturation).",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -13601,12 +14727,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Demandes-traiter-3bc8db15623a81d8a90cfa4a7ca59ea5"
+      "url": "https://app.notion.com/p/V3-Demandes-traiter-3bc8db15623a81d8a90cfa4a7ca59ea5"
     },
     {
       "id": "3bc8db15-623a-8184-9792-d6bfe3cc5581",
       "identifiant": "INA-732",
-      "titre": "Demandes à traiter",
+      "titre": "V3 — Demandes à traiter",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
@@ -13627,7 +14753,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Développer l'interface du panneau : liste des demandes avec filtres et signalétique, parcours de traitement par étapes avec stepper adapté au type de demande (rapprochement client, choix d'emplacement, traitements e-mail/paiement/facturation), flux de refus, récapitulatifs de confirmation et écrans de succès.",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 et en V1 adaptée, seul le bouton du rail avec le nombre de demandes en attente est livré, par le lot « V1 — Demandes à traiter » (EPIC-133, US INA-1171 · INA-1172 · INA-1173, test TEST-98) ; le clic ouvre la version classique. Ce lot-ci (V3, plus tard) apporte le panneau complet.</div><div><br></div>Développer l'interface du panneau : liste des demandes avec filtres et signalétique, parcours de traitement par étapes avec stepper adapté au type de demande (rapprochement client, choix d'emplacement, traitements e-mail/paiement/facturation), flux de refus, récapitulatifs de confirmation et écrans de succès.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -13637,7 +14763,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Demandes-traiter-3bc8db15623a81849792d6bfe3cc5581"
+      "url": "https://app.notion.com/p/V3-Demandes-traiter-3bc8db15623a81849792d6bfe3cc5581"
     },
     {
       "id": "3bb8db15-623a-81ed-8057-e273d3090a72",
@@ -14568,9 +15694,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "NOVEMBRE 26"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [],
       "client": "",
@@ -14583,11 +15707,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Analyser les besoins fonctionnels et techniques pour la fenêtre de sélection des emplacements, même si elle ne sera pas reportée dans le projet Top Line. Identifier les impacts éventuels et documenter les spécificités.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Recherche disponibilité » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div><p>Analyser les besoins fonctionnels et techniques pour la fenêtre de sélection des emplacements, même si elle ne sera pas reportée dans le projet Top Line. Identifier les impacts éventuels et documenter les spécificités.</p>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -14602,9 +15724,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "DECEMBRE 26"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [],
       "client": "",
@@ -14617,11 +15737,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Réaliser une analyse fonctionnelle et technique du module Paramétrage des modes de paiement afin de définir les besoins, les flux, et les interactions avec les autres modules.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Caisse & Paiements » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div><p>Réaliser une analyse fonctionnelle et technique du module Paramétrage des modes de paiement afin de définir les besoins, les flux, et les interactions avec les autres modules.</p>",
       "communication": [],
-      "initialeAjout": [
-        "Débord sprint"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -14636,9 +15754,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "DECEMBRE 26"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [],
       "client": "",
@@ -14651,11 +15767,9 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Concevoir l'interface utilisateur pour la fenêtre de paramétrage des critères prédéfinis sur les emplacements, en tenant compte de la sélection des catégories à afficher et de l'intégration avec les autres fenêtres concernées.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Recherche disponibilité » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div><p>Concevoir l'interface utilisateur pour la fenêtre de paramétrage des critères prédéfinis sur les emplacements, en tenant compte de la sélection des catégories à afficher et de l'intégration avec les autres fenêtres concernées.</p>",
       "communication": [],
-      "initialeAjout": [
-        "Débord sprint"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -14685,7 +15799,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Analyser en détail les besoins fonctionnels et techniques pour la fenêtre de planning, en se basant sur les fonctionnalités listées pour la V1 (sélection par catégories, zoom semaine/mois, couleurs, pictogrammes, etc.). Identifier les contraintes, dépendances et priorités.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), dans la fenêtre « Nouvelle période » ouverte depuis une période sélectionnée sur le planning, le choix « Préréservation » est remplacé par « Séjour » (« Recherche client puis séjour ») : la fenêtre « Nouveau séjour » s'ouvre sur la recherche du client (ou sa création avec « + »), avec l'emplacement et les dates de la période déjà repris, sans partie devis ; à l'enregistrement, « Séjour enregistré » propose « Ouvrir le séjour » ou « Fermer », et le séjour apparaît sur le planning. Le choix « Indisponibilité » ne change pas. Le choix « Préréservation » revient en V2 (V1 adaptée).</div><div><br></div><p>Analyser en détail les besoins fonctionnels et techniques pour la fenêtre de planning, en se basant sur les fonctionnalités listées pour la V1 (sélection par catégories, zoom semaine/mois, couleurs, pictogrammes, etc.). Identifier les contraintes, dépendances et priorités.</p>",
       "communication": [],
       "initialeAjout": [],
       "versionInter": "",
@@ -14717,7 +15831,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Développer la logique back-end pour la gestion du planning : gestion des filtres, des statuts, des séjours, des indisponibilités, des droits opérateur, de la persistance des préférences utilisateur (règles d’affichage), et des interactions avec la base de données.</p><p><b>US Jira liée:</b> <a href=\"https://inaxel.atlassian.net/browse/TL-334\">TL-334</a></p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), dans la fenêtre « Nouvelle période » ouverte depuis une période sélectionnée sur le planning, le choix « Préréservation » est remplacé par « Séjour » (« Recherche client puis séjour ») : la fenêtre « Nouveau séjour » s'ouvre sur la recherche du client (ou sa création avec « + »), avec l'emplacement et les dates de la période déjà repris, sans partie devis ; à l'enregistrement, « Séjour enregistré » propose « Ouvrir le séjour » ou « Fermer », et le séjour apparaît sur le planning. Le choix « Indisponibilité » ne change pas. Le choix « Préréservation » revient en V2 (V1 adaptée).</div><div><br></div><p>Développer la logique back-end pour la gestion du planning : gestion des filtres, des statuts, des séjours, des indisponibilités, des droits opérateur, de la persistance des préférences utilisateur (règles d’affichage), et des interactions avec la base de données.</p><p><b>US Jira liée:</b> <a href=\"https://inaxel.atlassian.net/browse/TL-334\">TL-334</a></p>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -14751,7 +15865,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Développer l’interface utilisateur de la fenêtre de planning, intégrant les fonctionnalités de sélection, zoom, filtres, affichage des informations, interactions (clic, glisser-déposer), pictogrammes, codes couleurs, boutons d’action, et impression.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), dans la fenêtre « Nouvelle période » ouverte depuis une période sélectionnée sur le planning, le choix « Préréservation » est remplacé par « Séjour » (« Recherche client puis séjour ») : la fenêtre « Nouveau séjour » s'ouvre sur la recherche du client (ou sa création avec « + »), avec l'emplacement et les dates de la période déjà repris, sans partie devis ; à l'enregistrement, « Séjour enregistré » propose « Ouvrir le séjour » ou « Fermer », et le séjour apparaît sur le planning. Le choix « Indisponibilité » ne change pas. Le choix « Préréservation » revient en V2 (V1 adaptée).</div><div><br></div><p>Développer l’interface utilisateur de la fenêtre de planning, intégrant les fonctionnalités de sélection, zoom, filtres, affichage des informations, interactions (clic, glisser-déposer), pictogrammes, codes couleurs, boutons d’action, et impression.</p>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -14785,7 +15899,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Créer un prototype interactif de la fenêtre de planning pour valider les parcours utilisateurs, l'affichage des informations (catégories, pictogrammes, statuts, etc.) et les interactions principales (sélection, zoom, affichage, etc.).</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial), dans la fenêtre « Nouvelle période » ouverte depuis une période sélectionnée sur le planning, le choix « Préréservation » est remplacé par « Séjour » (« Recherche client puis séjour ») : la fenêtre « Nouveau séjour » s'ouvre sur la recherche du client (ou sa création avec « + »), avec l'emplacement et les dates de la période déjà repris, sans partie devis ; à l'enregistrement, « Séjour enregistré » propose « Ouvrir le séjour » ou « Fermer », et le séjour apparaît sur le planning. Le choix « Indisponibilité » ne change pas. Le choix « Préréservation » revient en V2 (V1 adaptée).</div><div><br></div><p>Créer un prototype interactif de la fenêtre de planning pour valider les parcours utilisateurs, l'affichage des informations (catégories, pictogrammes, statuts, etc.) et les interactions principales (sélection, zoom, affichage, etc.).</p>",
       "communication": [],
       "initialeAjout": [],
       "versionInter": "",
@@ -15158,7 +16272,7 @@
     {
       "id": "3b28db15-623a-81f0-86aa-dd2f44bd6a1e",
       "identifiant": "INA-666",
-      "titre": "Réservations en ligne",
+      "titre": "V3 — Réservations en ligne",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -15177,7 +16291,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Analyser les besoins fonctionnels et techniques pour la gestion des réservations en ligne, y compris la réception, l'affichage, le traitement, les annulations et la validation des paiements.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 et en V1 adaptée, seul le bouton du rail avec le nombre de demandes en attente est livré, par le lot « V1 — Demandes à traiter » (EPIC-133, US INA-1171 · INA-1172 · INA-1173, test TEST-98) ; le clic ouvre la version classique. Ce lot-ci (V3, plus tard) apporte le panneau complet.</div><div><br></div><p>Analyser les besoins fonctionnels et techniques pour la gestion des réservations en ligne, y compris la réception, l'affichage, le traitement, les annulations et la validation des paiements.</p>",
       "communication": [],
       "initialeAjout": [],
       "versionInter": "",
@@ -15185,12 +16299,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/R-servations-en-ligne-3b28db15623a81f086aadd2f44bd6a1e"
+      "url": "https://app.notion.com/p/V3-R-servations-en-ligne-3b28db15623a81f086aadd2f44bd6a1e"
     },
     {
       "id": "3b28db15-623a-8182-810c-f0edeb9cb1e4",
       "identifiant": "INA-665",
-      "titre": "Réservations en ligne",
+      "titre": "V3 — Réservations en ligne",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -15209,7 +16323,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Concevoir l'interface utilisateur et les flux pour la fenêtre de gestion des réservations en ligne, en intégrant la gestion des annulations et la validation des paiements.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 et en V1 adaptée, seul le bouton du rail avec le nombre de demandes en attente est livré, par le lot « V1 — Demandes à traiter » (EPIC-133, US INA-1171 · INA-1172 · INA-1173, test TEST-98) ; le clic ouvre la version classique. Ce lot-ci (V3, plus tard) apporte le panneau complet.</div><div><br></div><p>Concevoir l'interface utilisateur et les flux pour la fenêtre de gestion des réservations en ligne, en intégrant la gestion des annulations et la validation des paiements.</p>",
       "communication": [],
       "initialeAjout": [],
       "versionInter": "",
@@ -15217,7 +16331,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/R-servations-en-ligne-3b28db15623a8182810cf0edeb9cb1e4"
+      "url": "https://app.notion.com/p/V3-R-servations-en-ligne-3b28db15623a8182810cf0edeb9cb1e4"
     },
     {
       "id": "3b28db15-623a-8118-8e7c-ea675bbca67e",
@@ -15805,7 +16919,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Analyser les besoins fonctionnels et techniques pour la fenêtre 'moniteur contrôle d'accès', incluant la gestion des deux onglets (NAXI Code et NAXI Cam) et la visualisation des passages aux barrières.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bouton Contrôle d'accès du rail droit n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div><p>Analyser les besoins fonctionnels et techniques pour la fenêtre 'moniteur contrôle d'accès', incluant la gestion des deux onglets (NAXI Code et NAXI Cam) et la visualisation des passages aux barrières.</p>",
       "communication": [],
       "initialeAjout": [],
       "versionInter": "",
@@ -15837,7 +16951,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Développer la logique backend pour la fenêtre 'moniteur contrôle d'accès', incluant la gestion des deux onglets (NAXI Code et NAXI Cam), la récupération et l'affichage des passages aux barrières, la gestion des boutons d'ouverture, et l'intégration des informations spécifiques (numéro du point d’accès, nom/prénom, validation, plaque d’immatriculation ou code selon l’onglet).</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bouton Contrôle d'accès du rail droit n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div><p>Développer la logique backend pour la fenêtre 'moniteur contrôle d'accès', incluant la gestion des deux onglets (NAXI Code et NAXI Cam), la récupération et l'affichage des passages aux barrières, la gestion des boutons d'ouverture, et l'intégration des informations spécifiques (numéro du point d’accès, nom/prénom, validation, plaque d’immatriculation ou code selon l’onglet).</p>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -15871,7 +16985,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Implémenter l’interface utilisateur de la fenêtre 'moniteur contrôle d'accès' avec deux onglets distincts (NAXI Code et NAXI Cam), affichage des colonnes requises, gestion des boutons d’ouverture pour chaque point d’accès, et intégration avec le backend.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bouton Contrôle d'accès du rail droit n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div><p>Implémenter l’interface utilisateur de la fenêtre 'moniteur contrôle d'accès' avec deux onglets distincts (NAXI Code et NAXI Cam), affichage des colonnes requises, gestion des boutons d’ouverture pour chaque point d’accès, et intégration avec le backend.</p>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -15905,7 +17019,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<p>Concevoir l'interface utilisateur de la fenêtre 'contrôle d'accès' avec deux onglets distincts pour NAXI Code et NAXI Cam, en tenant compte de l'expérience utilisateur et de la clarté des informations affichées.</p>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le bouton Contrôle d'accès du rail droit n'apparaît pas. Revient en V2 (V1 adaptée).</div><div><br></div><p>Concevoir l'interface utilisateur de la fenêtre 'contrôle d'accès' avec deux onglets distincts pour NAXI Code et NAXI Cam, en tenant compte de l'expérience utilisateur et de la clarté des informations affichées.</p>",
       "communication": [],
       "initialeAjout": [],
       "versionInter": "",
@@ -26394,7 +27508,7 @@
       "persPoTest": [],
       "pointAvancement": 0.5,
       "pointsBlocage": "en attente retour CiS (relance 17/04)",
-      "explication": "<div>En tant que PO,</div><div><br></div><div>je souhaite que les coordonnées clients scannées sur CheckIn Scan soient importées dans NAXI Gestion sur la fiche client</div><div><br></div><div><b>Contexte</b></div><div><i><b>Contexte Général</b></i> <i><b>:</b></i></div><div><br></div><div><i>Voir Epic</i></div><div><br></div><div><i><b>Contexte pour cette US</b></i> :</div><div><br></div><div>Côté web, ils vont faire en sorte de récupérer les informations clients auprès de Check In Scan et de les envoyer à NAXI Gestion → voir Epic CONNECT-633 pour le détail des étapes à réaliser.</div><div><br></div><div>Dans NAXI Gestion, lorsqu’on a la spécif ESPAGNE, on a sur l’onglet fiche de la fiche client, la possibilité de renseigner toutes les informations des pièces d’identité</div><div><br></div><div>[capture dans Jira]</div>",
+      "explication": "<div>En tant que PO,</div><div><br></div><div>je souhaite que les coordonnées clients scannées sur CheckIn Scan soient importées dans NAXI Gestion sur la fiche client</div><div><br></div><div><b>Contexte</b></div><div><i><b>Contexte Général</b></i> <i><b>:</b></i></div><div><br></div><div><i>Voir Epic</i></div><div><br></div><div><i><b>Contexte pour cette US</b></i> :</div><div><br></div><div>Côté web, ils vont faire en sorte de récupérer les informations clients auprès de Check In Scan et de les envoyer à NAXI Gestion → voir Epic CONNECT-633 pour le détail des étapes à réaliser.</div><div><br></div><div>Dans NAXI Gestion, lorsqu’on a la spécif ESPAGNE, on a sur l’onglet fiche de la fiche client, la possibilité de renseigner toutes les informations des pièces d’identité</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/e8d4ca64a4e64482811c1f9ba7d46eef\" style=\"opacity: 1; max-width: 100%; width: 61.3437%; height: auto;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -48924,7 +50038,7 @@
     ]
   },
   "counts": {
-    "classique": 924,
+    "classique": 960,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
