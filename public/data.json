@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:51:04.604Z",
+  "generatedAt": "2026-12-04T18:29:31.232Z",
   "classique": [
     {
       "id": "42c8db15-623a-81a1-8463-f60390181ced",
@@ -8,7 +8,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -25,7 +27,9 @@
       "pointsBlocage": "",
       "explication": "Aucun transfert d'une vente réception vers un compte client en V1 ; l'encaissement immédiat reste celui de l'épic d'origine.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -40,7 +44,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -57,7 +63,9 @@
       "pointsBlocage": "",
       "explication": "Griser dans la caisse le choix de paiement « Transfert vers un compte client » avec la bulle pour la V1, le reste de la caisse restant celui de l'épic d'origine.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -72,7 +80,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -89,7 +99,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans la caisse (ventes réception) : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -104,7 +116,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -121,7 +135,9 @@
       "pointsBlocage": "",
       "explication": "Enregistrer un séjour créé depuis le planning avec le client choisi (ou créé), l'emplacement et les dates de la période sélectionnée.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -136,7 +152,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -153,7 +171,9 @@
       "pointsBlocage": "",
       "explication": "Ouvrir la fenêtre « Nouveau séjour » depuis le planning en V1 : recherche du client d'abord, emplacement et dates repris de la période, message « Séjour enregistré » à la fin.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -168,7 +188,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -185,7 +207,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans la création d'un nouveau séjour : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -200,7 +224,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -217,7 +243,9 @@
       "pointsBlocage": "",
       "explication": "Permettre la création d'un séjour depuis une période sélectionnée sur le planning (client, emplacement, dates) et son affichage sur le planning, sans la pré-réservation, livrée avec la V1 adaptée.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -232,7 +260,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -249,7 +279,9 @@
       "pointsBlocage": "",
       "explication": "Adapter la fenêtre « Nouvelle période » du planning pour la V1 : choix « Séjour » à la place de « Préréservation », ouverture de « Nouveau séjour » avec l'emplacement et les dates repris, séjour posé sur le planning après enregistrement.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -264,7 +296,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -281,7 +315,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans le planning des emplacements : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -296,7 +332,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -313,7 +351,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture toutes les prestations du client, sans les traitements de création, de modification, de facturation et d'encaissement des prestations hors séjour, livrés avec la V1 adaptée.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -328,7 +368,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -345,7 +387,9 @@
       "pointsBlocage": "",
       "explication": "Adapter l'onglet « Prestations » pour la V1 : seul « Séjour » disponible dans « Nouvelle prestation », actions des autres types de lignes grisées avec la bulle, ces lignes exclues de « Facturer (n) » / « Encaisser (n) ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -360,7 +404,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -377,7 +423,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans l'onglet « Prestations » de la fiche client : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -392,7 +440,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -409,7 +459,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture le rendez-vous d'inventaire du séjour, sans les accès du séjour ni les traitements de prise, modification et suppression de rendez-vous, livrés avec la V1 adaptée.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -424,7 +476,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -441,7 +495,9 @@
       "pointsBlocage": "",
       "explication": "Adapter l'onglet « Autres infos » pour la V1 : sans bloc Contrôle d'accès, avec les actions du bloc Inventaire grisées avec la bulle.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -456,7 +512,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -473,7 +531,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans l'onglet « Autres infos » du séjour : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -488,7 +548,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -505,7 +567,9 @@
       "pointsBlocage": "",
       "explication": "Ne pas exposer en V1 l'étape de ménage du séjour ni les traitements de copie, de transfert, d'envoi de mail, d'annulation et de revalidation ; le reste de la vue séjour reste celui de l'épic d'origine.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -520,7 +584,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -537,7 +603,9 @@
       "pointsBlocage": "",
       "explication": "Adapter le bandeau et le menu « + Actions » de la vue séjour pour la V1 : sans Copier, Transférer ni pastille de ménage, avec Envoyer un mail, Annuler le séjour et Revalider grisés avec la bulle.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -552,7 +620,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -569,7 +639,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans la vue séjour (menu et bandeau) : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -584,7 +656,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -601,7 +675,9 @@
       "pointsBlocage": "",
       "explication": "Ne pas exposer en V1 les données de la Vue d'ensemble, de la fidélité du bandeau et du contrôle d'accès du client ; le reste de la fiche reste celui de l'épic d'origine.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -616,7 +692,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -633,7 +711,9 @@
       "pointsBlocage": "",
       "explication": "Adapter le menu et le bandeau de la fiche client pour la V1 : sans Vue d'ensemble (ouverture sur Prestations), sans fidélité ni contrôle d'accès dans le bandeau.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -648,7 +728,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -665,7 +747,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans la fiche client (menu et bandeau) : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -680,7 +764,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -697,7 +783,9 @@
       "pointsBlocage": "",
       "explication": "Aucun nouveau traitement : le menu, le rail et le header de la V1 utilisent les données de l'épic d'origine, sans les accès aux fonctionnalités masquées.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -712,7 +800,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -729,7 +819,9 @@
       "pointsBlocage": "",
       "explication": "Adapter le menu latéral, le rail droit et le header pour la V1 : retirer la Liste des devis, les boutons Pré-réservation et Contrôle d'accès, et faire ouvrir la version classique par « Demandes à traiter ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -744,7 +836,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -761,7 +855,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans le menu, le rail et le header : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -776,7 +872,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -793,7 +891,9 @@
       "pointsBlocage": "",
       "explication": "Ne pas exposer les compteurs de devis de la To Do Liste en V1 ; les autres compteurs restent ceux de l'épic d'origine.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -808,7 +908,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -825,7 +927,9 @@
       "pointsBlocage": "",
       "explication": "Retirer du panneau « À faire » la paire de compteurs des devis pour la V1, le reste du panneau restant celui de l'épic d'origine.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -840,7 +944,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -857,7 +963,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans la To Do Liste : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -872,7 +980,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -889,7 +999,9 @@
       "pointsBlocage": "",
       "explication": "Ne pas exposer les compteurs de devis du bloc « À faire » en V1 ; les autres compteurs restent ceux de l'épic d'origine.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -904,7 +1016,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -921,7 +1035,9 @@
       "pointsBlocage": "",
       "explication": "Retirer du bloc « À faire » du tableau de bord la paire de compteurs des devis pour la V1, le reste du tableau de bord restant celui de l'épic d'origine.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -936,7 +1052,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -953,7 +1071,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype ce qui change en V1 dans le tableau de bord : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -968,7 +1088,9 @@
       "classification": null,
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Cod & Cam"
@@ -983,9 +1105,11 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Impossible d'activer les plaques d'immatriculation lorsque :&nbsp;<div><br></div><div>1. Etre sur une base de données SQL&nbsp;</div><div>2. S'assurer d'avoir une licence et une config NAXICAM reliée à NAXI Gestion</div><div>3. Avoir sur sa saison 2026 des résidents ayant une plaque d'immatriculation d'enregistrée</div><div>4. Se rendre ensuite sur la saison 2027 / Menu Administration : NAXI Cam : Activation des immat. Résident</div><div>5. Dans la combo, choisir l'exercice 2026</div><div>6. Lancer la recherche</div><div>7. NAXI mouline alors sans fin et le traitement n'aboutit pas.</div><div><br></div><div>Après analyse sur le serveur SQL de CHADOTEL, on constate en effet que la requête n'est pas optimisée :&nbsp;<br><br><i>SELECT `cmid`,`cmcodsoc`,`cmcodexe`,`cmclient`,`cmtypcom`,`cmdatcom`,`cmtarif`,`cmetat`,`cmttc`,`cmbrut`,`cmrem`,`cmregle`,`cmdatdeb`,`cmdatfin`,`cmtypsej`,`cmstatut`,`cmto`,`cmto_allot`,`cmref`,`cmpermut`,`cmresa`,`cmtexte`,`cmmtcli`,`cmto_mt`,`cmto_regle`,`cmmtbase`,`cmmtsuppl`,`cmmttax`,`cmtofact`,`cmmtprod`,`cmmtfrais`,`cmfamille`,`cmaccdem`,`cmmtassu`,`cmdatefact`,`cmnumfac`,`cmeche`,`cmtotfact`,`cmdatmod`,`cmopecre`,`cmopmod`,`cmresaweb`,`cmto_rem`,`cmcomloc`,`cmrepttc`,`cmtrack`,`cmcodpro`,`cmautres`,`cm_condpermut`,`cmempl`,`cmheudep`,`cmfidaqui`,`cmfiduti`,`cmdatval`,`cmpromoid`,`cmvacaf`,`cmcampingcheque`,`cmid_crmsh`,`cmcom2`,`cmmajoration`,`cmverstarif`,`cmtypefl`,`cmexpcrm`,`cmproductname`,`cmdestination`,`cmdetailcalc`,`cmyield`,`cmcontratassur`,`cmestimateid`,`cmexpsrv`,`cmsuppl`,`cmcateg`,`cmarrivtard`,`cmprecheck`,`cmmtbaseHT`,`cmcptfid`,`cmcptfiduti`,`cm_canal`,`cm_idcaution`,`cmnumdevis`,`cmnbecheNS`,`cmmthorspromo`,`cmmtpromo`,`compte_commerce_bloque` FROM `command` WHERE `cmcodsoc`&gt;'ERR' OR `cmcodsoc`='ERR' AND (`cmcodexe`&gt;'2027' OR `cmcodexe`='2027' AND `cmclient`&gt;4238 ) ORDER BY 2 , 3 , 4 , 1 , 17 , 63 , 70 , 5 , 6 , 7 , 8 , 9 , 10 , 11 , 12 , 13 , 14 , 15 , 16 , 18 , 19 , 20 , 21 , 23 , 24 , 25 , 26 , 27 , 28 , 29 , 30 , 31 , 32 , 33 , 34 , 35 , 36 , 37 , 38 , 39 , 40 , 41 , 42 , 43 , 44 , 45 , 46 , 47 , 48 , 50 , 51 , 52 , 53 , 54 , 55 , 56 , 57 , 58 , 60 , 61 , 62 , 64 , 65 , 67 , 68 , 69 , 72 , 73 , 74 , 75 , 76 , 77 , 78 , 79 , 80 , 81 , 82 , 83 , 84</i></div><div><br></div><div>-&gt; Il passe commande après commande ce qui n'est pas du tout optimisé.</div><div><br></div><div><b>Reproduit sur la base de données de CIELA</b></div>",
+      "explication": "Impossible d'activer les plaques d'immatriculation lorsque :&nbsp;<div><br></div><div>1. Etre sur une base de données SQL&nbsp;</div><div>2. S'assurer d'avoir une licence et une config NAXICAM reliée à NAXI Gestion</div><div>3. Avoir sur sa saison 2026 des résidents ayant une plaque d'immatriculation d'enregistrée</div><div>4. Se rendre ensuite sur la saison 2027 / Menu Administration : NAXI Cam : Activation des immat. Résident</div><div>5. Dans la combo, choisir l'exercice 2026</div><div>6. Lancer la recherche</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/574881896312405c809768c42e782210\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div>7. NAXI mouline alors sans fin et le traitement n'aboutit pas.</div><div><br></div><div>Après analyse sur le serveur SQL de CHADOTEL, on constate en effet que la requête n'est pas optimisée :&nbsp;<br><br><i>SELECT `cmid`,`cmcodsoc`,`cmcodexe`,`cmclient`,`cmtypcom`,`cmdatcom`,`cmtarif`,`cmetat`,`cmttc`,`cmbrut`,`cmrem`,`cmregle`,`cmdatdeb`,`cmdatfin`,`cmtypsej`,`cmstatut`,`cmto`,`cmto_allot`,`cmref`,`cmpermut`,`cmresa`,`cmtexte`,`cmmtcli`,`cmto_mt`,`cmto_regle`,`cmmtbase`,`cmmtsuppl`,`cmmttax`,`cmtofact`,`cmmtprod`,`cmmtfrais`,`cmfamille`,`cmaccdem`,`cmmtassu`,`cmdatefact`,`cmnumfac`,`cmeche`,`cmtotfact`,`cmdatmod`,`cmopecre`,`cmopmod`,`cmresaweb`,`cmto_rem`,`cmcomloc`,`cmrepttc`,`cmtrack`,`cmcodpro`,`cmautres`,`cm_condpermut`,`cmempl`,`cmheudep`,`cmfidaqui`,`cmfiduti`,`cmdatval`,`cmpromoid`,`cmvacaf`,`cmcampingcheque`,`cmid_crmsh`,`cmcom2`,`cmmajoration`,`cmverstarif`,`cmtypefl`,`cmexpcrm`,`cmproductname`,`cmdestination`,`cmdetailcalc`,`cmyield`,`cmcontratassur`,`cmestimateid`,`cmexpsrv`,`cmsuppl`,`cmcateg`,`cmarrivtard`,`cmprecheck`,`cmmtbaseHT`,`cmcptfid`,`cmcptfiduti`,`cm_canal`,`cm_idcaution`,`cmnumdevis`,`cmnbecheNS`,`cmmthorspromo`,`cmmtpromo`,`compte_commerce_bloque` FROM `command` WHERE `cmcodsoc`&gt;'ERR' OR `cmcodsoc`='ERR' AND (`cmcodexe`&gt;'2027' OR `cmcodexe`='2027' AND `cmclient`&gt;4238 ) ORDER BY 2 , 3 , 4 , 1 , 17 , 63 , 70 , 5 , 6 , 7 , 8 , 9 , 10 , 11 , 12 , 13 , 14 , 15 , 16 , 18 , 19 , 20 , 21 , 23 , 24 , 25 , 26 , 27 , 28 , 29 , 30 , 31 , 32 , 33 , 34 , 35 , 36 , 37 , 38 , 39 , 40 , 41 , 42 , 43 , 44 , 45 , 46 , 47 , 48 , 50 , 51 , 52 , 53 , 54 , 55 , 56 , 57 , 58 , 60 , 61 , 62 , 64 , 65 , 67 , 68 , 69 , 72 , 73 , 74 , 75 , 76 , 77 , 78 , 79 , 80 , 81 , 82 , 83 , 84</i></div><div><br></div><div>-&gt; Il passe commande après commande ce qui n'est pas du tout optimisé.</div><div><br></div><div><b>Reproduit sur la base de données de CIELA</b></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1000,7 +1124,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1017,7 +1143,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture les devis d'un client et leur contenu, sans les traitements de création, modification, envoi, annulation et transformation en séjour, livrés avec le lot V3.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1032,7 +1160,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1049,7 +1179,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Onglet « Devis » pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1100,7 +1232,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1117,7 +1251,9 @@
       "pointsBlocage": "",
       "explication": "Exposer le nombre de demandes à traiter en attente pour le compteur du rail droit ; la liste et le traitement des demandes restent dans la version classique jusqu'au lot V3.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1132,7 +1268,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1149,7 +1287,9 @@
       "pointsBlocage": "",
       "explication": "Développer le bouton « Demandes à traiter » du rail droit avec le compteur des demandes en attente et l'ouverture de la version classique au clic, sans le panneau des demandes.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1296,7 +1436,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1313,7 +1455,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture le compte commerce d'un client (solde, badges, ventes, historique), sans les traitements de création, badges, crédit, remboursement, encaissement et suppression, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1328,7 +1472,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1345,7 +1491,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Compte commerce (Naxi Commerce) pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1396,7 +1544,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1413,7 +1563,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture le rendez-vous d'inventaire d'un séjour, sans le paramétrage de la journée d'inventaire ni la prise, la modification et la suppression de rendez-vous, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1428,7 +1580,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1445,7 +1599,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Inventaire (onglet « Autres infos ») pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1496,7 +1652,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1513,7 +1671,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture les échéances d'un séjour et leur synthèse, sans les traitements de création, modification et facturation des échéances, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1528,7 +1688,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1545,7 +1707,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Onglet « Échéancier » pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1596,7 +1760,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1613,7 +1779,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture les commandes diverses d'un client et leur détail, sans les traitements de création, modification, encaissement, facturation et annulation, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1628,7 +1796,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1645,7 +1815,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Commande diverse pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1696,7 +1868,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1713,7 +1887,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture les suppléments hors séjour d'un client et le contenu de leurs onglets, sans les traitements de création, modification, encaissement, facturation, annulation et revalidation, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1728,7 +1904,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1745,7 +1923,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Suppléments hors séjour pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1796,7 +1976,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1813,7 +1995,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture les ventes réception d'un client et leur détail, sans les traitements de caisse, de modification, d'encaissement, de facturation et d'annulation, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1828,7 +2012,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1845,7 +2031,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Ventes réception (hors séjour) pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1896,7 +2084,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1913,7 +2103,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture le statut « Annulé » d'un séjour et ses informations d'annulation, sans les traitements d'annulation et de revalidation, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1928,7 +2120,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -1945,7 +2139,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Action « Annuler le séjour » pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -1996,7 +2192,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -2013,7 +2211,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture l'historique des courriers d'un client (e-mails et SMS) et les documents envoyés, sans les traitements d'envoi et de suppression, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2028,7 +2228,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -2045,7 +2247,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Onglet « Communication » pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2060,7 +2264,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -2077,7 +2283,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype la version V1 de Onglet « Communication » : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2092,7 +2300,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -2109,7 +2319,9 @@
       "pointsBlocage": "",
       "explication": "Exposer en lecture les compteurs d'un client et leurs relevés, sans les traitements de création, modification, encaissement, facturation et annulation, livrés avec le lot V2.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2124,7 +2336,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -2141,7 +2355,9 @@
       "pointsBlocage": "",
       "explication": "Développer la consultation seule de Compteurs pour la V1 : affichage identique à la version complète, actions grisées avec la bulle « Disponible dans la version classique ».",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2156,7 +2372,9 @@
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -2173,7 +2391,9 @@
       "pointsBlocage": "",
       "explication": "Vérifier dans le prototype la version V1 de Compteurs : cocher chaque point de la check-list de la page.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2188,7 +2408,9 @@
       "classification": "DEV sans CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "FEVRIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2205,7 +2427,9 @@
       "pointsBlocage": "<div><b>Décision du 11/05/2026 - Service Produit et Qualité</b> : dev mis en Standby jusqu'à ce que la nouvelle version de CheckinScan (prévue au Q4 2026) soit disponible (voir commentaires).</div>",
       "explication": "<div>En tant que développeur web,</div><div><br></div><div>je souhaite qu’un script de récupération des “guests” manquants, soit créé qui pourra tourner en background (la nuit par exemple)</div><div><br></div><div><b>Contexte</b></div><div><i><b>Contexte Général</b></i> <i><b>:</b></i></div><div><br></div><div><i>Voir Epic</i></div><div><br></div><div><i><b>Contexte pour cette US</b></i> :</div><div><br></div><div>Voir Epic CONNECT-633 pour le détail des étapes à réaliser</div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2220,7 +2444,9 @@
       "classification": "DEV sans CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "FEVRIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2237,7 +2463,9 @@
       "pointsBlocage": "<b>Problèmes bloquants non liés à l'US (Jira)</b> :<div><ul><li>CheckinScan : compte de test plus actif - attente de la réactivation</li></ul></div><div><b>Décision du 11/05/2026 - Service Produit et Qualité</b> : dev mis en Standby jusqu'à ce que la nouvelle version de CheckinScan (prévue au Q4 2026) soit disponible (voir commentaires).</div>",
       "explication": "<div>En tant que développeur web,</div><div><br></div><div>je souhaite que des routes de synchronisation des données des guests soient créées.</div><div><br></div><div><b>Contexte</b></div><div><i><b>Contexte Général</b></i> <i><b>:</b></i></div><div><br></div><div><i>Voir Epic</i></div><div><br></div><div><i><b>Contexte pour cette US</b></i> :</div><div><br></div><div>Voir Epic CONNECT-633 pour le détail des étapes à réaliser</div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2252,7 +2480,9 @@
       "classification": "DEV sans CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "FEVRIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2269,7 +2499,9 @@
       "pointsBlocage": "<b>Problèmes bloquants non liés à l'US (Jira)</b> :<div><ul><li>CheckinScan : compte de test plus actif - attente de la réactivation</li></ul></div><div><b>Décision du 11/05/2026 - Service Produit et Qualité</b> : dev mis en Standby jusqu'à ce que la nouvelle version de CheckinScan (prévue au Q4 2026) soit disponible (voir commentaires).</div>",
       "explication": "<div>En tant que développeur web,</div><div><br></div><div>je souhaite qu’une route pour les Webhooks dans PartnerAPI soit créée</div><div><br></div><div><b>Contexte</b></div><div><i><b>Contexte Général</b></i> <i><b>:</b></i></div><div><br></div><div><i>Voir Epic</i></div><div><br></div><div><i><b>Contexte pour cette US</b></i> :</div><div><br></div><div>Voir Epic CONNECT-633 pour le détail des étapes à réaliser</div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2284,7 +2516,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Haute",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "FEVRIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Inacom"
@@ -2301,7 +2535,9 @@
       "pointsBlocage": "",
       "explication": "Le service administratif m'informe que le lieu de formation dans les conventions est erroné car correspond à l'ancienne adresse :<div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/5e650f6d096e4a8280f48c8755ec2eaf\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Après recherche dans le code, la nouvelle adresse n'a en effet pas été rajouté sur cette balise LIEU :&nbsp;</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/e9ac6a81d7a149d2a7fa2d5996390457\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Chaque convention éditée est donc fausse, ce qui peut poser problème notamment lors des différents audits de Qualiopi&nbsp;</div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2316,7 +2552,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2333,7 +2571,9 @@
       "pointsBlocage": "",
       "explication": "Le relevé des assurances annulations affiche tous les séjours en erreur alors que Campez couvert les reçoit bien :&nbsp;<div><br></div><div>1. S'assurer d'avoir dans NAXI, des séjours avec assurance annulation &amp; d'avoir configurer un envoi des assurances annulations avec Campez Couvert</div><div>2. Se rendre dans le menu Gestion &gt; Relevé des assurances annulations</div><div>3. Lancer la recherche pour afficher les séjours</div><div>4. NAXI affiche alors tous les séjours, avec une transmission en erreur :&nbsp;<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/a727aac5607f43ca9d5684d66b9f87b5\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>J'ai alors pris contact avec Campez Couvert car je ne vois aucune trace d'erreur dans les logs. Leur retour indique que les séjours sont bien envoyés :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/316a947b7abf4ef4b11fb2341d3b658d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Ils m'ont également transmis le fichier des séjours reçus, qui confirme que NAXI envoie bien les dossiers :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/c259182c2e534ae9bb726b56aa5be5df\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Il faut donc voir pourquoi NAXI affiche le séjour en Erreur. // + Voir si il n'y a pas de lien avec la INA-1115 <a href=\"https://produits.inaxel.com/?us=4238db15-623a-81db-9a93-cde06a33e573\">(https://produits.inaxel.com/?us=4238db15-623a-81db-9a93-cde06a33e573</a>)</div><div><br></div><div><b>Reproduit sur la démo de CIELA en 19-04 SQL :&nbsp;</b><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/b76f60ab3a984b8085d8354dfbb1caef\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2384,7 +2624,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2401,7 +2643,9 @@
       "pointsBlocage": "",
       "explication": "<div>Un message d'erreur apparaît lorsque :&nbsp;</div><div><br></div><div>1. S'assurer d'avoir une base de données assez volumineuse (dans mon exemple 7000 séjours sur la saison 2026).</div><div>2. S'assurer également d'avoir certaines fiches clients ayant beaucoup de séjours sur la même fiche client // Dans leur cas, voici les deux fiches clients qui ont le + de séjours :&nbsp;</div><div><i>ECG PARTNERS\t179</i></div><div><i>ANDSA\t63</i></div><div>3. Se rendre dans le menu Séjours &gt; Extractions/clients séjours</div><div>4. Lancer une extract de tous les séjours de toute la saison à l'aide de la loupe bleue.</div><div>5. Lorsque la fenêtre extra_result s'affiche, aller dans l'onglet \"Emails\" et cocher la case :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/b583a6562e604067bc7692b24d5bd02d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>NAXI affiche alors le message d'erreur ci dessous :</div><div><br></div><div>2026-12-01 14:43:23. Fonction : Global exception</div><div>2026-12-01 14:43:23. Paramètre 1 : Appel WL :</div><div>Traitement de 'Procédure locale PL_Supprime_Doublon_Client' (extra_result.PROCEDURE.PL_Supprime_Doublon_Client)</div><div><br></div><div>Que s'est-il passé ?</div><div>Votre code a provoqué un dépassement de la pile d'exécution.</div><div><br></div><div>Code erreur : 1058</div><div>Niveau : erreur fatale</div><div><br></div><div>Module : wd260vm.dll (01F260101d - 26.0.480.22)</div><div><br></div><div>Informations de débogage :</div><div>vm.cpp, 1260</div><div>WLanguage stack overflow</div><div>Informations supplémentaires :</div><div>EIT_PILEWL :</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client)</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>...</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>Procédure locale PL_Supprime_Doublon_Client (extra_result.PROCEDURE.PL_Supprime_Doublon_Client), ligne 15</div><div>A chaque modification de INT_REGROUPER_MAILS (extra_result.INT_REGROUPER_MAILS), ligne 3</div><div>Procédure locale pl_BTN_Valid_HF (extract_cli_sej.PROCEDURE.pl_BTN_Valid_HF), ligne 879</div><div>Clic sur BT_VALID (extract_cli_sej.BT_VALID), ligne 4</div><div>EIT_DATEHEURE : 01/12/2026 14:43:23</div><div>EIT_TYPE_WDFILE : &lt;2&gt;</div><div>EIT_IDCODE : &lt;458752&gt;</div><div>2026-12-01 14:43:23. Paramètre 2 :&nbsp;</div><div>--------------------------------------</div><div><br></div><div>Je ne reproduis pas sur ma démo en HF avec une fiche client ayant 90 séjours / 350 séjours sur ma saison 2026<br>Mais je ne reproduis pas par manque de volumétrie :(&nbsp;</div><div><br></div><div>Je reproduis par contre sur le serveur des Méditerranées qui ont une volumétrie similaire. Les Méditerranées sont en SQL / Le Roussillonnais&nbsp; en HF (sur la save récupérée)</div><div><br></div><div><b>La base récupérée est disponible sur : /BaseClientBug/Angelique/roussillonais</b></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2416,7 +2660,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2433,7 +2679,9 @@
       "pointsBlocage": "",
       "explication": "Le groupe Campasun souhaite que ses salariés n'aient pas accès aux Etats comptables centralisés depuis les fonctions spécifiques.<div><br></div><div>1. Se rendre dans le menu Paramètres &gt; Gestion des opérateurs&nbsp;</div><div>2. Choisir l'opérateur sur lequel on souhaite interdire l'accès et double cliquer dessus pour accéder au paramétrage</div><div>3. Si l'on clique sur le Menu Modules, dans les options, on peut cocher \"Fonctions spécifiques\" pour interdire l'accès.</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/c1ead5d0eb4443c6a896c60688fa1cc1\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div>4. Si on se connecte ensuite sur l'opérateur en question, l'accès au menu Fonctions spécifiques &gt; Etats comptables centralisés est toujours accessible</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/17160dd44b1047a694ae0e8988c30bf0\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b>Reproduit sur base de données de Ciela en 19-05 SQL&nbsp;</b></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2448,7 +2696,9 @@
       "classification": "BUG D'USAGE",
       "statut": null,
       "priorisation": "Pas urgente",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "MARS 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2465,7 +2715,9 @@
       "pointsBlocage": "",
       "explication": "Le message affiché sur la création d'un nouvel exercice n'est pas correct :&nbsp;<div><br></div><div>1. Se rendre dans le menu Administration &gt; Création d'un nouvel Exercice</div><div>2. Saisir un exercice à plus de 13 mois, dans mon exemple 15/10/2027 au 31/12/2028&nbsp;</div><div>3. NAXI affiche alors un message comportant une erreur de syntaxe :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6a1d569ece5d442ea0ffec4a2cab1523\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br><br>Il faut modifier par : <b>Les dates de l'exercice doivent correspondre à une durée supérieure à 12 mois et inférieure à 13 mois</b>.</div><div><br></div><div>J'ai également fait un test sur les paramétrage exercice, le message est également incorrect puisqu'on affiche : Dates plannings supérieures à 13 mois alors que c'est les dates exercice ! Donc à voir pour mettre le même message des deux côtés, ce qui serait plus cohérent.<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/252d7889c5a64c37b31673689b5d9e60\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b>Reproduit sur démo Angélique en 19-05 HF</b></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2480,7 +2732,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "FEVRIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2497,7 +2751,9 @@
       "pointsBlocage": "",
       "explication": "Un message d'erreur apparaît lorsque :&nbsp;<div><br></div><div>1. Se rendre dans le menu Gestion &gt; Encours</div><div>2. Lancer la recherche pour afficher les données</div><div>3. Double cliquer sur la ligne Compteurs ou Ventes réception par exemple pour afficher le détail</div><div>4. Cliquer sur la première imprimante</div><div>5. NAXI affiche alors l'erreur suivante :&nbsp;</div><div><br></div><div><i>Le mécanisme de sécurité du WLangage a détecté une erreur dans l'application EVOCAMP.&nbsp;</i></div><div><i>Contactez le fournisseur de l'application EVOCAMP.</i></div><div><i><br></i></div><div><i>L'élément 'encours_details_V2' n'a pas été trouvé.</i></div><div><i><br></i></div><div><i>Pile des appels :</i></div><div><i>Clic sur b_imprime (encours_details_V2.b_imprime), ligne 2</i></div><div><i>Clic sur BT_DETAIL (encoursV2.BT_DETAIL), ligne 83</i></div><div><i><br></i></div><div><i>Date : 01/12/2026 09:52:52</i></div><div><i>Projet : EVOCAMP (14.1.548.16)</i></div><div><i><br></i></div><div><i>Informations supplémentaires :</i></div><div><i>Code erreur : 1025</i></div><div><i>Module : wd260vm.dll (01F260101d - 26.0.480.22)</i></div><div><i><br></i></div><div><i>Informations de débogage :</i></div><div><i>Chargement de la partie execution d'un objet</i></div><div><i>Nom physique : encours_details_V2</i></div><div><i>Type cherche : 3</i></div><div><i>Fonction (21,0)</i></div><div><i>EIT_TYPE_WDFILE : &lt;2&gt;</i></div><div><i>EIT_IDCODE : &lt;18&gt;</i></div><div><br></div><div><b>Reproduit sur démo HF Angélique en 19-05</b></div><div>Reproduit sur toutes les lignes : compteurs, ventes réceptions, gestion locative...etc.</div><div>Non reproduit si je clique sur les deux autres imprimantes ( \"?\" &amp; \"loupe\")</div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2512,7 +2768,9 @@
       "classification": "BUG D'USAGE",
       "statut": null,
       "priorisation": "Pas urgente",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "AVRIL 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -2529,7 +2787,9 @@
       "pointsBlocage": "",
       "explication": "Impossible de créer un nouvel exercice sur NAXI lorsque :&nbsp;<div><br></div><div>1. Se rendre dans le menu Administration &gt; Création nouvel exercice</div><div>2. Créer un exercice dont les dates d'ouverture sont par exemple du 15/12/2027 au 30/12/2028 et un exercice comptable du 30/11/2027 au 30/12/2028.</div><div>3. Valider la création, NAXI affiche alors le message :&nbsp;<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/2ccf7ec1408f48548c678a8328dd43dd\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>-&gt; Si je créer un planning du 04/04/2028 au 30/12/2028 et un exercice comptable du 30/11/2027 au 30/12/2028, ça fonctionne. Donc, il semblerait que si le planning est à cheval sur deux années (ici début en 2027 et fin en 2028), alors le contrôle ne se fait pas correctement</div><div><br></div><div><b>Reproduit sur démo Angélique en 19.05 HF</b></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -2545,7 +2805,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "JANVIER 27"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -2564,7 +2824,7 @@
       "explication": "Voir INA-1120",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Ajout en cours"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -2581,7 +2841,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "JANVIER 27"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -2600,7 +2860,7 @@
       "explication": "",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Ajout en cours"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -2653,7 +2913,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "JANVIER 27"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -2672,7 +2932,7 @@
       "explication": "",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Ajout en cours"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -2865,7 +3125,7 @@
       "statut": null,
       "priorisation": "Haute",
       "sprintIdeal": [
-        "JANVIER 27"
+        "DECEMBRE 26"
       ],
       "fonctions": null,
       "produits": [
@@ -2884,7 +3144,7 @@
       "explication": "lorsqu'il y a une mise à jour de la base de données (modification d'analyse ) impossible de lancer le logiciel . lors du clic sur le bouton demarrer, le logiciel mouline puis le message suivant apparait :&nbsp;<div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/c2f0ce4d87854dce9ca68088340b7c2d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>lorsque le souhaite quitter le logiciel deux fenetre de NAXI classiques apparaisent :&nbsp;<img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/28bb164f9ade44e5b44f671014ccd7f1\" alt=\"capture\" style=\"opacity: 1; max-width: 100%;\"></div>",
       "communication": [],
       "initialeAjout": [
-        "Sprint initiale"
+        "Ajout en cours"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -4165,7 +4425,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Bug repéré dans les comparaisons de résultats de calculs de prix effectués avec WS _RESA (windev) de WS_NAXITO.<div><br></div><div>Détail du bug :</div><div><br></div><div>Models/Advanced/Price.php : ligne 1374...                                    for($i = $start_for; $i &lt; $end_for; $i++) {if ($params['company_id'] == \"lignon43\") {  file_put_contents(\"/tmp/price.log\", __LINE__ . \" : \" . $pu . \" : \" . $duration_rate. \" : \" . ($pu / $duration_rate) . \" : \" . round($pu / $duration_rate, $round_decimal) . \" \\n\", FILE_APPEND);}                                        $params['tab_prix_par_nuit'][$i] = round($pu / $duration_rate, $round_decimal);                                        $params['tab_pers_inclus'][$i] = intval($params['tab_nb_pers'][$count_nb_pers]);                                    }...</div><div><br></div><div>Calcul du prix par nuit :</div><div><br></div><div>Numéro de ligne du log : tarif de base : nuitées : prix nuitée brut : prix nuitée arrondi1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64 1376 : 450 : 7 : 64.285714285714 : 64</div><div><br></div><div>==&gt; Le code arrondi en entier le prix par nuit, donc les calculs qui sont effectués sur ces prix sont faussés</div><div><br></div><div>7 * 64 =&gt; 448 * (20/100) = 89.6 ==&gt; FAUX</div><div><br></div><div>7 * 64.285714285714 =&gt; 450 * (20/100) = 90 ==&gt; VRAI ( identique à WS_RESA)<br><br><font color=\"#ea580c\">==&gt;</font> Après avoir fait des tests avec la même config que le camping ayant l'erreur, on s'est aperçu que quand on paramètre la calcul de promo à 2 décimales, on a pas le même montant du tarif de promo à la resa et sur Naxi<br><b>RESA WEB :</b><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6bb05b9f2c1e45b1863603b75ce4a78c\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><b>NAXI :&nbsp;</b><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/7123823c4dcb4f5ab9752e72b95eee72\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
+      "explication": "Bug repéré dans les comparaisons de résultats de calculs de prix effectués avec WS _RESA (windev) de WS_NAXITO.<div><br></div><div><pre style=\"background:#0f172a;color:#e2e8f0;border-radius:8px;padding:12px 14px;overflow:auto;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.5;white-space:pre-wrap;margin:8px 0\"><code>L'arrondi utilisé dans le calcul du prix par nuitée (notamment) est défini dans trfbase-&gt;tb_prix (en derniere position)\nexemple : 65|450|0|560|65|450|0\n\nDans ce cas : arrondi utilisé = 0\n\nLe bug se produit parce que le calcul du prix par nuit s'effectue avec un arrondi = 0\n\n=&gt; 450 / 7 = 64.285714285714 =&gt; avec arrondi = 0 =&gt; ca donne : 64\n\nDonc le prix par nuit à perdu les centimes ...\n\nDans tous les calculs qui suivent, il y a des bouts de code qui tente de les récupérer ...&nbsp;\nDes fois, ca ne fonctionne que dans certains cas ...</code></pre><p><br></p></div><div><font color=\"#ea580c\">==&gt;</font> Après avoir fait des tests avec la même config que le camping ayant l'erreur, on s'est aperçu que quand on paramètre la calcul de promo à 2 décimales, on a pas le même montant du tarif de promo à la resa et sur Naxi<br><b>RESA WEB :</b><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6bb05b9f2c1e45b1863603b75ce4a78c\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><b>NAXI :&nbsp;</b><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/7123823c4dcb4f5ab9752e72b95eee72\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [
         "Débord sprint"
@@ -11536,7 +11796,9 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "MARS 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -11553,7 +11815,9 @@
       "pointsBlocage": "",
       "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 (lien commercial) : le palier de fidélité (Or / Argent / Bronze) et l'étoile du bandeau client n'apparaissent pas. Reviennent en V2 (V1 adaptée).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -13117,7 +13381,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix à valider). Revient en V3 (plus tard).</div><div><br></div>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix validé par Agathe le 04/12/2026). Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -13153,7 +13417,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix à valider). Revient en V3 (plus tard).</div><div><br></div>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix validé par Agathe le 04/12/2026). Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -13189,7 +13453,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix à valider). Revient en V3 (plus tard).</div><div><br></div>Ne sera pas fait de suite (à voir pour plus tard)",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la section « Vue d'ensemble » n'apparaît pas dans la fiche client, qui s'ouvre alors sur « Prestations » (choix validé par Agathe le 04/12/2026). Revient en V3 (plus tard).</div><div><br></div>Ne sera pas fait de suite (à voir pour plus tard)",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -13441,7 +13705,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial) et en V1 adaptée, cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Devis\" » (EPIC-134, US INA-1174 · INA-1175 · INA-1176, test TEST-99) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V3, plus tard) apporte les actions.</div><div><br></div>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial) et en V1 adaptée, cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Devis\" » (EPIC-134, US INA-1174 · INA-1175 · INA-1176, test TEST-99) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V3, plus tard) apporte les actions.</div><div><br></div>Fournir les devis d'un client depuis la base commune des devis, avec leurs séjours, montants, validités et statuts calculés, et enregistrer les créations, modifications, annulations et envois qui s'y appliquent.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -13477,7 +13741,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial) et en V1 adaptée, cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Devis\" » (EPIC-134, US INA-1174 · INA-1175 · INA-1176, test TEST-99) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V3, plus tard) apporte les actions.</div><div><br></div>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>En V1 (lien commercial) et en V1 adaptée, cette fonctionnalité est livrée en consultation seule par le lot « V1 — Onglet \"Devis\" » (EPIC-134, US INA-1174 · INA-1175 · INA-1176, test TEST-99) : tout reste visible, les actions sont grisées avec la bulle « Disponible dans la version classique ». Ce lot-ci (V3, plus tard) apporte les actions.</div><div><br></div>Afficher dans la fiche client l'onglet « Devis » : tableau des devis du client avec statuts colorés, alertes de validité, Multi séjour, tri, pied de tableau, bouton « Nouveau devis » et menu ⋮ ouvrant les fenêtres de voir, modifier, envoyer et annuler.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -14557,7 +14821,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : la partie devis de la pré-réservation (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche) n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : la partie devis de la pré-réservation (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche) n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>Enregistrement des devis (numéro, client ou identité, séjours, montant, validité, statut, demande d'origine, saisie détaillée), règles de nouveau devis, transformation en séjours et traçabilité des envois par mail.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -14629,7 +14893,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : la partie devis de la pré-réservation (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche) n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : la partie devis de la pré-réservation (case « Créer un devis sans fiche client », « Enregistrer en devis », « Continuer en devis » à la création de fiche) n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>Fenêtre du devis (création, modification, plusieurs séjours, validité, envoi par mail, transformation en séjour) et fenêtre « Envoyer les devis », avec leurs états, libellés et enchaînements.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -14809,7 +15073,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la Liste des devis disparaît du menu, de la recherche du header et de « À faire » ; un accès direct ramène au tableau de bord. Les devis du client restent consultables dans l'onglet Devis de la fiche client. Revient en V3 (plus tard).</div><div><br></div>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la Liste des devis disparaît du menu, de la recherche du header et de « À faire » ; un accès direct ramène au tableau de bord. Les devis du client restent consultables dans l'onglet Devis de la fiche client. Revient en V3 (plus tard).</div><div><br></div>Fournir la liste de tous les devis du camping avec leur client, calculer statuts, alertes de validité et statistiques, et enregistrer annulations, prolongations, envois et rattachements de fiche dans la base commune.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -14881,7 +15145,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la Liste des devis disparaît du menu, de la recherche du header et de « À faire » ; un accès direct ramène au tableau de bord. Les devis du client restent consultables dans l'onglet Devis de la fiche client. Revient en V3 (plus tard).</div><div><br></div>",
+      "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absente de la V1 et de la V1 adaptée : la Liste des devis disparaît du menu, de la recherche du header et de « À faire » ; un accès direct ramène au tableau de bord. Les devis du client restent consultables dans l'onglet Devis de la fiche client. Revient en V3 (plus tard).</div><div><br></div>Afficher la page « Liste des devis » (barre d'outils, onglets de statut, tableau trié et paginé, menu ⋮, actions sur la sélection) et ses fenêtres Annuler, Prolonger la validité, Créer la fiche client et Taux de conversion.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -14937,7 +15201,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "DECEMBRE 26"
+        "MARS 27"
       ],
       "fonctions": null,
       "produits": [
@@ -14973,7 +15237,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "DECEMBRE 26"
+        "MARS 27"
       ],
       "fonctions": null,
       "produits": [
@@ -15044,9 +15308,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "JANVIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -15063,9 +15325,7 @@
       "pointsBlocage": "",
       "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Indisponibilités » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -15080,9 +15340,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "JANVIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -15099,9 +15357,7 @@
       "pointsBlocage": "",
       "explication": "<div><b>⚠️ Ajustement pour V1</b></div><div>Absent de la V1 et de la V1 adaptée : l'onglet « Indisponibilités » des paramètres n'apparaît pas. Revient en V3 (plus tard).</div><div><br></div>",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -28516,7 +28772,9 @@
       "classification": "DEV sans CC",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "FEVRIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "NAXI GESTION SQL",
@@ -28535,7 +28793,7 @@
       "explication": "<div>En tant que PO,</div><div><br></div><div>je souhaite que les coordonnées clients scannées sur CheckIn Scan soient importées dans NAXI Gestion sur la fiche client</div><div><br></div><div><b>Contexte</b></div><div><i><b>Contexte Général</b></i> <i><b>:</b></i></div><div><br></div><div><i>Voir Epic</i></div><div><br></div><div><i><b>Contexte pour cette US</b></i> :</div><div><br></div><div>Côté web, ils vont faire en sorte de récupérer les informations clients auprès de Check In Scan et de les envoyer à NAXI Gestion → voir Epic CONNECT-633 pour le détail des étapes à réaliser.</div><div><br></div><div>Dans NAXI Gestion, lorsqu’on a la spécif ESPAGNE, on a sur l’onglet fiche de la fiche client, la possibilité de renseigner toutes les informations des pièces d’identité</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/e8d4ca64a4e64482811c1f9ba7d46eef\" style=\"opacity: 1; max-width: 100%; width: 61.3437%; height: auto;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [
-        "Débord sprint"
+        "Sprint initiale"
       ],
       "versionInter": "",
       "versionStable": "",
