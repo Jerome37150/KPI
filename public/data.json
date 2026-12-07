@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-07T02:52:38.549Z",
+  "generatedAt": "2026-12-07T12:15:38.509Z",
   "classique": [
+    {
+      "id": "42f8db15-623a-8135-81fa-e98451491d6f",
+      "identifiant": "INA-1208",
+      "titre": "Ouverture de paymentsecur en preprod au plateforme de payment",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-07T09:04:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<div>Le service paymentsecur a été transféré sur la preprod d'OVH.</div><div>Notre preprod est vérouillée et en cas de test, le prestataire de payment ne peux plus appeler pour valider les paiements de tests.&nbsp;<br>Ouvrir certaines url pour remettre lest tests opérationnels</div>",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Ouverture-de-paymentsecur-en-preprod-au-plateforme-de-payment-42f8db15623a813581fae98451491d6f"
+    },
     {
       "id": "42c8db15-623a-81a1-8463-f60390181ced",
       "identifiant": "INA-1207",
@@ -51320,7 +51356,7 @@
     ]
   },
   "counts": {
-    "classique": 991,
+    "classique": 992,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
