@@ -1,6 +1,74 @@
 {
-  "generatedAt": "2026-12-08T02:22:50.216Z",
+  "generatedAt": "2026-12-08T13:28:27.059Z",
   "classique": [
+    {
+      "id": "4308db15-623a-81a5-a34a-f63ce68be511",
+      "identifiant": "INA-1211",
+      "titre": "Espace client preprod :Mise à jour URL",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "NAXI ESPACE CLIENT"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-08T09:03:00.000Z",
+      "estimBack": 0,
+      "estimFront": 1,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Lors de test sur le paiement de Payline sur l'Espace client, on&nbsp; s'est apperçu que l'URL n'est pas la bonne<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/4b65997cb1824ee887412e5579345c2f\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\">",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Espace-client-preprod-Mise-jour-URL-4308db15623a81a5a34af63ce68be511"
+    },
+    {
+      "id": "4308db15-623a-81d1-9cfd-cd8c46c2f13a",
+      "identifiant": "INA-1210",
+      "titre": "Faire apparaître le DNI sur la facture client",
+      "classification": "DEV avec CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Nax7 PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-08T08:38:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<div>En Espagne, il existe un système similaire à VACAF. Pour les clients passant par ce système, il est exigé de faire apparaître le n° de la DNI sur la facture.</div><div><br></div><div>Actuellement sur NAXI, le camping triche en mettant le n° dans le champs Adresse 2 pour que ça apparaisse sur la facture mais ce n'est pas une solution à termes.</div><div><br></div><div>-&gt; A étudier donc sur le nouveau projet pour que le champs N° DNI soit affiché sur les factures.</div><div><br></div><div><br></div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/d9e31f63a26b41418452cbd8bc58b657\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/0c3d31fafabb40f697f2feb59f52a8d3\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><br></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Faire-appara-tre-le-DNI-sur-la-facture-client-4308db15623a81d19cfdcd8c46c2f13a"
+    },
     {
       "id": "42f8db15-623a-812d-b176-e444ce040b29",
       "identifiant": "INA-1209",
@@ -23,7 +91,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Une faille de sécurité a été détecté par Teamviewer :&nbsp;<div><br></div><div><a href=\"https://www.teamviewer.com/fr/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/fr/resources/trust-center/security-bulletins/tv-2026-1017/</a></div><div><br></div><div>Il va être urgent de déployer le fix sur le quick support car cela génère une impossibilité de se connecter chez les clients -&gt; Génère un message \"Connexion bloquée\" et surtout, il s'agit d'une faille de sécurité pour nos clients</div><div><br></div><div>Pour info, on utilise actuellement une offre Tensor :&nbsp;<br><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/e14d89c07aae48508661a91a65fdaa76\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
+      "explication": "Une faille de sécurité a été détecté par Teamviewer :&nbsp;<div><br></div><div><a href=\"https://www.teamviewer.com/fr/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/fr/resources/trust-center/security-bulletins/tv-2026-1017/</a></div><div><br></div><div>Il va être urgent de déployer le fix sur le quick support car cela génère une impossibilité de se connecter chez les clients -&gt; Génère un message \"Connexion bloquée\" et surtout, il s'agit d'une faille de sécurité pour nos clients:&nbsp;<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/2cb2c6895cd145c6a873c34f2bb7df9f\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Pour info, on utilise actuellement une offre Tensor :&nbsp;<br><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/e14d89c07aae48508661a91a65fdaa76\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [],
       "versionInter": "",
@@ -51388,7 +51456,7 @@
     ]
   },
   "counts": {
-    "classique": 993,
+    "classique": 995,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
