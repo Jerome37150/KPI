@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-08T13:28:27.059Z",
+  "generatedAt": "2026-12-09T00:13:56.069Z",
   "classique": [
+    {
+      "id": "4308db15-623a-8175-9f93-c26b83538c86",
+      "identifiant": "INA-1212",
+      "titre": "SQL : lenteur sur l'importation de données",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-08T14:12:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<b>En preprod </b>lors du test sur l'importation d'un fichier e-season, l'import a été très rapide en HF par contre en<b> SQL</b> l'import est extrêmement long (environ 30minutes), certes le fichier a beaucoup de données mais c'est anormalement long.<br>Si on clique sur la fenêtre, elle fige et il faut relancer Naxi, les données ne sont pas ou pas totalement intégrées dans Naxi.<br><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/54251242a29f4c218b8b7c373416998d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\">",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/SQL-lenteur-sur-l-importation-de-donn-es-4308db15623a81759f93c26b83538c86"
+    },
     {
       "id": "4308db15-623a-81a5-a34a-f63ce68be511",
       "identifiant": "INA-1211",
@@ -51456,7 +51488,7 @@
     ]
   },
   "counts": {
-    "classique": 995,
+    "classique": 996,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
