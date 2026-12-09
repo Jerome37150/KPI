@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:13:56.069Z",
+  "generatedAt": "2026-12-09T11:16:56.203Z",
   "classique": [
     {
       "id": "4308db15-623a-8175-9f93-c26b83538c86",
@@ -3117,7 +3117,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "DECEMBRE 26"
+        "MAI 27"
       ],
       "fonctions": null,
       "produits": [
@@ -3136,7 +3136,7 @@
       "explication": "<div>- Mettre à jour pour les deux APIs de l'EPIC la CI pour faire tourner les tests</div><div>- Lancer le pentest</div><div>- Voir où stocker le pentest</div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Sprint initiale"
       ],
       "versionInter": "",
       "versionStable": "",
