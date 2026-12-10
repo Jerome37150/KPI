@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-10T01:36:17.678Z",
+  "generatedAt": "2026-12-10T15:57:49.904Z",
   "classique": [
+    {
+      "id": "4328db15-623a-8116-8bc4-f97358344e81",
+      "identifiant": "INA-1214",
+      "titre": "Remplacer le domaine dans les urls de paymentsecur preprod",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-10T14:45:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Remplacer toutes les url de la forme <b>paymentsecur8.inaxel.com</b> par <b>paymentsecur.preprod.inaxel.com</b>",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Remplacer-le-domaine-dans-les-urls-de-paymentsecur-preprod-4328db15623a81168bc4f97358344e81"
+    },
+    {
+      "id": "4328db15-623a-81c1-b7a0-f15686c7da9a",
+      "identifiant": "INA-1213",
+      "titre": "Chorus Pro :  bornage du code pour la prochaine version de NAXI",
+      "classification": "DEV avec CC",
+      "statut": null,
+      "priorisation": "Haute",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-10T10:36:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Le développement de chorus pro est à présent terminé .&nbsp;<div>Il nous manque cependant un retour important de l'AIFE pour les conditions de mise en ligne concernant PISTE.&nbsp;</div><div>Afin d'éviter les blocages d'US réalisées sur la même branche et pour que la prod soit ISO avec la préprod, nous allons masquer le developpement liés à Chorus pro , pour la prochaine version de NAXI.&nbsp;</div><div>l'US 1104 viendra déborner le code.&nbsp;</div>",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Chorus-Pro-bornage-du-code-pour-la-prochaine-version-de-NAXI-4328db15623a81c1b7a0f15686c7da9a"
+    },
     {
       "id": "4308db15-623a-8175-9f93-c26b83538c86",
       "identifiant": "INA-1212",
@@ -108,7 +180,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Haute",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -125,7 +199,9 @@
       "pointsBlocage": "",
       "explication": "Une faille de sécurité a été détecté par Teamviewer :&nbsp;<div><br></div><div><a href=\"https://www.teamviewer.com/fr/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/fr/resources/trust-center/security-bulletins/tv-2026-1017/</a></div><div><br></div><div>Il va être urgent de déployer le fix sur le quick support car cela génère une impossibilité de se connecter chez les clients -&gt; Génère un message \"Connexion bloquée\" et surtout, il s'agit d'une faille de sécurité pour nos clients:&nbsp;<br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/2cb2c6895cd145c6a873c34f2bb7df9f\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Pour info, on utilise actuellement une offre Tensor :&nbsp;<br><br><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/e14d89c07aae48508661a91a65fdaa76\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -280,7 +356,7 @@
     {
       "id": "42c8db15-623a-8193-8a59-e86f81939ff4",
       "identifiant": "INA-1204",
-      "titre": "V1 — Création nouveau séjour",
+      "titre": "(IA) V1 — Création nouveau séjour",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -311,12 +387,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Cr-ation-nouveau-s-jour-42c8db15623a81938a59e86f81939ff4"
+      "url": "https://app.notion.com/p/IA-V1-Cr-ation-nouveau-s-jour-42c8db15623a81938a59e86f81939ff4"
     },
     {
       "id": "42c8db15-623a-81b1-a410-ef2b8ecda62f",
       "identifiant": "INA-1203",
-      "titre": "V1 — Création nouveau séjour",
+      "titre": "(IA) V1 — Création nouveau séjour",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -347,7 +423,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Cr-ation-nouveau-s-jour-42c8db15623a81b1a410ef2b8ecda62f"
+      "url": "https://app.notion.com/p/IA-V1-Cr-ation-nouveau-s-jour-42c8db15623a81b1a410ef2b8ecda62f"
     },
     {
       "id": "42c8db15-623a-8105-9b58-d728304378a5",
@@ -388,7 +464,7 @@
     {
       "id": "42c8db15-623a-811b-ac2e-dc4c38a7deb6",
       "identifiant": "INA-1201",
-      "titre": "V1 — Planning Emplacement",
+      "titre": "(IA) V1 — Planning Emplacement",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -419,12 +495,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Planning-Emplacement-42c8db15623a811bac2edc4c38a7deb6"
+      "url": "https://app.notion.com/p/IA-V1-Planning-Emplacement-42c8db15623a811bac2edc4c38a7deb6"
     },
     {
       "id": "42c8db15-623a-81e2-b967-d7e46891fef4",
       "identifiant": "INA-1200",
-      "titre": "V1 — Planning Emplacement",
+      "titre": "(IA) V1 — Planning Emplacement",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -455,7 +531,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Planning-Emplacement-42c8db15623a81e2b967d7e46891fef4"
+      "url": "https://app.notion.com/p/IA-V1-Planning-Emplacement-42c8db15623a81e2b967d7e46891fef4"
     },
     {
       "id": "42c8db15-623a-81ff-8e69-c71fdc81531e",
@@ -496,7 +572,7 @@
     {
       "id": "42c8db15-623a-819a-b707-d49152b47cab",
       "identifiant": "INA-1198",
-      "titre": "V1 — Onglet \"Prestations\"",
+      "titre": "(IA) V1 — Onglet \"Prestations\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -527,12 +603,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Onglet-Prestations-42c8db15623a819ab707d49152b47cab"
+      "url": "https://app.notion.com/p/IA-V1-Onglet-Prestations-42c8db15623a819ab707d49152b47cab"
     },
     {
       "id": "42c8db15-623a-816b-9831-fff5f67b33a2",
       "identifiant": "INA-1197",
-      "titre": "V1 — Onglet \"Prestations\"",
+      "titre": "(IA) V1 — Onglet \"Prestations\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -563,7 +639,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Onglet-Prestations-42c8db15623a816b9831fff5f67b33a2"
+      "url": "https://app.notion.com/p/IA-V1-Onglet-Prestations-42c8db15623a816b9831fff5f67b33a2"
     },
     {
       "id": "42c8db15-623a-811b-8c56-f15ca5f6d0da",
@@ -604,7 +680,7 @@
     {
       "id": "42c8db15-623a-8110-8cd6-c9bef3e1552b",
       "identifiant": "INA-1195",
-      "titre": "V1 — Onglet \"Autres infos\"",
+      "titre": "(IA) V1 — Onglet \"Autres infos\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -635,12 +711,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Onglet-Autres-infos-42c8db15623a81108cd6c9bef3e1552b"
+      "url": "https://app.notion.com/p/IA-V1-Onglet-Autres-infos-42c8db15623a81108cd6c9bef3e1552b"
     },
     {
       "id": "42c8db15-623a-81d7-ae86-c1eff50f4609",
       "identifiant": "INA-1194",
-      "titre": "V1 — Onglet \"Autres infos\"",
+      "titre": "(IA) V1 — Onglet \"Autres infos\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -671,7 +747,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Onglet-Autres-infos-42c8db15623a81d7ae86c1eff50f4609"
+      "url": "https://app.notion.com/p/IA-V1-Onglet-Autres-infos-42c8db15623a81d7ae86c1eff50f4609"
     },
     {
       "id": "42c8db15-623a-81c2-aa31-c8e258e502b2",
@@ -712,7 +788,7 @@
     {
       "id": "42c8db15-623a-81b2-a95c-f825624bbb20",
       "identifiant": "INA-1192",
-      "titre": "V1 — Structure générale du séjour (menu + bandeau séjour)",
+      "titre": "(IA) V1 — Structure générale du séjour (menu + bandeau séjour)",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -743,12 +819,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Structure-g-n-rale-du-s-jour-menu-bandeau-s-jour-42c8db15623a81b2a95cf825624bbb20"
+      "url": "https://app.notion.com/p/IA-V1-Structure-g-n-rale-du-s-jour-menu-bandeau-s-jour-42c8db15623a81b2a95cf825624bbb20"
     },
     {
       "id": "42c8db15-623a-818b-bbe1-d0d449271fbe",
       "identifiant": "INA-1191",
-      "titre": "V1 — Structure générale du séjour (menu + bandeau séjour)",
+      "titre": "(IA) V1 — Structure générale du séjour (menu + bandeau séjour)",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -779,7 +855,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Structure-g-n-rale-du-s-jour-menu-bandeau-s-jour-42c8db15623a818bbbe1d0d449271fbe"
+      "url": "https://app.notion.com/p/IA-V1-Structure-g-n-rale-du-s-jour-menu-bandeau-s-jour-42c8db15623a818bbbe1d0d449271fbe"
     },
     {
       "id": "42c8db15-623a-817d-af84-d5139ba3b59c",
@@ -820,7 +896,7 @@
     {
       "id": "42c8db15-623a-8190-b6fa-d6fe82d83458",
       "identifiant": "INA-1189",
-      "titre": "V1 — Structure générale de la fiche client (menu + bandeau client)",
+      "titre": "(IA) V1 — Structure générale de la fiche client (menu + bandeau client)",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -851,12 +927,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Structure-g-n-rale-de-la-fiche-client-menu-bandeau-client-42c8db15623a8190b6fad6fe82d83458"
+      "url": "https://app.notion.com/p/IA-V1-Structure-g-n-rale-de-la-fiche-client-menu-bandeau-client-42c8db15623a8190b6fad6fe82d83458"
     },
     {
       "id": "42c8db15-623a-8142-bf18-c01446f7cace",
       "identifiant": "INA-1188",
-      "titre": "V1 — Structure générale de la fiche client (menu + bandeau client)",
+      "titre": "(IA) V1 — Structure générale de la fiche client (menu + bandeau client)",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -887,7 +963,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Structure-g-n-rale-de-la-fiche-client-menu-bandeau-client-42c8db15623a8142bf18c01446f7cace"
+      "url": "https://app.notion.com/p/IA-V1-Structure-g-n-rale-de-la-fiche-client-menu-bandeau-client-42c8db15623a8142bf18c01446f7cace"
     },
     {
       "id": "42c8db15-623a-81e3-9882-f6b495267c08",
@@ -928,7 +1004,7 @@
     {
       "id": "42c8db15-623a-8107-8e25-fabab36f7787",
       "identifiant": "INA-1186",
-      "titre": "V1 — Menu / Rail Navigation / Header",
+      "titre": "(IA) V1 — Menu / Rail Navigation / Header",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -959,12 +1035,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Menu-Rail-Navigation-Header-42c8db15623a81078e25fabab36f7787"
+      "url": "https://app.notion.com/p/IA-V1-Menu-Rail-Navigation-Header-42c8db15623a81078e25fabab36f7787"
     },
     {
       "id": "42c8db15-623a-8182-90bc-ccdd0c5a7f75",
       "identifiant": "INA-1185",
-      "titre": "V1 — Menu / Rail Navigation / Header",
+      "titre": "(IA) V1 — Menu / Rail Navigation / Header",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -995,7 +1071,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Menu-Rail-Navigation-Header-42c8db15623a818290bcccdd0c5a7f75"
+      "url": "https://app.notion.com/p/IA-V1-Menu-Rail-Navigation-Header-42c8db15623a818290bcccdd0c5a7f75"
     },
     {
       "id": "42c8db15-623a-81fa-9797-f921278027db",
@@ -1144,7 +1220,7 @@
     {
       "id": "42c8db15-623a-8141-9dce-c65eb21888a0",
       "identifiant": "INA-1180",
-      "titre": "V1 — Tableau de Bord / Home Page",
+      "titre": "(IA) V1 — Tableau de Bord / Home Page",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -1175,12 +1251,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Tableau-de-Bord-Home-Page-42c8db15623a81419dcec65eb21888a0"
+      "url": "https://app.notion.com/p/IA-V1-Tableau-de-Bord-Home-Page-42c8db15623a81419dcec65eb21888a0"
     },
     {
       "id": "42c8db15-623a-8112-ab9b-c07cefc77a7f",
       "identifiant": "INA-1179",
-      "titre": "V1 — Tableau de Bord / Home Page",
+      "titre": "(IA) V1 — Tableau de Bord / Home Page",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -1211,7 +1287,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Tableau-de-Bord-Home-Page-42c8db15623a8112ab9bc07cefc77a7f"
+      "url": "https://app.notion.com/p/IA-V1-Tableau-de-Bord-Home-Page-42c8db15623a8112ab9bc07cefc77a7f"
     },
     {
       "id": "42c8db15-623a-8184-8989-c25824dc0682",
@@ -1261,7 +1337,7 @@
       ],
       "fonctions": null,
       "produits": [
-        "Naxi Cod & Cam"
+        "Naxi Gestion PMS"
       ],
       "client": "",
       "dateCreation": "2026-12-03T19:28:00.000Z",
@@ -1288,7 +1364,7 @@
     {
       "id": "42b8db15-623a-81af-b9ce-d758a85ddc93",
       "identifiant": "INA-1176",
-      "titre": "V1 — Onglet \"Devis\"",
+      "titre": "(IA) V1 — Onglet \"Devis\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -1319,12 +1395,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Onglet-Devis-42b8db15623a81afb9ced758a85ddc93"
+      "url": "https://app.notion.com/p/IA-V1-Onglet-Devis-42b8db15623a81afb9ced758a85ddc93"
     },
     {
       "id": "42b8db15-623a-816d-91dd-fb2aacbbb4cc",
       "identifiant": "INA-1175",
-      "titre": "V1 — Onglet \"Devis\"",
+      "titre": "(IA) V1 — Onglet \"Devis\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -1355,7 +1431,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Onglet-Devis-42b8db15623a816d91ddfb2aacbbb4cc"
+      "url": "https://app.notion.com/p/IA-V1-Onglet-Devis-42b8db15623a816d91ddfb2aacbbb4cc"
     },
     {
       "id": "42b8db15-623a-8173-b858-e73011a63e57",
@@ -1708,7 +1784,7 @@
     {
       "id": "42b8db15-623a-8107-97d8-fc62f6deb850",
       "identifiant": "INA-1164",
-      "titre": "V1 — Inventaire (onglet \"Autres Infos\")",
+      "titre": "(IA) V1 — Inventaire (onglet \"Autres Infos\")",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -1739,12 +1815,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Inventaire-onglet-Autres-Infos-42b8db15623a810797d8fc62f6deb850"
+      "url": "https://app.notion.com/p/IA-V1-Inventaire-onglet-Autres-Infos-42b8db15623a810797d8fc62f6deb850"
     },
     {
       "id": "42b8db15-623a-8156-ab7b-c2666a910ca8",
       "identifiant": "INA-1163",
-      "titre": "V1 — Inventaire (onglet \"Autres Infos\")",
+      "titre": "(IA) V1 — Inventaire (onglet \"Autres Infos\")",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -1775,7 +1851,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Inventaire-onglet-Autres-Infos-42b8db15623a8156ab7bc2666a910ca8"
+      "url": "https://app.notion.com/p/IA-V1-Inventaire-onglet-Autres-Infos-42b8db15623a8156ab7bc2666a910ca8"
     },
     {
       "id": "42b8db15-623a-81cf-aecd-e624311d83b9",
@@ -1816,7 +1892,7 @@
     {
       "id": "42b8db15-623a-81ac-ace5-fb6eae6eb368",
       "identifiant": "INA-1161",
-      "titre": "V1 — Onglet \"Echéancier\"",
+      "titre": "(IA) V1 — Onglet \"Echéancier\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -1847,12 +1923,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Onglet-Ech-ancier-42b8db15623a81acace5fb6eae6eb368"
+      "url": "https://app.notion.com/p/IA-V1-Onglet-Ech-ancier-42b8db15623a81acace5fb6eae6eb368"
     },
     {
       "id": "42b8db15-623a-817f-9a91-d20a793e0a95",
       "identifiant": "INA-1160",
-      "titre": "V1 — Onglet \"Echéancier\"",
+      "titre": "(IA) V1 — Onglet \"Echéancier\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -1883,7 +1959,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Onglet-Ech-ancier-42b8db15623a817f9a91d20a793e0a95"
+      "url": "https://app.notion.com/p/IA-V1-Onglet-Ech-ancier-42b8db15623a817f9a91d20a793e0a95"
     },
     {
       "id": "42b8db15-623a-8124-b28b-e96ce9ddaec5",
@@ -2248,7 +2324,7 @@
     {
       "id": "42b8db15-623a-81fa-94b2-f1b8412c2f34",
       "identifiant": "INA-1149",
-      "titre": "V1 — Action : \"Annulation séjour\"",
+      "titre": "(IA) V1 — Action : \"Annulation séjour\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -2279,12 +2355,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Action-Annulation-s-jour-42b8db15623a81fa94b2f1b8412c2f34"
+      "url": "https://app.notion.com/p/IA-V1-Action-Annulation-s-jour-42b8db15623a81fa94b2f1b8412c2f34"
     },
     {
       "id": "42b8db15-623a-8122-8206-e7a336a74f78",
       "identifiant": "INA-1148",
-      "titre": "V1 — Action : \"Annulation séjour\"",
+      "titre": "(IA) V1 — Action : \"Annulation séjour\"",
       "classification": null,
       "statut": null,
       "priorisation": null,
@@ -2315,7 +2391,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/V1-Action-Annulation-s-jour-42b8db15623a81228206e7a336a74f78"
+      "url": "https://app.notion.com/p/IA-V1-Action-Annulation-s-jour-42b8db15623a81228206e7a336a74f78"
     },
     {
       "id": "42b8db15-623a-817c-9135-eed68cdc2867",
@@ -3329,7 +3405,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "DECEMBRE 26"
+        "JANVIER 27"
       ],
       "fonctions": null,
       "produits": [
@@ -3348,7 +3424,7 @@
       "explication": "",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Sprint initiale"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -7672,7 +7748,7 @@
     {
       "id": "3fa8db15-623a-814b-8c91-fe407e8975ce",
       "identifiant": "INA-997",
-      "titre": "Création nouveau séjour",
+      "titre": "(IA) Création nouveau séjour",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -7703,12 +7779,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Cr-ation-nouveau-s-jour-3fa8db15623a814b8c91fe407e8975ce"
+      "url": "https://app.notion.com/p/IA-Cr-ation-nouveau-s-jour-3fa8db15623a814b8c91fe407e8975ce"
     },
     {
       "id": "3fa8db15-623a-81ce-b3bb-e95d8b97e3db",
       "identifiant": "INA-996",
-      "titre": "Création nouveau séjour",
+      "titre": "(IA) Création nouveau séjour",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -7739,7 +7815,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Cr-ation-nouveau-s-jour-3fa8db15623a81ceb3bbe95d8b97e3db"
+      "url": "https://app.notion.com/p/IA-Cr-ation-nouveau-s-jour-3fa8db15623a81ceb3bbe95d8b97e3db"
     },
     {
       "id": "3fa8db15-623a-8150-852b-ef317c8fce1f",
@@ -7780,7 +7856,7 @@
     {
       "id": "3fa8db15-623a-8149-86cf-e74710ac582c",
       "identifiant": "INA-994",
-      "titre": "Onglet \"Remises et fidélité\"",
+      "titre": "(IA) Onglet \"Remises et fidélité\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -7811,12 +7887,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Remises-et-fid-lit-3fa8db15623a814986cfe74710ac582c"
+      "url": "https://app.notion.com/p/IA-Onglet-Remises-et-fid-lit-3fa8db15623a814986cfe74710ac582c"
     },
     {
       "id": "3fa8db15-623a-814a-a3a7-e2bce3f845c8",
       "identifiant": "INA-993",
-      "titre": "Onglet \"Remises et fidélité\"",
+      "titre": "(IA) Onglet \"Remises et fidélité\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -7847,7 +7923,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Remises-et-fid-lit-3fa8db15623a814aa3a7e2bce3f845c8"
+      "url": "https://app.notion.com/p/IA-Onglet-Remises-et-fid-lit-3fa8db15623a814aa3a7e2bce3f845c8"
     },
     {
       "id": "3fa8db15-623a-81e9-9b63-ccb92e926241",
@@ -7888,7 +7964,7 @@
     {
       "id": "3fa8db15-623a-81f0-a863-d73e7308b84e",
       "identifiant": "INA-991",
-      "titre": "Onglet \"Commentaire\"",
+      "titre": "(IA) Onglet \"Commentaire\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -7919,12 +7995,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Commentaire-3fa8db15623a81f0a863d73e7308b84e"
+      "url": "https://app.notion.com/p/IA-Onglet-Commentaire-3fa8db15623a81f0a863d73e7308b84e"
     },
     {
       "id": "3fa8db15-623a-81fe-924f-c494253b19b8",
       "identifiant": "INA-990",
-      "titre": "Onglet \"Commentaire\"",
+      "titre": "(IA) Onglet \"Commentaire\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -7955,7 +8031,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Commentaire-3fa8db15623a81fe924fc494253b19b8"
+      "url": "https://app.notion.com/p/IA-Onglet-Commentaire-3fa8db15623a81fe924fc494253b19b8"
     },
     {
       "id": "3fa8db15-623a-81f3-b353-d0069ef8c0cd",
@@ -8104,7 +8180,7 @@
     {
       "id": "3fa8db15-623a-8103-9454-fef963c454a4",
       "identifiant": "INA-985",
-      "titre": "Action \"Voir le détail\"",
+      "titre": "(IA) Action \"Voir le détail\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -8135,12 +8211,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Voir-le-d-tail-3fa8db15623a81039454fef963c454a4"
+      "url": "https://app.notion.com/p/IA-Action-Voir-le-d-tail-3fa8db15623a81039454fef963c454a4"
     },
     {
       "id": "3fa8db15-623a-818c-9a90-cd560cfcf325",
       "identifiant": "INA-984",
-      "titre": "Action \"Voir le détail\"",
+      "titre": "(IA) Action \"Voir le détail\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -8171,7 +8247,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Voir-le-d-tail-3fa8db15623a818c9a90cd560cfcf325"
+      "url": "https://app.notion.com/p/IA-Action-Voir-le-d-tail-3fa8db15623a818c9a90cd560cfcf325"
     },
     {
       "id": "3fa8db15-623a-8131-845e-c441b6478a16",
@@ -8212,7 +8288,7 @@
     {
       "id": "3fa8db15-623a-81ae-a7f5-e3dc8ac9407b",
       "identifiant": "INA-982",
-      "titre": "Action \"Modifier\"",
+      "titre": "(IA) Action \"Modifier\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -8243,12 +8319,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Modifier-3fa8db15623a81aea7f5e3dc8ac9407b"
+      "url": "https://app.notion.com/p/IA-Action-Modifier-3fa8db15623a81aea7f5e3dc8ac9407b"
     },
     {
       "id": "3fa8db15-623a-81a7-9290-c2a59a1c3712",
       "identifiant": "INA-981",
-      "titre": "Action \"Modifier\"",
+      "titre": "(IA) Action \"Modifier\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -8279,7 +8355,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Modifier-3fa8db15623a81a79290c2a59a1c3712"
+      "url": "https://app.notion.com/p/IA-Action-Modifier-3fa8db15623a81a79290c2a59a1c3712"
     },
     {
       "id": "3fa8db15-623a-8105-994e-e527d649290e",
@@ -8320,7 +8396,7 @@
     {
       "id": "3fa8db15-623a-8171-8e86-e8311c127ced",
       "identifiant": "INA-979",
-      "titre": "Action \"Visualiser le bon de séjour\"",
+      "titre": "(IA) Action \"Visualiser le bon de séjour\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -8351,12 +8427,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Visualiser-le-bon-de-s-jour-3fa8db15623a81718e86e8311c127ced"
+      "url": "https://app.notion.com/p/IA-Action-Visualiser-le-bon-de-s-jour-3fa8db15623a81718e86e8311c127ced"
     },
     {
       "id": "3fa8db15-623a-8143-996a-cc23c31d6851",
       "identifiant": "INA-978",
-      "titre": "Action \"Visualiser le bon de séjour\"",
+      "titre": "(IA) Action \"Visualiser le bon de séjour\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -8387,7 +8463,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Visualiser-le-bon-de-s-jour-3fa8db15623a8143996acc23c31d6851"
+      "url": "https://app.notion.com/p/IA-Action-Visualiser-le-bon-de-s-jour-3fa8db15623a8143996acc23c31d6851"
     },
     {
       "id": "3fa8db15-623a-8176-b58a-fe36f60771c4",
@@ -8788,7 +8864,7 @@
     {
       "id": "3fa8db15-623a-81d7-b156-d079dfcb859e",
       "identifiant": "INA-966",
-      "titre": "Action \"Changer le statut\"",
+      "titre": "(IA) Action \"Changer le statut\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
@@ -8819,12 +8895,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Changer-le-statut-3fa8db15623a81d7b156d079dfcb859e"
+      "url": "https://app.notion.com/p/IA-Action-Changer-le-statut-3fa8db15623a81d7b156d079dfcb859e"
     },
     {
       "id": "3fa8db15-623a-81f0-a17d-fcbede9c1457",
       "identifiant": "INA-965",
-      "titre": "Action \"Changer le statut\"",
+      "titre": "(IA) Action \"Changer le statut\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
@@ -8855,7 +8931,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Changer-le-statut-3fa8db15623a81f0a17dfcbede9c1457"
+      "url": "https://app.notion.com/p/IA-Action-Changer-le-statut-3fa8db15623a81f0a17dfcbede9c1457"
     },
     {
       "id": "3fa8db15-623a-8165-b617-c0d4531fa704",
@@ -12744,7 +12820,7 @@
     {
       "id": "3d08db15-623a-81a9-b38b-f56a975508a8",
       "identifiant": "INA-851",
-      "titre": "Onglet \"Animaux\"",
+      "titre": "(IA) Onglet \"Animaux\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12775,12 +12851,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Animaux-3d08db15623a81a9b38bf56a975508a8"
+      "url": "https://app.notion.com/p/IA-Onglet-Animaux-3d08db15623a81a9b38bf56a975508a8"
     },
     {
       "id": "3d08db15-623a-81c0-96a6-f9d27f61c3c7",
       "identifiant": "INA-850",
-      "titre": "Onglet \"Animaux\"",
+      "titre": "(IA) Onglet \"Animaux\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -12811,7 +12887,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Animaux-3d08db15623a81c096a6f9d27f61c3c7"
+      "url": "https://app.notion.com/p/IA-Onglet-Animaux-3d08db15623a81c096a6f9d27f61c3c7"
     },
     {
       "id": "3d08db15-623a-8131-9828-e7ecbb8c44e2",
@@ -13244,7 +13320,7 @@
     {
       "id": "3cf8db15-623a-8191-876e-dedc2aa1a214",
       "identifiant": "INA-836",
-      "titre": "Onglet \"Véhicules\"",
+      "titre": "(IA) Onglet \"Véhicules\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -13275,7 +13351,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-V-hicules-3cf8db15623a8191876ededc2aa1a214"
+      "url": "https://app.notion.com/p/IA-Onglet-V-hicules-3cf8db15623a8191876ededc2aa1a214"
     },
     {
       "id": "3cf8db15-623a-81c6-9ff8-feb669c6fa8a",
@@ -14068,7 +14144,7 @@
     {
       "id": "3ce8db15-623a-818c-aebf-e0ed0f0f8984",
       "identifiant": "INA-807",
-      "titre": "Onglet \"Documents\"",
+      "titre": "(IA) Onglet \"Documents\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -14099,12 +14175,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Documents-3ce8db15623a818caebfe0ed0f0f8984"
+      "url": "https://app.notion.com/p/IA-Onglet-Documents-3ce8db15623a818caebfe0ed0f0f8984"
     },
     {
       "id": "3ce8db15-623a-81ed-806d-f322824bc561",
       "identifiant": "INA-806",
-      "titre": "Onglet \"Documents\"",
+      "titre": "(IA) Onglet \"Documents\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -14135,7 +14211,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Documents-3ce8db15623a81ed806df322824bc561"
+      "url": "https://app.notion.com/p/IA-Onglet-Documents-3ce8db15623a81ed806df322824bc561"
     },
     {
       "id": "3ce8db15-623a-81e5-a101-c75594c3ec23",
@@ -17686,7 +17762,7 @@
     {
       "id": "3b28db15-623a-813e-a1b3-e882e314a019",
       "identifiant": "INA-667",
-      "titre": "Onglet \"Participants\"",
+      "titre": "(IA) Onglet \"Participants\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -17715,7 +17791,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Participants-3b28db15623a813ea1b3e882e314a019"
+      "url": "https://app.notion.com/p/IA-Onglet-Participants-3b28db15623a813ea1b3e882e314a019"
     },
     {
       "id": "3b28db15-623a-81f0-86aa-dd2f44bd6a1e",
@@ -17916,7 +17992,7 @@
     {
       "id": "3b28db15-623a-81c3-b9d8-f3e5d783e7ba",
       "identifiant": "INA-659",
-      "titre": "Onglet \"Participants\"",
+      "titre": "(IA) Onglet \"Participants\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -17945,7 +18021,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Participants-3b28db15623a81c3b9d8f3e5d783e7ba"
+      "url": "https://app.notion.com/p/IA-Onglet-Participants-3b28db15623a81c3b9d8f3e5d783e7ba"
     },
     {
       "id": "3b28db15-623a-8191-b4b6-ce1fda666367",
@@ -19004,7 +19080,7 @@
     {
       "id": "3b28db15-623a-812f-bbda-fabaf71558c6",
       "identifiant": "INA-618",
-      "titre": "Onglet \"Véhicules\"",
+      "titre": "(IA) Onglet \"Véhicules\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -19033,7 +19109,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-V-hicules-3b28db15623a812fbbdafabaf71558c6"
+      "url": "https://app.notion.com/p/IA-Onglet-V-hicules-3b28db15623a812fbbdafabaf71558c6"
     },
     {
       "id": "3b28db15-623a-81c9-b70a-d494d4146ef7",
@@ -19760,7 +19836,7 @@
     {
       "id": "3b28db15-623a-812d-b534-d32ed2633bda",
       "identifiant": "INA-589",
-      "titre": "Onglet \"Paiements\"",
+      "titre": "(IA) Onglet \"Paiements\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -19789,7 +19865,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Paiements-3b28db15623a812db534d32ed2633bda"
+      "url": "https://app.notion.com/p/IA-Onglet-Paiements-3b28db15623a812db534d32ed2633bda"
     },
     {
       "id": "3b28db15-623a-811e-8acc-f6beedf02a3d",
@@ -20192,7 +20268,7 @@
     {
       "id": "3b28db15-623a-8185-a9b7-f56478c76239",
       "identifiant": "INA-572",
-      "titre": "Action : \"Facturer\"",
+      "titre": "(IA) Action : \"Facturer\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -20221,7 +20297,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Facturer-3b28db15623a8185a9b7f56478c76239"
+      "url": "https://app.notion.com/p/IA-Action-Facturer-3b28db15623a8185a9b7f56478c76239"
     },
     {
       "id": "3b28db15-623a-8130-a8e6-def7583f7612",
@@ -20258,7 +20334,7 @@
     {
       "id": "3b28db15-623a-819d-b81b-f7f08de810f6",
       "identifiant": "INA-570",
-      "titre": "Action : \"Facturer\"",
+      "titre": "(IA) Action : \"Facturer\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -20287,7 +20363,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Action-Facturer-3b28db15623a819db81bf7f08de810f6"
+      "url": "https://app.notion.com/p/IA-Action-Facturer-3b28db15623a819db81bf7f08de810f6"
     },
     {
       "id": "3b28db15-623a-81b0-b3ad-eb05360532c6",
@@ -20892,7 +20968,7 @@
     {
       "id": "3b28db15-623a-817e-9da7-e37bc8384e1c",
       "identifiant": "INA-549",
-      "titre": "Onglet \"Paiements\"",
+      "titre": "(IA) Onglet \"Paiements\"",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
@@ -20921,7 +20997,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Onglet-Paiements-3b28db15623a817e9da7e37bc8384e1c"
+      "url": "https://app.notion.com/p/IA-Onglet-Paiements-3b28db15623a817e9da7e37bc8384e1c"
     },
     {
       "id": "3b18db15-623a-81a8-8db7-cbfee2883514",
@@ -51488,7 +51564,7 @@
     ]
   },
   "counts": {
-    "classique": 996,
+    "classique": 998,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
