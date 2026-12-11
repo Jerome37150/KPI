@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:57:49.904Z",
+  "generatedAt": "2026-12-11T07:53:20.096Z",
   "classique": [
     {
       "id": "4328db15-623a-8116-8bc4-f97358344e81",
@@ -3101,7 +3101,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "Enregistrer le code service et l'adresse de facturation électronique du client professionnel, garder le N° d'engagement sur chaque facture créée et transmettre ces informations dans les documents de facture et le fichier de facture électronique.",
       "communication": [],
       "initialeAjout": [
         "Ajout en cours"
@@ -3173,7 +3173,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "Ajouter les champs Code service et Adresse de facturation électronique au bloc Professionnel de l'onglet Identité de la fiche client, et le champ N° d'engagement à la fenêtre Facturation, repris sur la facture créée.",
       "communication": [],
       "initialeAjout": [
         "Ajout en cours"
