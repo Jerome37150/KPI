@@ -1,6 +1,970 @@
 {
-  "generatedAt": "2026-12-11T07:53:20.096Z",
+  "generatedAt": "2026-12-12T00:54:18.360Z",
   "classique": [
+    {
+      "id": "4338db15-623a-8149-93d1-ee9610145661",
+      "identifiant": "INA-1241",
+      "titre": "V3 — Envois de mail selon la correspondance (devis, Demandes à traiter)",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "AVRIL 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:54:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Renvoyer le template associé aux envois de devis et des Demandes à traiter ; refuser l'envoi sans template associé.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V3-Envois-de-mail-selon-la-correspondance-devis-Demandes-traiter-4338db15623a814993d1ee9610145661"
+    },
+    {
+      "id": "4338db15-623a-81fb-9571-e13623fc12d5",
+      "identifiant": "INA-1240",
+      "titre": "V3 — Envois de mail selon la correspondance (devis, Demandes à traiter)",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "AVRIL 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:54:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Brancher l'envoi des devis (liste des devis, onglet Devis, pré-réservation) et les mails des Demandes à traiter (confirmation, paiement, refus, facture) sur la correspondance des mails : modèle par défaut, envoi grisé avec la bulle « Modèle de mail à associer dans Paramétrage › Correspondance des mails » sans modèle.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V3-Envois-de-mail-selon-la-correspondance-devis-Demandes-traiter-4338db15623a81fb9571e13623fc12d5"
+    },
+    {
+      "id": "4338db15-623a-81a2-a3a1-d83340524ece",
+      "identifiant": "INA-1239",
+      "titre": "V3 — Envois de mail selon la correspondance (devis, Demandes à traiter)",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:54:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype, en version Complète, que l'envoi des devis et les mails des Demandes à traiter proposent le modèle de la correspondance et se grisent avec la bulle sans modèle : cocher chaque point de la check-list (table « Cas de test »).",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V3-Envois-de-mail-selon-la-correspondance-devis-Demandes-traiter-4338db15623a81a2a3a1d83340524ece"
+    },
+    {
+      "id": "4338db15-623a-81dc-b811-fa23fcad23f2",
+      "identifiant": "INA-1238",
+      "titre": "V3 — Paramétrage › Correspondance des mails (devis, Demandes à traiter)",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "AVRIL 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:53:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Renvoyer dans la version complète les endroits d'envoi du devis et des Demandes à traiter, avec les templates du camping correspondants.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V3-Param-trage-Correspondance-des-mails-devis-Demandes-traiter-4338db15623a81dcb811fa23fcad23f2"
+    },
+    {
+      "id": "4338db15-623a-8136-bb87-c596043c0cd0",
+      "identifiant": "INA-1237",
+      "titre": "V3 — Paramétrage › Correspondance des mails (devis, Demandes à traiter)",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "AVRIL 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:53:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Afficher dans la version complète les familles « Devis » et « Demandes à traiter » de la page « Paramétrage › Correspondance des mails » (lignes, templates du camping, Location / Emplacement), absentes en V2 adaptée.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V3-Param-trage-Correspondance-des-mails-devis-Demandes-traiter-4338db15623a8136bb87c596043c0cd0"
+    },
+    {
+      "id": "4338db15-623a-8162-905f-f1343e40e83b",
+      "identifiant": "INA-1236",
+      "titre": "V3 — Paramétrage › Correspondance des mails (devis, Demandes à traiter)",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:53:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype, en version Complète, les familles « Devis » et « Demandes à traiter » de la page « Paramétrage › Correspondance des mails » : cocher chaque point de la check-list (table « Cas de test »).",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V3-Param-trage-Correspondance-des-mails-devis-Demandes-traiter-4338db15623a8162905ff1343e40e83b"
+    },
+    {
+      "id": "4338db15-623a-816e-8c98-fc7434eeeb41",
+      "identifiant": "INA-1235",
+      "titre": "V2 — Envois de mail selon la correspondance",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "MARS 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:53:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Renvoyer le template associé à un endroit d'envoi (et au type du séjour) dans la correspondance du camping ; l'utiliser pour les envois sans choix (proforma, annulation, relances, restitution) ; refuser un envoi sans template associé.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Envois-de-mail-selon-la-correspondance-4338db15623a816e8c98fc7434eeeb41"
+    },
+    {
+      "id": "4338db15-623a-8163-aa2d-deaf81888b5a",
+      "identifiant": "INA-1234",
+      "titre": "V2 — Envois de mail selon la correspondance",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "MARS 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:53:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Brancher les envois de la V2 adaptée sur la correspondance des mails : modèle proposé par défaut (facture, proforma, duplicata, avoir, mail du séjour selon son état, annulation, relances, échéance, compteur, restitution de caution) et envoi grisé avec la bulle « Modèle de mail à associer dans Paramétrage › Correspondance des mails » quand la ligne n'a pas de modèle.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Envois-de-mail-selon-la-correspondance-4338db15623a8163aa2ddeaf81888b5a"
+    },
+    {
+      "id": "4338db15-623a-81bd-988e-cb5a1bf390b5",
+      "identifiant": "INA-1233",
+      "titre": "V2 — Envois de mail selon la correspondance",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:53:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype, en V2 adaptée, que chaque endroit d'envoi propose le modèle de la correspondance et se grise avec la bulle quand la ligne n'a pas de modèle : cocher chaque point de la check-list (table « Cas de test »).",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Envois-de-mail-selon-la-correspondance-4338db15623a81bd988ecb5a1bf390b5"
+    },
+    {
+      "id": "4338db15-623a-811a-9150-fb9e60973ac9",
+      "identifiant": "INA-1232",
+      "titre": "V2 — Paramétrage › Correspondance des mails",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "MARS 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:52:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Lire les endroits d'envoi de la version, les templates du camping et la correspondance enregistrée ; enregistrer la correspondance du camping ; accès réservé aux opérateurs qui ont le paramétrage des mails dans la version classique.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Param-trage-Correspondance-des-mails-4338db15623a811a9150fb9e60973ac9"
+    },
+    {
+      "id": "4338db15-623a-810f-9f23-d56045bddf3b",
+      "identifiant": "INA-1231",
+      "titre": "V2 — Paramétrage › Correspondance des mails",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "MARS 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:52:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Développer la page « Paramétrage › Correspondance des mails » (V2 adaptée) : menu, en-tête avec pastille et onglets, tableau par famille avec les lignes Location / Emplacement, liste des templates du camping, Annuler / Enregistrer, alerte en quittant sans enregistrer, aide ; absente en V1.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Param-trage-Correspondance-des-mails-4338db15623a810f9f23d56045bddf3b"
+    },
+    {
+      "id": "4338db15-623a-8173-8f2b-d4cc88123d1f",
+      "identifiant": "INA-1230",
+      "titre": "V2 — Paramétrage › Correspondance des mails",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T18:52:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype, en V2 adaptée, la page « Paramétrage › Correspondance des mails » : cocher chaque point de la check-list (table « Cas de test »).",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Param-trage-Correspondance-des-mails-4338db15623a81738f2bd4cc88123d1f"
+    },
+    {
+      "id": "4338db15-623a-8143-af91-ff4795a9cd8d",
+      "identifiant": "INA-1229",
+      "titre": "V1 — Envois de mail (facture, proforma, duplicata, avoir, caution, traitement automatique)",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T16:35:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Ne pas exposer en V1 l'envoi des mails de facture, proforma, duplicata, avoir, restitution de caution et traitement automatique ; la création des factures, avoirs et restitutions reste celle des épics d'origine.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Envois-de-mail-facture-proforma-duplicata-avoir-caution-traitement-automatique-4338db15623a8143af91ff4795a9cd8d"
+    },
+    {
+      "id": "4338db15-623a-811d-a6f2-f5231c05fded",
+      "identifiant": "INA-1228",
+      "titre": "V1 — Envois de mail (facture, proforma, duplicata, avoir, caution, traitement automatique)",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T16:35:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Griser en V1, avec la bulle « Disponible dans la version classique », les envois de mail de la facture, de la proforma, du duplicata, de l'avoir, de la restitution de caution et du traitement automatique de la validation ; l'action principale de chaque fenêtre reste celle de son épic d'origine.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Envois-de-mail-facture-proforma-duplicata-avoir-caution-traitement-automatique-4338db15623a811da6f2f5231c05fded"
+    },
+    {
+      "id": "4338db15-623a-8165-b12a-ed2831d12a99",
+      "identifiant": "INA-1227",
+      "titre": "V1 — Envois de mail (facture, proforma, duplicata, avoir, caution, traitement automatique)",
+      "classification": "DEV avec CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T16:35:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype ce qui change en V1 dans les fenêtres qui envoient un mail : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Envois-de-mail-facture-proforma-duplicata-avoir-caution-traitement-automatique-4338db15623a8165b12aed2831d12a99"
+    },
+    {
+      "id": "4338db15-623a-810d-b242-cc8eb8b883be",
+      "identifiant": "INA-1226",
+      "titre": "Changer Mot de Passe des WS CRM en Préprod",
+      "classification": "DEV avec CC",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T15:41:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<i><u>Nous avons reçu un mail de Maïlys concernant le CRM (suite aux attaques qu'ils ont subit) </u>:&nbsp;</i><div><i><br></i></div><div><i>Bonjour Jérôme,</i></div><div><i>&nbsp;</i></div><div><i>Nous allons procéder au renouvellement de tous les mots de passe des utilisateurs webservices, et ajouter en complément lorsque cela est possible une restriction sur une ou plusieurs IP par user WS.</i></div><div><i>&nbsp;</i></div><div><i>Dans cette optique, pourras-tu m’indiquer :</i></div><div><i>Lesquels de ces 3 users sont toujours utilisés :</i></div><div><i>#11 inaxelF &gt; User dédié Flower</i></div><div><i>#17 inaxelM &gt; User dédié Les médit</i></div><div><i>#24 Inaxel3 &gt; User standard, pas de doute sur celui-ci</i></div><div><i>&nbsp;</i></div><div><i>Nous souhaitons mettre en place par ailleurs des IP autorisées, cela n’est possible que si les appels se font uniquement depuis le web. Or pour la fid je pense que les appels sont faits depuis l’établissement directement, mais je vous laisse toutefois confirmer.</i></div><div><i>&nbsp;</i></div><div><i>Le renouvellement des mots de passe devra se faire de manière synchronisée pour éviter une rupture de service.</i></div><div><i>Si ces changements nécessitent un déploiement de version, il est envisageable de créer de nouveaux users le temps que les établissements fassent la mise à jour (quelques jours seulement, les anciens accès seraient supprimés très rapidement dans ce cas).</i></div><div><i>&nbsp;</i></div><div><i>Je te laisse revenir vers moi pour m’indiquer un créneau durant le quel cela serait envisageable pour vous la semaine prochaine (le plus tôt sera clairement le mieux).</i></div><div><i>Si besoin de faire le switch en soirée (avant 22h please) c’est possible pour moi,</i></div><div><br></div><div><br></div><div><b><u>Suite à la réunion du 23.11.2026 (Loic, Jérôme, Angélique, Agathe et Maïlys)</u></b> :&nbsp;</div><div><br></div><div><i><u>Problématique</u> </i>: les users et mot de passe (en cryptés) sont présents dans le fichier config.ini de NAXI donc la mise à jour, en si peu de temps, est très compliquée.</div><div><br></div><div><i><u>Il a été convenu</u></i> :&nbsp;</div><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>1. D'envoyer à CTV la liste des méthodes utilisées par NAXI Gestion/NAXIEXPORT/NAXIRESA qui appellent les WS du CRM.</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>2. CTV va développer des users avec une restriction sur les accès (grâce à la liste envoyée précédemment) pour les users qu'on utilise aujourd'hui. Ces users pourront donc être conservés plus longtemps (car accès restrincts).</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>3. CTV va nous créer un nouvel user et mot de passe.&nbsp;</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>4. On va changer le user et le mot de passe sur le web pour tous les envois qui sont faits via l'API du CRM.</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>5. Ensuite, côté NAXI Gestion, on va mettre en place un système de récupération du user et du mot de passe depuis le web, afin de ne plus avoir besoin de faire une version pour changer le config.ini, on pourra les changer directement sur le web (même principe que celui mit en place pour salesAPI).</div></blockquote>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Changer-Mot-de-Passe-des-WS-CRM-en-Pr-prod-4338db15623a810db242cc8eb8b883be"
+    },
+    {
+      "id": "4338db15-623a-81fa-94d7-cafd8f2f0bea",
+      "identifiant": "INA-1225",
+      "titre": "V2 — Bouton \"Fiche CRM\" (onglet \"Identité\")",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "MARS 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T14:16:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Lire la fiche CRM du client ouvert et enregistrer dans la fiche client les valeurs reprises du CRM (un champ ou tous les écarts), sans rien écrire dans le CRM ; services prévus dans l'US back d'origine INA-799 : customer / compareDataWithCRM et customer / updateCustomerDataWithCRM.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Bouton-Fiche-CRM-onglet-Identit-4338db15623a81fa94d7cafd8f2f0bea"
+    },
+    {
+      "id": "4338db15-623a-81ae-9562-df0950364566",
+      "identifiant": "INA-1224",
+      "titre": "V2 — Bouton \"Fiche CRM\" (onglet \"Identité\")",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "MARS 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T14:16:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Afficher à partir de la V2 adaptée le bouton « Fiche CRM » de l'onglet Identité de la fiche client et développer sa fenêtre « CRM — Comparer & synchroniser » : comparaison des dix champs avec le CRM, écarts mis en évidence, reprise champ par champ ou « Tout synchroniser » ; absent en V1 et pour un camping sans programme de fidélité CTV.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Bouton-Fiche-CRM-onglet-Identit-4338db15623a81ae9562df0950364566"
+    },
+    {
+      "id": "4338db15-623a-81d9-ad67-f21d6cbac289",
+      "identifiant": "INA-1223",
+      "titre": "V2 — Bouton \"Fiche CRM\" (onglet \"Identité\")",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T14:16:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype, en V2 adaptée, le bouton « Fiche CRM » de l'onglet Identité et sa fenêtre « CRM — Comparer & synchroniser » : cocher chaque point de la check-list (table « Cas de test »).",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V2-Bouton-Fiche-CRM-onglet-Identit-4338db15623a81d9ad67f21d6cbac289"
+    },
+    {
+      "id": "4338db15-623a-81df-8982-f385513e76ab",
+      "identifiant": "INA-1222",
+      "titre": "Bloquer le changement d'entreprise dans NAXI Gestion",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T11:29:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Lorsque NAXI Desk et NAXI Gestion sont lancés, le changement d'entreprise depuis NAXI Desk ne pose pas de soucis et se répercute bien sur NAXI Gestion.<div><br></div><div>En revanche, si on change d'entreprise côté NAXI Gestion, il ne se passe rien, ni changement d'entreprise côté NAXI Gestion, ni côté NAXI Desk et le soucis c'est que côté NAXI Gestion, on peut changer l'entreprise sur le bureau et il reste affiché (alors que tout le logiciel n'est pas sur la bonne entreprise).</div><div><br></div><div>Il faudrait donc griser le champ entreprise sur le bureau NAXI Gestion sans pour autant bloquer le changement d'entreprise quand il y a que NAXI Gestion d'ouvert et faire en sorte que tous les changement d'entreprise côté NAXI Gestion (quand le camping a la spécif GOUPECAMPING) ne puissent pas se faire quand NAXI Desk est lancé (<i>exemple : traitement des réservations internet, recherche de disponibilité,...)</i></div><div><i><br></i></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Bloquer-le-changement-d-entreprise-dans-NAXI-Gestion-4338db15623a81df8982f385513e76ab"
+    },
+    {
+      "id": "4338db15-623a-8132-84aa-c4d58a464e1d",
+      "identifiant": "INA-1221",
+      "titre": "V1 — Liste réservations",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T11:08:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Ne pas exposer en V1 l'envoi des mails de relance depuis la Liste des réservations ; le reste de la liste, dont le calcul des échéances, reste celui de l'épic d'origine.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Liste-r-servations-4338db15623a813284aac4d58a464e1d"
+    },
+    {
+      "id": "4338db15-623a-819c-9c11-ce3360bed21a",
+      "identifiant": "INA-1220",
+      "titre": "V1 — Liste réservations",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T11:08:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Griser dans la Liste des réservations, en V1, l'action « Envoyer relance » du menu ⋮ et le bouton « Relances » de la sélection, sans bulle au survol ; le reste de la liste reste celui de l'épic d'origine.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Liste-r-servations-4338db15623a819c9c11ce3360bed21a"
+    },
+    {
+      "id": "4338db15-623a-8184-ab1c-e70dc522f042",
+      "identifiant": "INA-1219",
+      "titre": "V1 — Liste réservations",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T11:08:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype ce qui change en V1 dans la Liste des réservations : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Liste-r-servations-4338db15623a8184ab1ce70dc522f042"
+    },
+    {
+      "id": "4338db15-623a-811f-8358-ded43ae39518",
+      "identifiant": "INA-1218",
+      "titre": "V1 — Liste séjours",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T11:07:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Ne pas exposer en V1 l'envoi des mails de relance depuis la Liste des séjours ; le reste de la liste, dont le calcul des échéances, reste celui de l'épic d'origine.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Liste-s-jours-4338db15623a811f8358ded43ae39518"
+    },
+    {
+      "id": "4338db15-623a-814a-afd1-d9a6f442e222",
+      "identifiant": "INA-1217",
+      "titre": "V1 — Liste séjours",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T11:07:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Griser dans la Liste des séjours, en V1, l'action « Envoyer relance » du menu ⋮ et le bouton « Relances » de la sélection, sans bulle au survol ; le reste de la liste reste celui de l'épic d'origine.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Liste-s-jours-4338db15623a814aafd1d9a6f442e222"
+    },
+    {
+      "id": "4338db15-623a-8190-bd2c-e4553fbc4a2c",
+      "identifiant": "INA-1216",
+      "titre": "V1 — Liste séjours",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T11:07:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Vérifier dans le prototype ce qui change en V1 dans la Liste des séjours : cocher chaque point de la check-list de la page.",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/V1-Liste-s-jours-4338db15623a8190bd2ce4553fbc4a2c"
+    },
+    {
+      "id": "4338db15-623a-813b-a88e-f3b887a4d64b",
+      "identifiant": "INA-1215",
+      "titre": "Bloquer le changement d'exercice dans NAXI Gestion",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-11T10:55:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Lorsque NAXI Desk et NAXI Gestion sont lancés, le changement d'exercice depuis NAXI Desk ne pose pas de soucis et se répercute bien sur NAXI Gestion.<div><br></div><div>En revanche, si on change d'exercice côté NAXI Gestion, il ne se passe rien, ni changement d'exercice côté NAXI Gestion, ni côté NAXI Desk et le soucis c'est que côté NAXI Gestion, on peut changer l'exercice sur le bureau et il reste affiché (alors que tout le logiciel n'est pas sur le bon exercice).</div><div><br></div><div>Il faudrait donc griser le champ exercice sur le bureau NAXI Gestion sans pour autant bloquer le changement d'exercice quand il y a que NAXI Gestion d'ouvert.</div>",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Bloquer-le-changement-d-exercice-dans-NAXI-Gestion-4338db15623a813ba88ef3b887a4d64b"
+    },
     {
       "id": "4328db15-623a-8116-8bc4-f97358344e81",
       "identifiant": "INA-1214",
@@ -4076,7 +5040,7 @@
     {
       "id": "41d8db15-623a-81ca-a5e0-ea3d89f35201",
       "identifiant": "INA-1100",
-      "titre": "Exclusion des factures B2Bi de la transmission vers les PA",
+      "titre": "RFE : Exclusion des factures B2Bi de la transmission vers les PA",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
@@ -4107,7 +5071,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Exclusion-des-factures-B2Bi-de-la-transmission-vers-les-PA-41d8db15623a81caa5e0ea3d89f35201"
+      "url": "https://app.notion.com/p/RFE-Exclusion-des-factures-B2Bi-de-la-transmission-vers-les-PA-41d8db15623a81caa5e0ea3d89f35201"
     },
     {
       "id": "41d8db15-623a-81a7-8b26-f109ae365ad8",
@@ -4936,7 +5900,7 @@
     {
       "id": "4168db15-623a-814c-a21b-d6bab325cb87",
       "identifiant": "INA-1076",
-      "titre": "FACTURE : ajout du numéro d'engagement sur la facture",
+      "titre": "RFE : ajout du numéro d'engagement sur la facture",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
@@ -4967,7 +5931,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/FACTURE-ajout-du-num-ro-d-engagement-sur-la-facture-4168db15623a814ca21bd6bab325cb87"
+      "url": "https://app.notion.com/p/RFE-ajout-du-num-ro-d-engagement-sur-la-facture-4168db15623a814ca21bd6bab325cb87"
     },
     {
       "id": "4148db15-623a-819b-bebb-d387c4d2bc60",
@@ -7404,7 +8368,9 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -7421,7 +8387,9 @@
       "pointsBlocage": "",
       "explication": "Entant que gérant de camping je souhaite pouvoir paramétrer mon adresse électronique afin d'acheminer automatiquement la facture électronique vers la bonne plateforme de réception et le bon service de l'entreprise.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -7464,7 +8432,7 @@
     {
       "id": "3fb8db15-623a-81a7-b1d3-ceab4d5eae50",
       "identifiant": "INA-1005",
-      "titre": "Paramétrage de l'adresse électronique sur la fiche client",
+      "titre": "RFE : Paramétrage de l'adresse électronique sur la fiche client",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
@@ -7495,7 +8463,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Param-trage-de-l-adresse-lectronique-sur-la-fiche-client-3fb8db15623a81a7b1d3ceab4d5eae50"
+      "url": "https://app.notion.com/p/RFE-Param-trage-de-l-adresse-lectronique-sur-la-fiche-client-3fb8db15623a81a7b1d3ceab4d5eae50"
     },
     {
       "id": "3fa8db15-623a-8109-83b5-c9b98362742b",
@@ -10208,7 +11176,7 @@
     {
       "id": "3eb8db15-623a-81dc-8243-cc0163bd3de8",
       "identifiant": "INA-928",
-      "titre": "E-Invoicing : synchroniser les statuts de cycle de vie des factures",
+      "titre": "Chorus Pro / E-Invoicing : synchroniser les statuts de cycle de vie des factures",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Haute",
@@ -10239,12 +11207,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/E-Invoicing-synchroniser-les-statuts-de-cycle-de-vie-des-factures-3eb8db15623a81dc8243cc0163bd3de8"
+      "url": "https://app.notion.com/p/Chorus-Pro-E-Invoicing-synchroniser-les-statuts-de-cycle-de-vie-des-factures-3eb8db15623a81dc8243cc0163bd3de8"
     },
     {
       "id": "3eb8db15-623a-8159-8fb6-e910685c3515",
       "identifiant": "INA-927",
-      "titre": "E-Invoicing : Transmettre la facture au format Factur-X vers l'API",
+      "titre": "Chorus Pro /E-Invoicing : Transmettre la facture au format Factur-X vers l'API",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Haute",
@@ -10275,12 +11243,12 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/E-Invoicing-Transmettre-la-facture-au-format-Factur-X-vers-l-API-3eb8db15623a81598fb6e910685c3515"
+      "url": "https://app.notion.com/p/Chorus-Pro-E-Invoicing-Transmettre-la-facture-au-format-Factur-X-vers-l-API-3eb8db15623a81598fb6e910685c3515"
     },
     {
       "id": "3eb8db15-623a-815e-96ef-f6b9d597166c",
       "identifiant": "INA-926",
-      "titre": "Paramétrer le compte technique Chorus Pro dans NAXI",
+      "titre": "Chorus Pro/ Paramétrer le compte technique Chorus Pro dans NAXI",
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Haute",
@@ -10311,7 +11279,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Param-trer-le-compte-technique-Chorus-Pro-dans-NAXI-3eb8db15623a815e96eff6b9d597166c"
+      "url": "https://app.notion.com/p/Chorus-Pro-Param-trer-le-compte-technique-Chorus-Pro-dans-NAXI-3eb8db15623a815e96eff6b9d597166c"
     },
     {
       "id": "3eb8db15-623a-818e-b9e4-eb90d719d231",
@@ -15844,9 +16812,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "JANVIER 27"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -15863,9 +16829,7 @@
       "pointsBlocage": "",
       "explication": "",
       "communication": [],
-      "initialeAjout": [
-        "Sprint initiale"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -15880,9 +16844,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [
-        "DECEMBRE 26"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -15899,9 +16861,7 @@
       "pointsBlocage": "",
       "explication": "",
       "communication": [],
-      "initialeAjout": [
-        "Débord sprint"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -51564,7 +52524,7 @@
     ]
   },
   "counts": {
-    "classique": 998,
+    "classique": 1025,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
