@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:32:38.793Z",
+  "generatedAt": "2026-12-14T09:08:23.996Z",
   "classique": [
     {
       "id": "4338db15-623a-8149-93d1-ee9610145661",
@@ -4917,7 +4917,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "https://portail.chorus-pro.gouv.fr/aife_documentation?id=kb_article_view&amp;sys_kb_id=25895e0c2b5f8f50b4a3f6fbfe91bff3.<div><br></div><div>https://wiki.inaxel.com/fr/Developpement/08-Projets/FacturationElectronique/ChorusPro/Connexion</div><div><br></div><div><br></div><div><br></div>",
+      "explication": "https://portail.chorus-pro.gouv.fr/aife_documentation?id=kb_article_view&amp;sys_kb_id=25895e0c2b5f8f50b4a3f6fbfe91bff3.<div><br></div><div>https://wiki.inaxel.com/fr/Developpement/08-Projets/FacturationElectronique/ChorusPro/Connexion</div><div><br></div><div><b><u>Déborner le code (INA-1213)</u></b></div><div><br></div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -5885,7 +5885,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b><i>S'assurer d'être sur une base SQL (bug non reproduit en HF)&nbsp;</i></b></div><div><br></div><div>1. Créer un devis (soit depuis la fiche d'un client depuis Autres Fonctions, soit depuis le menu Séjours)</div><div>2. S'assurer d'avoir cocher la case \"Créer ou rechercher une fiche client\" afin que le devis soit bien rattaché à une fiche client</div><div>3. Envoyer le devis par email&nbsp;</div><div><br></div><div><u><b>Résultats :</b></u></div><div><br></div><div>🟢Si on se rend ensuite dans l'onglet Courriers/Emails de la fiche client, on retrouve bien la ligne de l'email envoyé</div><div>🔴En revanche dans la colonne Documents, on a uniquement le fichier html de l'email, mais on a pas le PDF du devis (comme c'est le cas en HF)</div><div>🟢Si je regarde l'email reçu, j'ai bien reçu le devis en PDF</div><div><br></div><div><b>Le soucis est donc uniquement sur l'enregistrement dans la table COURCLI // Le PDF ne s'enregistre pas dans le champs coudocsj</b></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/690641cff7874314bd13598f858fdebe\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Reproduit sur base de données CIELA en 18.05 (SQL)</div><div>Toujours reproduit en version 19-03 SQL</div><div>Non reproduit sur démo Angélique en 18.07 HF&nbsp;</div>",
+      "explication": "<div><b><i>S'assurer d'être sur une base SQL (bug non reproduit en HF)&nbsp;</i></b></div><div><br></div><div>1. Créer un devis (soit depuis la fiche d'un client depuis Autres Fonctions, soit depuis le menu Séjours)</div><div>2. S'assurer d'avoir cocher la case \"Créer ou rechercher une fiche client\" afin que le devis soit bien rattaché à une fiche client</div><div>3. Envoyer le devis par email&nbsp;</div><div><br></div><div><u><b>Résultats :</b></u></div><div><br></div><div>🟢Si on se rend ensuite dans l'onglet Courriers/Emails de la fiche client, on retrouve bien la ligne de l'email envoyé</div><div>🔴En revanche dans la colonne Documents, on a uniquement le fichier html de l'email, mais on a pas le PDF du devis (comme c'est le cas en HF)</div><div>🟢Si je regarde l'email reçu, j'ai bien reçu le devis en PDF</div><div><br></div><div><b>Le soucis est donc uniquement sur l'enregistrement dans la table COURCLI // Le PDF ne s'enregistre pas dans le champs coudocsj</b></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/690641cff7874314bd13598f858fdebe\" style=\"opacity: 1; max-width: 100%; width: 95.9484%; height: auto;\" alt=\"capture\"></div><div><br></div><div>Reproduit sur base de données CIELA en 18.05 (SQL)</div><div>Toujours reproduit en version 19-03 SQL</div><div>Non reproduit sur démo Angélique en 18.07 HF&nbsp;</div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
