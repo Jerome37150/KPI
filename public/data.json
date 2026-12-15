@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-14T09:08:23.996Z",
+  "generatedAt": "2026-12-15T06:31:51.122Z",
   "classique": [
+    {
+      "id": "4368db15-623a-8131-9c57-fc492d569e15",
+      "identifiant": "INA-1243",
+      "titre": "Correction CVEs critique Apache",
+      "classification": null,
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-14T10:12:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Une faille critique, la CVE-2026-137827, a été publiée le 10/12/2026 sur Apache HTTP Server. Elle se trouve dans le module mod_http2, qui gère le protocole HTTP/2.<br><br>Versions touchées : 2.4.17 à 2.4.71. Version corrigée : 2.4.72, sortie le 09/12/2026.<br><br>Impact : un attaquant non authentifié peut corrompre la mémoire du serveur. Il peut ainsi faire planter des processus Apache (déni de service), voire exécuter du code à distance et prendre le contrôle du serveur.<br><br>Conditions d'exploitation : HTTP/2 activé ET résolution DNS inverse des IP clientes active.<br><br>Plusieurs anciens produits encore en production tournent sur des versions d'Apache concernées :<br><ul><li>Ancien Nomad</li><li>Réservation en ligne</li><li>Widget</li><li>Espace résident</li></ul>",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Correction-CVEs-critique-Apache-4368db15623a81319c57fc492d569e15"
+    },
+    {
+      "id": "4368db15-623a-8178-aad6-eff72f15a238",
+      "identifiant": "INA-1242",
+      "titre": "Erreur affectation TO dans NAXI sur les résas provenant de SH",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Haute",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-14T09:44:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<div>Ciela&nbsp; vient de nous signaler que les réservations qui arrivent de SH s'affectent sur des fiches TO alors que les réservations proviennent d'un autre canal.</div><div><br></div><div>Ciela est en 19.07 / SQL.</div><div><br></div><div><b><u>Exemple précis</u></b> :&nbsp;</div><div><br></div><div>La résa 20251244 sur le camping rscodsoc = internationa est arrivée dans NAXI sur le TO A/TO PINCAMP :</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/b045e9b872ce4c7999d3318a4efb7adb\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Or, le canal de la résa c'est GB Groupe</div><div><br></div><div>Si je regarde sur la prod, cette réservation n'est affecté à aucun rs_distributorNAXIId :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/4b6c477ecf2946e5b2e5352a4516a112\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Ce qui parait logique puisque sur SH, GroupeGb est liée à aucune TO :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/5643011acdbd4f70bb3ae8593d93105c\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div>Sur leur base de données dans NAXI, la résa est sans rs_distributorNaxiId :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/5c098015adcb4e9194c29cbedb579767\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>En échangeant avec CTV, le soucis se pose lorsque le camping reçoit :&nbsp;</div><div><br></div><div>-&gt; Une résa TO : elle s'intègre bien</div><div>-&gt; Puis, une résa prémium : elle s'intègre comme résa TO sur le TO de la résa précédente</div><div><br></div><div>On voit bien le soucis chez CIELA, ils ont reçu le 13/12 à 10h49 une résa TO sur PINCAMP : celle ci s'est bien intégrée. Puis à 11h19, ils ont reçu la resa Premium 20251244 -&gt; Elle s'est intégrée sur PINCAMP alors que c'est une résa individuelle.</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/282d03a1f8d14139841caa086694c312\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><br><br></div><div><b>Ciela confirme que pour le Lac Bleu c'est le TO NewDeal qui se met automatiquement</b></div>",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Erreur-affectation-TO-dans-NAXI-sur-les-r-sas-provenant-de-SH-4368db15623a8178aad6eff72f15a238"
+    },
     {
       "id": "4338db15-623a-8149-93d1-ee9610145661",
       "identifiant": "INA-1241",
@@ -548,7 +620,9 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -565,7 +639,9 @@
       "pointsBlocage": "",
       "explication": "<i><u>Nous avons reçu un mail de Maïlys concernant le CRM (suite aux attaques qu'ils ont subit) </u>:&nbsp;</i><div><i><br></i></div><div><i>Bonjour Jérôme,</i></div><div><i>&nbsp;</i></div><div><i>Nous allons procéder au renouvellement de tous les mots de passe des utilisateurs webservices, et ajouter en complément lorsque cela est possible une restriction sur une ou plusieurs IP par user WS.</i></div><div><i>&nbsp;</i></div><div><i>Dans cette optique, pourras-tu m’indiquer :</i></div><div><i>Lesquels de ces 3 users sont toujours utilisés :</i></div><div><i>#11 inaxelF &gt; User dédié Flower</i></div><div><i>#17 inaxelM &gt; User dédié Les médit</i></div><div><i>#24 Inaxel3 &gt; User standard, pas de doute sur celui-ci</i></div><div><i>&nbsp;</i></div><div><i>Nous souhaitons mettre en place par ailleurs des IP autorisées, cela n’est possible que si les appels se font uniquement depuis le web. Or pour la fid je pense que les appels sont faits depuis l’établissement directement, mais je vous laisse toutefois confirmer.</i></div><div><i>&nbsp;</i></div><div><i>Le renouvellement des mots de passe devra se faire de manière synchronisée pour éviter une rupture de service.</i></div><div><i>Si ces changements nécessitent un déploiement de version, il est envisageable de créer de nouveaux users le temps que les établissements fassent la mise à jour (quelques jours seulement, les anciens accès seraient supprimés très rapidement dans ce cas).</i></div><div><i>&nbsp;</i></div><div><i>Je te laisse revenir vers moi pour m’indiquer un créneau durant le quel cela serait envisageable pour vous la semaine prochaine (le plus tôt sera clairement le mieux).</i></div><div><i>Si besoin de faire le switch en soirée (avant 22h please) c’est possible pour moi,</i></div><div><br></div><div><br></div><div><b><u>Suite à la réunion du 23.11.2026 (Loic, Jérôme, Angélique, Agathe et Maïlys)</u></b> :&nbsp;</div><div><br></div><div><i><u>Problématique</u> </i>: les users et mot de passe (en cryptés) sont présents dans le fichier config.ini de NAXI donc la mise à jour, en si peu de temps, est très compliquée.</div><div><br></div><div><i><u>Il a été convenu</u></i> :&nbsp;</div><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>1. D'envoyer à CTV la liste des méthodes utilisées par NAXI Gestion/NAXIEXPORT/NAXIRESA qui appellent les WS du CRM.</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>2. CTV va développer des users avec une restriction sur les accès (grâce à la liste envoyée précédemment) pour les users qu'on utilise aujourd'hui. Ces users pourront donc être conservés plus longtemps (car accès restrincts).</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>3. CTV va nous créer un nouvel user et mot de passe.&nbsp;</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>4. On va changer le user et le mot de passe sur le web pour tous les envois qui sont faits via l'API du CRM.</div></blockquote><div><br></div><blockquote style=\"margin: 0 0 0 40px; border: none; padding: 0px;\"><div>5. Ensuite, côté NAXI Gestion, on va mettre en place un système de récupération du user et du mot de passe depuis le web, afin de ne plus avoir besoin de faire une version pour changer le config.ini, on pourra les changer directement sur le web (même principe que celui mit en place pour salesAPI).</div></blockquote>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -688,7 +764,9 @@
       "classification": "DEV sans CC",
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Desk"
@@ -705,7 +783,9 @@
       "pointsBlocage": "",
       "explication": "Lorsque NAXI Desk et NAXI Gestion sont lancés, le changement d'entreprise depuis NAXI Desk ne pose pas de soucis et se répercute bien sur NAXI Gestion.<div><br></div><div>En revanche, si on change d'entreprise côté NAXI Gestion, il ne se passe rien, ni changement d'entreprise côté NAXI Gestion, ni côté NAXI Desk et le soucis c'est que côté NAXI Gestion, on peut changer l'entreprise sur le bureau et il reste affiché (alors que tout le logiciel n'est pas sur la bonne entreprise).</div><div><br></div><div>Il faudrait donc griser le champ entreprise sur le bureau NAXI Gestion sans pour autant bloquer le changement d'entreprise quand il y a que NAXI Gestion d'ouvert et faire en sorte que tous les changement d'entreprise côté NAXI Gestion (quand le camping a la spécif GOUPECAMPING) ne puissent pas se faire quand NAXI Desk est lancé (<i>exemple : traitement des réservations internet, recherche de disponibilité,...)</i></div><div><i><br></i></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -5885,7 +5965,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div><b><i>S'assurer d'être sur une base SQL (bug non reproduit en HF)&nbsp;</i></b></div><div><br></div><div>1. Créer un devis (soit depuis la fiche d'un client depuis Autres Fonctions, soit depuis le menu Séjours)</div><div>2. S'assurer d'avoir cocher la case \"Créer ou rechercher une fiche client\" afin que le devis soit bien rattaché à une fiche client</div><div>3. Envoyer le devis par email&nbsp;</div><div><br></div><div><u><b>Résultats :</b></u></div><div><br></div><div>🟢Si on se rend ensuite dans l'onglet Courriers/Emails de la fiche client, on retrouve bien la ligne de l'email envoyé</div><div>🔴En revanche dans la colonne Documents, on a uniquement le fichier html de l'email, mais on a pas le PDF du devis (comme c'est le cas en HF)</div><div>🟢Si je regarde l'email reçu, j'ai bien reçu le devis en PDF</div><div><br></div><div><b>Le soucis est donc uniquement sur l'enregistrement dans la table COURCLI // Le PDF ne s'enregistre pas dans le champs coudocsj</b></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/690641cff7874314bd13598f858fdebe\" style=\"opacity: 1; max-width: 100%; width: 95.9484%; height: auto;\" alt=\"capture\"></div><div><br></div><div>Reproduit sur base de données CIELA en 18.05 (SQL)</div><div>Toujours reproduit en version 19-03 SQL</div><div>Non reproduit sur démo Angélique en 18.07 HF&nbsp;</div>",
+      "explication": "<div><b><i>S'assurer d'être sur une base SQL (bug non reproduit en HF)&nbsp;</i></b></div><div><br></div><div>1. Créer un devis (soit depuis la fiche d'un client depuis Autres Fonctions, soit depuis le menu Séjours)</div><div>2. S'assurer d'avoir cocher la case \"Créer ou rechercher une fiche client\" afin que le devis soit bien rattaché à une fiche client</div><div>3. Envoyer le devis par email&nbsp;</div><div><br></div><div><u><b>Résultats :</b></u></div><div>&nbsp;</div><div>🟢Si on se rend ensuite dans l'onglet Courriers/Emails de la fiche client, on retrouve bien la ligne de l'email envoyé</div><div>🔴En revanche dans la colonne Documents, on a uniquement le fichier html de l'email, mais on a pas le PDF du devis (comme c'est le cas en HF)</div><div>🟢Si je regarde l'email reçu, j'ai bien reçu le devis en PDF</div><div><br></div><div><b>Le soucis est donc uniquement sur l'enregistrement dans la table COURCLI // Le PDF ne s'enregistre pas dans le champs coudocsj</b></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/690641cff7874314bd13598f858fdebe\" style=\"opacity: 1; max-width: 100%; width: 95.9484%; height: auto;\" alt=\"capture\"></div><div><br></div><div>Reproduit sur base de données CIELA en 18.05 (SQL)</div><div>Toujours reproduit en version 19-03 SQL</div><div>Non reproduit sur démo Angélique en 18.07 HF&nbsp;</div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -10421,7 +10501,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Les factures partielles ne sont pas envoyées par email lorsque :&nbsp;<div><br></div><div>1. Sur une fiche client, créer un séjour de plusieurs nuits.</div><div>2. Saisir un paiement et valider le séjour</div><div>3. Ré-ouvrir le séjour et se rendre dans l'onglet Fact/Regl</div><div>4. Saisir une date dans la partie \"Facturation partielle\" - Dans mon cas, j'ai saisi J+1 la date d'arrivée pour ne facturer qu'une seule nuit.</div><div>5. Sur la page de facturation, cocher \"Envoyer facture par email\"</div><div>6. Cliquer sur l'enveloppe pour envoyer la facture par email&nbsp;</div><div><br></div><div><b><u>Résultat :&nbsp;</u></b></div><div><br></div><div>L'envoi de la facture n'est pas mémorisée dans l'onglet \"Courriers/Email\" de la fiche client</div><div>Et la facture n'est jamais reçue par email</div><div><br></div><div><u><b>Tests complémentaires</b></u> :</div><div><br></div><div>🟢Si je coche \"Modifier l'email avant envoi\", le bloc de modification ne s'ouvre pas et la facture ne s'envoit pas par email non plus :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/84cb823c3a6e4b41b7f2d74c5584837c\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>🔴 Si je passe par la facturation depuis l'icône Autres Fonction :&nbsp;</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6515c630dc364cff9b2afd3aaf4357ba\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Dans ce cas là, la modification de l'email avant envoi est ok, j'ai bien la fenêtre qui s'ouvre. J'ai également l'email qui s'enregistre bien dans l'onglet \"Courriers/Emails\" de la fiche client. En revanche, je ne reçois jamais l'email.</div><div><br></div><div>🟢 Si je fais une facture classique, là aucun soucis je reçois bien ma facture par email</div><div><br></div><div><b>Reproduit sur démo Angélique en 18.37 HF</b></div>",
+      "explication": "Les factures partielles ne sont pas envoyées par email lorsque :&nbsp;<div><br></div><div>1. Sur une fiche client, créer un séjour de plusieurs nuits.</div><div>2. Saisir un paiement et valider le séjour</div><div>3. Ré-ouvrir le séjour et se rendre dans l'onglet Fact/Regl</div><div>4. Saisir une date dans la partie \"Facturation partielle\" - Dans mon cas, j'ai saisi J+1 la date d'arrivée pour ne facturer qu'une seule nuit.</div><div>5. Sur la page de facturation, cocher \"Envoyer facture par email\"</div><div>6. Cliquer sur l'enveloppe pour envoyer la facture par email&nbsp;</div><div><br></div><div><b><u>Résultat :&nbsp;</u></b></div><div><br></div><div>L'envoi de la facture n'est pas mémorisée dans l'onglet \"Courriers/Email\" de la fiche client</div><div>Et la facture n'est jamais reçue par email</div><div><br></div><div><u><b>Tests complémentaires</b></u> :</div><div><br></div><div>🟢Si je coche \"Modifier l'email avant envoi\", le bloc de modification ne s'ouvre pas et la facture ne s'envoit pas par email non plus :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/84cb823c3a6e4b41b7f2d74c5584837c\" style=\"opacity: 1; max-width: 100%; width: 73.2965%; height: auto;\" alt=\"capture\"></div><div><br></div><div>🔴 Si je passe par la facturation depuis l'icône Autres Fonction :&nbsp;</div><div><br></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/6515c630dc364cff9b2afd3aaf4357ba\" style=\"opacity: 1; max-width: 100%; width: 71.7311%; height: auto;\" alt=\"capture\"></div><div><br></div><div>Dans ce cas là, la modification de l'email avant envoi est ok, j'ai bien la fenêtre qui s'ouvre. J'ai également l'email qui s'enregistre bien dans l'onglet \"Courriers/Emails\" de la fiche client. En revanche, je ne reçois jamais l'email.</div><div><br></div><div>🟢 Si je fais une facture classique, là aucun soucis je reçois bien ma facture par email</div><div><br></div><div><b>Reproduit sur démo Angélique en 18.37 HF</b></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -52524,7 +52604,7 @@
     ]
   },
   "counts": {
-    "classique": 1025,
+    "classique": 1027,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
