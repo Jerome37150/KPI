@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-15T06:31:51.122Z",
+  "generatedAt": "2026-12-16T02:38:12.579Z",
   "classique": [
+    {
+      "id": "4378db15-623a-81fe-8167-d75fd9582631",
+      "identifiant": "INA-1244",
+      "titre": "Gestion des messages d'erreur",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Desk"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-15T09:16:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Problème rencontré :&nbsp;<div>lorsque un message d'erreur apparait , il n'est visible que quelques secondes uniquement.&nbsp;&nbsp;<img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/a22f79489b1b4c359a7206ab4fed52ec\" alt=\"capture\" style=\"opacity: 1; max-width: 100%;\"></div><div><br></div><div><br></div><div>Il nous faut la même mécanique que dans la version classique&nbsp;</div><div>=&gt; pouvoir copier le message</div><div>=&gt; cliquer sur un bouton spécifique pour le faire disparaître</div><div>=&gt; certains messages entraînent la fermeture du logiciel, d'autres non&nbsp; =&gt; la logique doit rester la même</div>",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Gestion-des-messages-d-erreur-4378db15623a81fe8167d75fd9582631"
+    },
     {
       "id": "4368db15-623a-8131-9c57-fc492d569e15",
       "identifiant": "INA-1243",
@@ -52604,7 +52640,7 @@
     ]
   },
   "counts": {
-    "classique": 1027,
+    "classique": 1028,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
