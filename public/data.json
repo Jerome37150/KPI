@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-16T02:38:12.579Z",
+  "generatedAt": "2026-12-16T13:43:59.382Z",
   "classique": [
+    {
+      "id": "4388db15-623a-81f4-9bc4-d433f598d965",
+      "identifiant": "INA-1245",
+      "titre": "Naxi API : Correction du calcul de prix des promotions de type \"% sur prix de base\"",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-16T10:03:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Une différence de calcul du prix des promotions a été relevée dans les logs de comparaison avec WS_RESA.<div><br><div>Il s'agit du cas de calcul des promotions de type \"% sur prix de base\" (promo-&gt;protyprem = 2).</div><div><br></div><div>On a déjà corrigé le calcul pour les promotions de type \"% sur prix de base + extras\" (promo-&gt;protyprem = 3).</div><div>La correction à appliquer est la même (meilleure gestion des arrondis).</div></div>",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Naxi-API-Correction-du-calcul-de-prix-des-promotions-de-type-sur-prix-de-base-4388db15623a81f49bc4d433f598d965"
+    },
     {
       "id": "4378db15-623a-81fe-8167-d75fd9582631",
       "identifiant": "INA-1244",
@@ -52640,7 +52676,7 @@
     ]
   },
   "counts": {
-    "classique": 1028,
+    "classique": 1029,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
