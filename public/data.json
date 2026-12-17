@@ -1,6 +1,102 @@
 {
-  "generatedAt": "2026-12-17T07:58:04.237Z",
+  "generatedAt": "2026-12-17T14:49:11.857Z",
   "classique": [
+    {
+      "id": "4398db15-623a-816b-a3f0-efe8bcf09ad5",
+      "identifiant": "INA-1250",
+      "titre": "Nouvelle US",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-17T11:27:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Nouvelle-US-4398db15623a816ba3f0efe8bcf09ad5"
+    },
+    {
+      "id": "4398db15-623a-814b-bb6e-cbda8d36c05a",
+      "identifiant": "INA-1249",
+      "titre": "Nouvelle US",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-17T09:33:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Nouvelle-US-4398db15623a814bbb6ecbda8d36c05a"
+    },
+    {
+      "id": "4398db15-623a-81c6-b3d3-c7e29e78d6f5",
+      "identifiant": "INA-1248",
+      "titre": "SQL - Lenteurs sur l'activation de \"Voir les exercices précédents\" depuis fiche client",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-17T09:19:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<div>Des lenteurs sont constatées lorsque :&nbsp;</div><div><br></div><div>1. S'assurer d'être sur une base de données SQL</div><div>2. Ouvrir une fiche client ayant des séjours sur les saisons précédentes.</div><div>3. Se rendre dans l'onglet \"Prestations\"</div><div>4. Cocher la case \"Voir les exercices précédents\" (<i>S'assurer de ne pas être en version groupe mais bien sur une base de données individuelle, cette fonctionnalité n'existe pas en version groupe</i>)</div><div>5. NAXI mouline et met un certain temps avant d'afficher les données.</div><div><br></div><div><b>Reproduit en 19.08 sur la base d'un client en Saas</b></div><div><b><br></b></div><div><i style=\"\">Sur le Saas en question, j'ai récupéré la requête qui semble être à l'origine du soucis, à savoir :&nbsp;</i></div><div><i style=\"\"><br></i></div><div><i style=\"\">SELECT `coucodsoc`,`coucodexe`,`couid`,`counumcli`,`coudate`,`couoper`,`couheure`,`coutype`,`counumcom`,`counumdoc`,`coudocsj`,`couadmail`,`counumtel`,`coudiff`,`coueche`,`couautres`,`coutexte` FROM `courcli` WHERE `coucodsoc`&gt;'2PL' OR `coucodsoc`='2PL' AND (`coucodexe`&gt;'2021' OR `coucodexe`='2021' AND `counumcli`&gt;22634 ) ORDER BY 1 , 2 , 4 , 3 , 5 , 6 , 7 , 8 , 9 , 10 , 12 , 13 , 14 , 15 , 16</i></div><div><br></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/SQL-Lenteurs-sur-l-activation-de-Voir-les-exercices-pr-c-dents-depuis-fiche-client-4398db15623a81c6b3d3c7e29e78d6f5"
+    },
     {
       "id": "4388db15-623a-8105-b95f-f417d0b1c8d0",
       "identifiant": "INA-1247",
@@ -8,7 +104,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Haute",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Inacom"
@@ -23,9 +121,11 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Suite à cette US :&nbsp;<a href=\"https://produits.inaxel.com/?us=3f98db15-623a-812b-81f5-dec0ea97c963\">https://produits.inaxel.com/?us=3f98db15-623a-812b-81f5-dec0ea97c963</a>, nous avions modifié le SIRET et l'adresse postale dans INACOM pour tous les documents (factures, devis...etc.)<div><br></div><div>Après pose de l'exe, tout était ok, puisque l'on voit que les factures éditées par exemple le 23/11 sont correctes :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/f2fe602aa54f41d0a5e500e82832f1c9\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Le 27/11, nous avons déployé un nouvel exe d'INACOM pour des soucis liés à FORCE7 :&nbsp;<a href=\"https://produits.inaxel.com/?us=4178db15-623a-81f0-867e-da51f97ccc46\">https://produits.inaxel.com/?us=4178db15-623a-81f0-867e-da51f97ccc46</a></div><div><br></div><div>Depuis cette date, les factures, devis...etc. sont revenus avec l'ancienne adresse et l'ancien SIRET:&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/9eb586ee2a0b4e149e5a5163a5afb2d7\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
+      "explication": "Suite à cette US - 959&nbsp; :&nbsp;<a href=\"https://produits.inaxel.com/?us=3f98db15-623a-812b-81f5-dec0ea97c963\">https://produits.inaxel.com/?us=3f98db15-623a-812b-81f5-dec0ea97c963</a>, nous avions modifié le SIRET et l'adresse postale dans INACOM pour tous les documents (factures, devis...etc.)<div><br></div><div>Après pose de l'exe, tout était ok, puisque l'on voit que les factures éditées par exemple le 23/11 sont correctes :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/f2fe602aa54f41d0a5e500e82832f1c9\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Le 27/11, nous avons déployé un nouvel exe d'INACOM pour des soucis liés à FORCE7 US-1083 :&nbsp;<a href=\"https://produits.inaxel.com/?us=4178db15-623a-81f0-867e-da51f97ccc46\">https://produits.inaxel.com/?us=4178db15-623a-81f0-867e-da51f97ccc46</a></div><div><br></div><div>Depuis cette date, les factures, devis...etc. sont revenus avec l'ancienne adresse et l'ancien SIRET:&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/9eb586ee2a0b4e149e5a5163a5afb2d7\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -52740,7 +52840,7 @@
     ]
   },
   "counts": {
-    "classique": 1031,
+    "classique": 1034,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
