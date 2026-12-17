@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-17T14:49:11.857Z",
+  "generatedAt": "2026-12-17T19:26:26.115Z",
   "classique": [
+    {
+      "id": "4398db15-623a-814e-b35d-f680e57b02fe",
+      "identifiant": "INA-1251",
+      "titre": "Correction faille PHP 8.2.36/8.3.37",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-17T15:49:00.000Z",
+      "estimBack": 0,
+      "estimFront": 1,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<div>Le 17 décembre 2026, l'équipe de sécurité de PHP a publié une mise à jour corrective d'urgence (versions 8.2.37 et 8.3.38) corrigeant 15 vulnérabilités, dont 5 critiques (affectant notamment mod_php sous Apache, le compilateur JIT d'OPcache et l'encodage mysqlnd) ainsi qu'une faille de saturation de fichiers temporaires sous PHP-FPM (CVE-2024-8928).</div><div><br></div>Bien que nos audits confirment que nos configurations actuelles (absence d'ErrorDocument 400 dynamique, JIT désactivé, encodage UTF-8) ne remplissent pas les prérequis d'exploitation directe, il est nécessaire de déployer ces correctifs afin de maintenir notre niveau de sécurité et de conformité.",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Correction-faille-PHP-8-2-36-8-3-37-4398db15623a814eb35df680e57b02fe"
+    },
     {
       "id": "4398db15-623a-816b-a3f0-efe8bcf09ad5",
       "identifiant": "INA-1250",
@@ -8684,9 +8720,7 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [
-        "DECEMBRE 26"
-      ],
+      "sprintIdeal": [],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -8703,9 +8737,7 @@
       "pointsBlocage": "",
       "explication": "Entant que gérant de camping je souhaite pouvoir paramétrer mon adresse électronique afin d'acheminer automatiquement la facture électronique vers la bonne plateforme de réception et le bon service de l'entreprise.",
       "communication": [],
-      "initialeAjout": [
-        "Ajout en cours"
-      ],
+      "initialeAjout": [],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -52840,7 +52872,7 @@
     ]
   },
   "counts": {
-    "classique": 1034,
+    "classique": 1035,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
