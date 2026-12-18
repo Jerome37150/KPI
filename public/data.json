@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:25:47.095Z",
+  "generatedAt": "2026-12-18T14:09:14.533Z",
   "classique": [
     {
       "id": "4398db15-623a-814e-b35d-f680e57b02fe",
@@ -40,11 +40,13 @@
     {
       "id": "4398db15-623a-816b-a3f0-efe8bcf09ad5",
       "identifiant": "INA-1250",
-      "titre": "Nouvelle US",
+      "titre": "Maj Tomcat 9.0.125",
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -59,24 +61,28 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "La version actuelle de Tomcat est obsolète et ne bénéficie plus du support sécurité. Une montée de version vers Tomcat 9.0.125 est nécessaire pour garantir la conformité et la sécurité de l'application.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Nouvelle-US-4398db15623a816ba3f0efe8bcf09ad5"
+      "url": "https://app.notion.com/p/Maj-Tomcat-9-0-125-4398db15623a816ba3f0efe8bcf09ad5"
     },
     {
       "id": "4398db15-623a-814b-bb6e-cbda8d36c05a",
       "identifiant": "INA-1249",
-      "titre": "Nouvelle US",
+      "titre": "Maj Tomcat 9.1",
       "classification": null,
       "statut": null,
       "priorisation": null,
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "MARS 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -91,15 +97,17 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "",
+      "explication": "Le support de la branche Tomcat 9.0.x prend fin le 31 mars 2027. Une montée de version vers la nouvelle branche Tomcat 9.1.x (supportée jusqu'au 31 décembre 2030) est requise dans le cadre du maintien en condition de sécurité.",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Nouvelle-US-4398db15623a814bbb6ecbda8d36c05a"
+      "url": "https://app.notion.com/p/Maj-Tomcat-9-1-4398db15623a814bbb6ecbda8d36c05a"
     },
     {
       "id": "4398db15-623a-81c6-b3d3-c7e29e78d6f5",
