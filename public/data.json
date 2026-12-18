@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-18T14:09:14.533Z",
+  "generatedAt": "2026-12-18T18:50:39.099Z",
   "classique": [
+    {
+      "id": "43a8db15-623a-81c1-b8c9-d129c75f862b",
+      "identifiant": "INA-1253",
+      "titre": "Migration InterventionAPI en Laravel 13",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-18T16:40:00.000Z",
+      "estimBack": 0,
+      "estimFront": 14,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Migrer vers Laravel 13 est indispensable pour continuer à recevoir les correctifs de sécurité critiques (le support de Laravel 10 ayant pris fin), tout en profitant des gains de performance de PHP 8.5 et d'une structure de code allégée.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Migration-InterventionAPI-en-Laravel-13-43a8db15623a81c1b8c9d129c75f862b"
+    },
+    {
+      "id": "43a8db15-623a-816e-919c-f247ebc983c0",
+      "identifiant": "INA-1252",
+      "titre": "Uniformisation MailRelayAPI",
+      "classification": null,
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-18T16:18:00.000Z",
+      "estimBack": 0,
+      "estimFront": 7,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Aujourd'hui, MailRelayAPI existe déjà en Laravel 13, cependant ce projet n'est pas en prod et ne suit pas les mêmes règles que les autres projets. Il faut donc le mettre à jour.",
+      "communication": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Uniformisation-MailRelayAPI-43a8db15623a816e919cf247ebc983c0"
+    },
     {
       "id": "4398db15-623a-814e-b35d-f680e57b02fe",
       "identifiant": "INA-1251",
@@ -4553,7 +4625,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "DECEMBRE 26"
+        "FEVRIER 27"
       ],
       "fonctions": null,
       "produits": [
@@ -4572,7 +4644,7 @@
       "explication": "<div>Lister tous les produits utilisés par INAXEL<br>Etudier comment récupérer la version de tous les produits</div><div>Regarder comment connecter l'api EOL</div><div>Etudier comment récupérer les failles de sécurité</div><div>Regarde comment envoyer des alertes lors d'une faille de sécurité</div><div>Réutiliser le HTML déjà produit pour le rendu finale de l'étude</div><div><br></div><div>L'objectif de l'US est d'avoir lister toutes les technos via le HTML et d'avoir écrit toutes les US pour mener ce projet à terme.</div>",
       "communication": [],
       "initialeAjout": [
-        "Ajout en cours"
+        "Sprint initiale"
       ],
       "versionInter": "",
       "versionStable": "",
@@ -8409,7 +8481,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "MARS 27"
+        "JANVIER 27"
       ],
       "fonctions": null,
       "produits": [
@@ -8418,14 +8490,14 @@
       "client": "",
       "dateCreation": "2026-10-20T12:45:00.000Z",
       "estimBack": 0,
-      "estimFront": 0,
+      "estimFront": 21,
       "estimPoTest": 0,
       "persBack": [],
       "persFront": [],
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Migrer vers Laravel 13 est indispensable pour continuer à recevoir les correctifs de sécurité critiques (le support de Laravel 10 ayant pris fin), tout en profitant des gains de performance de PHP 8.3 et d'une structure de code allégée.",
+      "explication": "Migrer vers Laravel 13 est indispensable pour continuer à recevoir les correctifs de sécurité critiques (le support de Laravel 10 ayant pris fin), tout en profitant des gains de performance de PHP 8.5 et d'une structure de code allégée.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -8517,7 +8589,7 @@
       "statut": null,
       "priorisation": "Pas urgente",
       "sprintIdeal": [
-        "FEVRIER 27"
+        "JANVIER 27"
       ],
       "fonctions": null,
       "produits": [
@@ -8526,7 +8598,7 @@
       "client": "",
       "dateCreation": "2026-10-20T12:37:00.000Z",
       "estimBack": 0,
-      "estimFront": 0,
+      "estimFront": 14,
       "estimPoTest": 0,
       "persBack": [],
       "persFront": [],
@@ -8553,7 +8625,7 @@
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
-        "MARS 27"
+        "JANVIER 27"
       ],
       "fonctions": null,
       "produits": [
@@ -8562,14 +8634,14 @@
       "client": "",
       "dateCreation": "2026-10-20T12:31:00.000Z",
       "estimBack": 0,
-      "estimFront": 0,
+      "estimFront": 21,
       "estimPoTest": 0,
       "persBack": [],
       "persFront": [],
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Migrer vers Laravel 13 est indispensable pour continuer à recevoir les correctifs de sécurité critiques (le support de Laravel 10 ayant pris fin), tout en profitant des gains de performance de PHP 8.3 et d'une structure de code allégée.",
+      "explication": "Migrer vers Laravel 13 est indispensable pour continuer à recevoir les correctifs de sécurité critiques (le support de Laravel 10 ayant pris fin), tout en profitant des gains de performance de PHP 8.5 et d'une structure de code allégée.",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -11158,7 +11230,7 @@
       "client": "",
       "dateCreation": "2026-10-02T08:40:00.000Z",
       "estimBack": 0,
-      "estimFront": 0,
+      "estimFront": 28,
       "estimPoTest": 0,
       "persBack": [],
       "persFront": [],
@@ -52880,7 +52952,7 @@
     ]
   },
   "counts": {
-    "classique": 1035,
+    "classique": 1037,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
