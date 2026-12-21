@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T03:58:32.350Z",
+  "generatedAt": "2026-12-21T11:28:52.945Z",
   "classique": [
     {
       "id": "43a8db15-623a-81c1-b8c9-d129c75f862b",
       "identifiant": "INA-1253",
       "titre": "Migration InterventionAPI en Laravel 13",
-      "classification": null,
+      "classification": "STACK TECH",
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
@@ -41,7 +41,7 @@
       "id": "43a8db15-623a-816e-919c-f247ebc983c0",
       "identifiant": "INA-1252",
       "titre": "Uniformisation MailRelayAPI",
-      "classification": null,
+      "classification": "STACK TECH",
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
@@ -113,7 +113,7 @@
       "id": "4398db15-623a-816b-a3f0-efe8bcf09ad5",
       "identifiant": "INA-1250",
       "titre": "Maj Tomcat 9.0.125",
-      "classification": null,
+      "classification": "STACK TECH",
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
@@ -188,7 +188,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -205,7 +207,9 @@
       "pointsBlocage": "",
       "explication": "<div>Des lenteurs sont constatées lorsque :&nbsp;</div><div><br></div><div>1. S'assurer d'être sur une base de données SQL</div><div>2. Ouvrir une fiche client ayant des séjours sur les saisons précédentes.</div><div>3. Se rendre dans l'onglet \"Prestations\"</div><div>4. Cocher la case \"Voir les exercices précédents\" (<i>S'assurer de ne pas être en version groupe mais bien sur une base de données individuelle, cette fonctionnalité n'existe pas en version groupe</i>)</div><div>5. NAXI mouline et met un certain temps avant d'afficher les données.</div><div><br></div><div><b>Reproduit en 19.08 sur la base d'un client en Saas</b></div><div><b><br></b></div><div><i style=\"\">Sur le Saas en question, j'ai récupéré la requête qui semble être à l'origine du soucis, à savoir :&nbsp;</i></div><div><i style=\"\"><br></i></div><div><i style=\"\">SELECT `coucodsoc`,`coucodexe`,`couid`,`counumcli`,`coudate`,`couoper`,`couheure`,`coutype`,`counumcom`,`counumdoc`,`coudocsj`,`couadmail`,`counumtel`,`coudiff`,`coueche`,`couautres`,`coutexte` FROM `courcli` WHERE `coucodsoc`&gt;'2PL' OR `coucodsoc`='2PL' AND (`coucodexe`&gt;'2021' OR `coucodexe`='2021' AND `counumcli`&gt;22634 ) ORDER BY 1 , 2 , 4 , 3 , 5 , 6 , 7 , 8 , 9 , 10 , 12 , 13 , 14 , 15 , 16</i></div><div><br></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -256,7 +260,9 @@
       "classification": "DEV avec CC",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "NAXI TOTEM"
@@ -273,7 +279,9 @@
       "pointsBlocage": "",
       "explication": "Jusqu'à maintenant, NAXITOTEM était couplé au TPE IM20 via un port COM.<div><br></div><div>Ce port com est enregistré dans le fichier connexion du répertoire NAXITOTEM sous la balise :&nbsp;<br><br>[TPE]</div><div>NAME=NEPTING</div><div>APP_PATH=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement</div><div>CONFIG=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement\\config.json</div><div>START=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement\\Service_Payement_Nepting_x64.exe</div><div>API_ROOTPATH=C:\\xampp\\htdocs</div><div>API_DOMAIN=127.0.0.1</div><div>API_PORT=80</div><div>API_DIR=API</div><div>URL_WS= nepsa1.nepting.com/nepweb131/trx?wsdl</div><div><b>PORTCOM=COM7</b><br><br>En Septembre, Display Media nous a informé d'un changement de matériel, à savoir désormais, ce sont les TPE IM30 qui sont commercialisés.</div><div><br></div><div>Problème, ces TPE IM30 n'ont plus de PORT COM et fonctionne uniquement avec une IP. Il faut donc que NAXI TOTEM soit capable de communiquer avec le TPE au travers d'une adresse IP.</div><div><br></div><div><br></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -4797,7 +4805,7 @@
       "id": "4248db15-623a-81ef-8ac6-e0f1f7af1996",
       "identifiant": "INA-1119",
       "titre": "Etude sur les factures et licences",
-      "classification": null,
+      "classification": "STACK TECH",
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
@@ -7552,8 +7560,8 @@
     {
       "id": "4098db15-623a-812b-a17d-ec2f0552e628",
       "identifiant": "INA-1042",
-      "titre": "Mail : [Api Open Pro] Nouvelle infrastructure à partir du 23/11/2026 – Exigences TLS à vérifier",
-      "classification": null,
+      "titre": "Open System : Passerelle non fonctionnelle",
+      "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [],
@@ -7571,7 +7579,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "<div>Reçu le 29/10/2026 à 19h12, De :</div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/1d274fb395d44a01bdea4c6adc6a7bfb\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><div><br></div><div>Message :</div><div>Bonjour,</div><div>Vous êtes référencé comme utilisateur de notre API Open Pro (https://api.open-pro.fr).</div><div>À partir du 23 novembre 2026, l'API Open Pro sera hébergée sur une nouvelle infrastructure. Cette migration renforce les exigences de sécurité des connexions HTTPS (TLS).</div><div>Voici les conditions requises sur cette nouvelle infrastructure :</div><div>1. Version de protocole</div><div>- TLS 1.2 minimum (TLS 1.3 supporté)</div><div>- TLS 1.0 et TLS 1.1, ainsi que SSL, ne seront plus acceptés</div><div>2. Suites de chiffrement acceptées en TLS 1.2</div><div>- ECDHE-ECDSA-AES128-GCM-SHA256</div><div>- ECDHE-RSA-AES128-GCM-SHA256</div><div>- ECDHE-ECDSA-AES256-GCM-SHA384</div><div>- ECDHE-RSA-AES256-GCM-SHA384</div><div>- ECDHE-ECDSA-CHACHA20-POLY1305</div><div>- ECDHE-RSA-CHACHA20-POLY1305</div><div>- DHE-RSA-AES128-GCM-SHA256</div><div>- DHE-RSA-AES256-GCM-SHA384</div><div>3. Suites de chiffrement acceptées en TLS 1.3</div><div>- TLS_AES_128_GCM_SHA256</div><div>- TLS_AES_256_GCM_SHA384</div><div>- TLS_CHACHA20_POLY1305_SHA256</div><div><br></div><div>Nous vous invitons à vérifier dès à présent la compatibilité TLS de vos systèmes avec ces conditions, et à faire les éventuels ajustements nécessaires avant le 23 novembre 2026.</div><div><br></div><div>Pour tester vos appels avant la bascule, vous pouvez utiliser l'adresse de test https://api-20261123.open-pro.fr : il suffit de remplacer https://api.open-pro.fr par cette adresse de test dans l'URL que vous utilisez actuellement.</div><div>Cette adresse de test est hébergée sur la nouvelle infrastructure et applique déjà les nouvelles conditions TLS décrites ci-dessus. Elle accède aux mêmes données que votre URL actuelle. Si vos appels fonctionnent sur cette adresse de test, alors ils fonctionneront aussi après la bascule du 23 novembre 2026.</div><div>Attention : cette adresse de test est temporaire et sera supprimée le 23 novembre 2026. Ne l'intégrez pas de façon définitive dans vos applications. Votre URL habituelle (https://api.open-pro.fr) basculera automatiquement sur la nouvelle infrastructure le 23 novembre 2026 : vous n'aurez aucun changement d'URL à faire.</div><div><br></div><div>Merci d'accuser bonne réception et bonne prise en compte de ce message.</div><div>N’hésitez pas à nous contacter pour toute question.</div><div>Cordialement,&nbsp;</div><div>Jean-Michel</div><div><br></div><div>Jean Michel MARTIN</div><div>Responsable de Production</div><div>jm.martin@alliance-reseaux.com</div><div><br></div><div>26 Rue de Saint Exupéry</div><div>73300 Saint Jean de Maurienne</div><div>www.alliance-reseaux.com</div>",
+      "explication": "<div>Reçu le 29/10/2026 à 19h12, De :</div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/1d274fb395d44a01bdea4c6adc6a7bfb\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"><div><br></div><div>Message :</div><div>Bonjour,</div><div>Vous êtes référencé comme utilisateur de notre API Open Pro (https://api.open-pro.fr).</div><div>À partir du 23 novembre 2026, l'API Open Pro sera hébergée sur une nouvelle infrastructure. Cette migration renforce les exigences de sécurité des connexions HTTPS (TLS).</div><div>Voici les conditions requises sur cette nouvelle infrastructure :</div><div>1. Version de protocole</div><div>- TLS 1.2 minimum (TLS 1.3 supporté)</div><div>- TLS 1.0 et TLS 1.1, ainsi que SSL, ne seront plus acceptés</div><div>2. Suites de chiffrement acceptées en TLS 1.2</div><div>- ECDHE-ECDSA-AES128-GCM-SHA256</div><div>- ECDHE-RSA-AES128-GCM-SHA256</div><div>- ECDHE-ECDSA-AES256-GCM-SHA384</div><div>- ECDHE-RSA-AES256-GCM-SHA384</div><div>- ECDHE-ECDSA-CHACHA20-POLY1305</div><div>- ECDHE-RSA-CHACHA20-POLY1305</div><div>- DHE-RSA-AES128-GCM-SHA256</div><div>- DHE-RSA-AES256-GCM-SHA384</div><div>3. Suites de chiffrement acceptées en TLS 1.3</div><div>- TLS_AES_128_GCM_SHA256</div><div>- TLS_AES_256_GCM_SHA384</div><div>- TLS_CHACHA20_POLY1305_SHA256</div><div><br></div><div>Nous vous invitons à vérifier dès à présent la compatibilité TLS de vos systèmes avec ces conditions, et à faire les éventuels ajustements nécessaires avant le 23 novembre 2026.</div><div><br></div><div>Pour tester vos appels avant la bascule, vous pouvez utiliser l'adresse de test https://api-20261123.open-pro.fr : il suffit de remplacer https://api.open-pro.fr par cette adresse de test dans l'URL que vous utilisez actuellement.</div><div>Cette adresse de test est hébergée sur la nouvelle infrastructure et applique déjà les nouvelles conditions TLS décrites ci-dessus. Elle accède aux mêmes données que votre URL actuelle. Si vos appels fonctionnent sur cette adresse de test, alors ils fonctionneront aussi après la bascule du 23 novembre 2026.</div><div>Attention : cette adresse de test est temporaire et sera supprimée le 23 novembre 2026. Ne l'intégrez pas de façon définitive dans vos applications. Votre URL habituelle (https://api.open-pro.fr) basculera automatiquement sur la nouvelle infrastructure le 23 novembre 2026 : vous n'aurez aucun changement d'URL à faire.</div><div><br></div><div>Merci d'accuser bonne réception et bonne prise en compte de ce message.</div><div>N’hésitez pas à nous contacter pour toute question.</div><div>Cordialement,&nbsp;</div><div>Jean-Michel</div><div><br></div><div>Jean Michel MARTIN</div><div>Responsable de Production</div><div>jm.martin@alliance-reseaux.com</div><div><br></div><div>26 Rue de Saint Exupéry</div><div>73300 Saint Jean de Maurienne</div><div>www.alliance-reseaux.com</div><div><br></div><div><b><u>Update du 21/12/2026 :&nbsp; Les résas d'Open System ne redescendent plus dans NAXI / + Message d'erreur à l'ouverture de la passerrelle</u></b></div><div><br></div><div>message d'erreur quand on veut accéder au paramétrage open system dans distributeurs internet</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/44248890010a41bbbe3c2aeeccb8681b\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/ae840082278443678acb753d6660960c\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div>",
       "communication": [],
       "initialeAjout": [],
       "versionInter": "",
@@ -7579,7 +7587,7 @@
       "dateSortieInter": null,
       "dateSortieStable": null,
       "pieceJointe": null,
-      "url": "https://app.notion.com/p/Mail-Api-Open-Pro-Nouvelle-infrastructure-partir-du-23-11-2026-Exigences-TLS-v-rifier-4098db15623a812ba17dec2f0552e628"
+      "url": "https://app.notion.com/p/Open-System-Passerelle-non-fonctionnelle-4098db15623a812ba17dec2f0552e628"
     },
     {
       "id": "4088db15-623a-8119-bedd-c7c26d32ffdb",
