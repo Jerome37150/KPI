@@ -1,6 +1,214 @@
 {
-  "generatedAt": "2026-12-21T11:28:52.945Z",
+  "generatedAt": "2026-12-21T20:22:26.075Z",
   "classique": [
+    {
+      "id": "43d8db15-623a-81cb-9248-d126558e887a",
+      "identifiant": "INA-1259",
+      "titre": "Mettre en place un système permettant de détecter les attaques éventuelles",
+      "classification": "STACK TECH",
+      "statut": null,
+      "priorisation": null,
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-21T15:54:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Mettre-en-place-un-syst-me-permettant-de-d-tecter-les-attaques-ventuelles-43d8db15623a81cb9248d126558e887a"
+    },
+    {
+      "id": "43d8db15-623a-8136-ada1-df91f0aed6db",
+      "identifiant": "INA-1258",
+      "titre": "Changer le token des partenaires qui se connectent à NAXIAPI",
+      "classification": "STACK TECH",
+      "statut": null,
+      "priorisation": "Haute",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-21T15:52:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Changer-le-token-des-partenaires-qui-se-connectent-NAXIAPI-43d8db15623a8136ada1df91f0aed6db"
+    },
+    {
+      "id": "43d8db15-623a-814f-9f7c-e20e9e9899e0",
+      "identifiant": "INA-1257",
+      "titre": "Changer le token de NAXIAPI + Mise en place d'un système de filtre",
+      "classification": "STACK TECH",
+      "statut": null,
+      "priorisation": "Haute",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-21T15:46:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Suite à l'attaque du 18.12.2026, il faut changer le token de NAXIAPI sur l'ensemble de nos produits et mettre en place un système (très) temporaire le temps de la diffusion des versions pour nos différents produits.",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Changer-le-token-de-NAXIAPI-Mise-en-place-d-un-syst-me-de-filtre-43d8db15623a814f9f7ce20e9e9899e0"
+    },
+    {
+      "id": "43d8db15-623a-8191-a9f1-c36efd551c86",
+      "identifiant": "INA-1256",
+      "titre": "Changer le token de NAXIAPI dans toutes les applications",
+      "classification": null,
+      "statut": null,
+      "priorisation": "Haute",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-21T15:40:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Suite à l'attaque du 18.12.2026, il faut changer le token de NAXIAPI dans toutes nos applications.",
+      "communication": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Changer-le-token-de-NAXIAPI-dans-toutes-les-applications-43d8db15623a8191a9f1c36efd551c86"
+    },
+    {
+      "id": "43d8db15-623a-8135-af4a-e210363f4fcd",
+      "identifiant": "INA-1255",
+      "titre": "PAYLINE : Caution - Paramétrage des contrats",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-21T15:06:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<div>Suite à la saison, d'importants dysfonctionnements ont été remontés concernant les prises de caution réalisées via PAYLINE et PAYZEN ou via le TPE VIRTUEL. Ces paiements reposent sur le protocole ERT20 en mode MOTO (Mail Order / Telephone Order), qui n'est aujourd'hui plus recommandé par la Banque de France.</div><div>Les établissements bancaires bloquent progressivement ce type de transaction sur demande de la Banque de France. Il est désormais fortement recommandé d'utiliser des contrat ERT24 qui incluent une authentification forte 3DS.</div><div><br></div><div><b>Le but va donc être de ne plus utiliser de contrat ERT20 dans le cadre des demandes de caution mais uniquement des contrat ERT24 avec option PLBS</b></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/PAYLINE-Caution-Param-trage-des-contrats-43d8db15623a8135af4ae210363f4fcd"
+    },
+    {
+      "id": "43d8db15-623a-81c3-b489-e661953cc989",
+      "identifiant": "INA-1254",
+      "titre": "Relevé taxe de séjour erroné en SQL si abattement taxe de séjour",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Moyenne",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-21T12:57:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Le relevé taxe de séjour est faux lorsque :&nbsp;<div><br></div><div>1. S'assurer d'être sur une base de données en SQL (non reproduit en HF).</div><div>2. Se rendre dans le menu Paramètres &gt; Tarifs &gt; Onglet Promo : s'assurer d'avoir une remise de type Abattement taxe de séjour de paramétré :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/776f25844bfd49cf9594639a1441537d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div>3. Sur une fiche client, créer un séjour en s'assurant de mettre un nombre de personne pour déclencher la taxe de séjour.</div><div>4. Sur ce même séjour, rajouter une ligne de remise \"Abattement taxe de séjour\"</div><div>5. Facturer le séjour</div><div>6. Se rendre ensuite dans le menu Gestion &gt; Relevé taxe de séjour&nbsp;</div><div>7. Saisir les dates de facture en fonction de la date de la facture éditée ci dessus.</div><div><br></div><div>Résultats :&nbsp;</div><div><br></div><div>Si on choisit \"Cumul/jour\", aucun soucis, NAXI calcule correctement le montant total des taxes de séjour :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/c705c34f6a424bf59b397fb2b8bf7425\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>En revanche, si on coche \"Détail par facture\", l'abattement de la taxe de séjour est à 0.00€ alors qu'il devrait être à -1.32 dans mon exemple :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/f4f78dfb4bef472bad64369151e5eb4e\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>En HF, le détail par jour est bien correct :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/60e56f3c3a744fdd81eeb89c71c301a8\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b>Reproduit sur démo Angélique en SQL en 19.09</b></div><div><b>Non reproduit en démo HF en 19.09</b></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Relev-taxe-de-s-jour-erron-en-SQL-si-abattement-taxe-de-s-jour-43d8db15623a81c3b489e661953cc989"
+    },
     {
       "id": "43a8db15-623a-81c1-b8c9-d129c75f862b",
       "identifiant": "INA-1253",
@@ -77,7 +285,7 @@
       "id": "4398db15-623a-814e-b35d-f680e57b02fe",
       "identifiant": "INA-1251",
       "titre": "Correction faille PHP 8.2.36/8.3.37",
-      "classification": null,
+      "classification": "STACK TECH",
       "statut": null,
       "priorisation": null,
       "sprintIdeal": [
@@ -277,7 +485,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Jusqu'à maintenant, NAXITOTEM était couplé au TPE IM20 via un port COM.<div><br></div><div>Ce port com est enregistré dans le fichier connexion du répertoire NAXITOTEM sous la balise :&nbsp;<br><br>[TPE]</div><div>NAME=NEPTING</div><div>APP_PATH=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement</div><div>CONFIG=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement\\config.json</div><div>START=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement\\Service_Payement_Nepting_x64.exe</div><div>API_ROOTPATH=C:\\xampp\\htdocs</div><div>API_DOMAIN=127.0.0.1</div><div>API_PORT=80</div><div>API_DIR=API</div><div>URL_WS= nepsa1.nepting.com/nepweb131/trx?wsdl</div><div><b>PORTCOM=COM7</b><br><br>En Septembre, Display Media nous a informé d'un changement de matériel, à savoir désormais, ce sont les TPE IM30 qui sont commercialisés.</div><div><br></div><div>Problème, ces TPE IM30 n'ont plus de PORT COM et fonctionne uniquement avec une IP. Il faut donc que NAXI TOTEM soit capable de communiquer avec le TPE au travers d'une adresse IP.</div><div><br></div><div><br></div>",
+      "explication": "Jusqu'à maintenant, NAXITOTEM était couplé au TPE IM20 via un port COM.<div><br></div><div>Ce port com est enregistré dans le fichier connexion du répertoire NAXITOTEM sous la balise :&nbsp;<br><br>[TPE]</div><div>NAME=NEPTING</div><div>APP_PATH=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement</div><div>CONFIG=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement\\config.json</div><div>START=C:\\DISPLAYMEDIA\\NEPTING\\Service_Paiement\\Service_Payement_Nepting_x64.exe</div><div>API_ROOTPATH=C:\\xampp\\htdocs</div><div>API_DOMAIN=127.0.0.1</div><div>API_PORT=80</div><div>API_DIR=API</div><div>URL_WS= nepsa1.nepting.com/nepweb131/trx?wsdl</div><div><b>PORTCOM=COM7</b><br><br>En Septembre, Display Media nous a informé d'un changement de matériel, à savoir désormais, ce sont les TPE IM30 qui sont commercialisés.</div><div><br></div><div>Problème, ces TPE IM30 n'ont plus de PORT COM et fonctionne uniquement avec une IP. Il faut donc que NAXI TOTEM soit capable de communiquer avec le TPE au travers d'une adresse IP.</div><div><br></div><div>En cas de difficulté, vous pouvez contacter Anthony AUVINET (dsa@displaymedia.fr).</div><div><br></div><div><br></div>",
       "communication": [],
       "initialeAjout": [
         "Sprint initiale"
@@ -365,7 +573,7 @@
       "id": "4368db15-623a-8131-9c57-fc492d569e15",
       "identifiant": "INA-1243",
       "titre": "Correction CVEs critique Apache",
-      "classification": null,
+      "classification": "STACK TECH",
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
@@ -2733,7 +2941,7 @@
       "id": "42b8db15-623a-81c1-8ace-ec0b84ab2419",
       "identifiant": "INA-1177",
       "titre": "Lenteurs sur Activation des plaques d'immatriculation depuis exercice précédent",
-      "classification": null,
+      "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
@@ -4701,7 +4909,7 @@
       "id": "4248db15-623a-81e7-a307-d9bb19c7734a",
       "identifiant": "INA-1122",
       "titre": "Remplacement de WS Resa par NAXI API dans WS NAXI TO",
-      "classification": null,
+      "classification": "STACK TECH",
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
@@ -52960,7 +53168,7 @@
     ]
   },
   "counts": {
-    "classique": 1037,
+    "classique": 1043,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
