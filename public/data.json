@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:15:15.116Z",
+  "generatedAt": "2026-12-22T08:54:10.719Z",
   "classique": [
     {
       "id": "43d8db15-623a-81cb-9248-d126558e887a",
@@ -97,7 +97,7 @@
       "persPoTest": [],
       "pointAvancement": 0,
       "pointsBlocage": "",
-      "explication": "Suite à l'attaque du 18.12.2026, il faut changer le token de NAXIAPI sur l'ensemble de nos produits et mettre en place un système (très) temporaire le temps de la diffusion des versions pour nos différents produits.",
+      "explication": "Suite à l'attaque du 18.12.2026, il faut changer le token de NAXIAPI sur l'ensemble de nos produits et mettre en place un système (très) temporaire le temps de la diffusion des versions pour nos différents produits.<div><br></div><div>Il faut aussi ajouter le filtre dans SynchroApi</div>",
       "communication": [],
       "initialeAjout": [
         "Ajout en cours"
@@ -149,7 +149,7 @@
       "id": "43d8db15-623a-8135-af4a-e210363f4fcd",
       "identifiant": "INA-1255",
       "titre": "PAYLINE : Caution - Paramétrage des contrats",
-      "classification": "DEV sans CC",
+      "classification": null,
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [],
