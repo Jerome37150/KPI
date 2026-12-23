@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-23T07:51:39.488Z",
+  "generatedAt": "2026-12-23T15:17:40.091Z",
   "classique": [
+    {
+      "id": "43f8db15-623a-81b8-8b44-d834e09c2915",
+      "identifiant": "INA-1269",
+      "titre": "Ajout du conteneur Google Tag Manager",
+      "classification": "DEV sans CC",
+      "statut": null,
+      "priorisation": "Pas urgente",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Réservation"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-23T08:37:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "Bonjour,<div><br></div><div>Nous sommes l'agence Premiere.Page et nous gérons les campagnes Google Ads de plusieurs campings équipés de votre moteur de réservation, dont le Camping Bois Soleil (compte boissoleil).</div><div><br></div><div>Comme nous le faisons déjà avec Ctoutvert et Thelis, nous utilisons un conteneur Google Tag Manager commun à tous nos campings clients, posé sur leur moteur de réservation. Le suivi de leurs sites reste dans un conteneur séparé.</div><div><br></div><div>Pourriez-vous ajouter ce conteneur, GTM-PFHQ3TWS, sur toutes les pages du moteur pour le compte boissoleil, de la recherche jusqu'à la page de confirmation ? Il s'ajoute aux balises déjà en place, sans rien remplacer. Voici le code à placer juste après l'ouverture du &lt;head&gt; :</div><div><br></div><div>&lt;script async src=\"https://www.google.com/url?q=https://www.googletagmanager.com/gtm.js?id%3DGTM-PFHQ3TWS&amp;source=gmail&amp;ust=1797916968786000&amp;sa=E\"&gt;&lt;/script&gt;</div><div>&lt;script&gt;</div><div>window.dataLayer = window.dataLayer || [];</div><div>function gtag(){dataLayer.push(arguments);}</div><div>gtag('js', new Date());</div><div>&lt;/script&gt;</div><div><br></div><div>Enfin, auriez-vous une documentation sur les informations disponibles pendant la réservation, ou sur le dataLayer du moteur ?</div><div><br></div><div>Merci d'avance pour votre aide,</div><div><br></div><div>Maxime</div><div>--</div><div><br></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Ajout-du-conteneur-Google-Tag-Manager-43f8db15623a81b88b44d834e09c2915"
+    },
     {
       "id": "43f8db15-623a-8106-9e88-ea9274379dd6",
       "identifiant": "INA-1268",
@@ -168,7 +200,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -185,7 +219,9 @@
       "pointsBlocage": "",
       "explication": "<div>L'un de nos clients nous a signalé un problème d'affichage du copyright sur les emails auto générés par l'espace client.</div><div><br></div><div>Cette erreur d'affichage a suscité des craintes au niveau de ses clients qui ont douté de la légitimité de ses emails.</div><div><br></div><div>Il faudrait donc corriger l'affichage du copyright pour éviter tout soupçon.</div><div><br></div><div>Ces emails sont générés dès lors que l'on valide une option, un devis, un paiement, une caution...etc sur l'espace client.</div><div><br></div><div>Testé sur démo Angélique sur deux boites emails différentes :&nbsp;</div><div><br></div><div>-&gt; Boîte outlook :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/3a19a51558ac4c0b8d74e0f9b340b9d5\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>-&gt; Boîte Gmail :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/994683c7e1f841378f1a0cdbb9fbafba\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>Le fichier mht est erroné également :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/b4c5868e861746068f4b9ea0b167a63a\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div><div><br></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -476,7 +512,9 @@
       "classification": "BUG OPERATIONNEL",
       "statut": null,
       "priorisation": "Moyenne",
-      "sprintIdeal": [],
+      "sprintIdeal": [
+        "JANVIER 27"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -493,7 +531,9 @@
       "pointsBlocage": "",
       "explication": "Le relevé taxe de séjour est faux lorsque :&nbsp;<div><br></div><div>1. S'assurer d'être sur une base de données en SQL (non reproduit en HF).</div><div>2. Se rendre dans le menu Paramètres &gt; Tarifs &gt; Onglet Promo : s'assurer d'avoir une remise de type Abattement taxe de séjour de paramétré :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/776f25844bfd49cf9594639a1441537d\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div>3. Sur une fiche client, créer un séjour en s'assurant de mettre un nombre de personne pour déclencher la taxe de séjour.</div><div>4. Sur ce même séjour, rajouter une ligne de remise \"Abattement taxe de séjour\"</div><div>5. Facturer le séjour</div><div>6. Se rendre ensuite dans le menu Gestion &gt; Relevé taxe de séjour&nbsp;</div><div>7. Saisir les dates de facture en fonction de la date de la facture éditée ci dessus.</div><div><br></div><div>Résultats :&nbsp;</div><div><br></div><div>Si on choisit \"Cumul/jour\", aucun soucis, NAXI calcule correctement le montant total des taxes de séjour :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/c705c34f6a424bf59b397fb2b8bf7425\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>En revanche, si on coche \"Détail par facture\", l'abattement de la taxe de séjour est à 0.00€ alors qu'il devrait être à -1.32 dans mon exemple :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/f4f78dfb4bef472bad64369151e5eb4e\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div>En HF, le détail par jour est bien correct :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/60e56f3c3a744fdd81eeb89c71c301a8\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b>Reproduit sur démo Angélique en SQL en 19.09</b></div><div><b>Non reproduit en démo HF en 19.09</b></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Sprint initiale"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
@@ -507,7 +547,7 @@
       "titre": "Migration InterventionAPI en Laravel 13",
       "classification": "STACK TECH",
       "statut": null,
-      "priorisation": null,
+      "priorisation": "Pas urgente",
       "sprintIdeal": [
         "JANVIER 27"
       ],
@@ -543,7 +583,7 @@
       "titre": "Uniformisation MailRelayAPI",
       "classification": "STACK TECH",
       "statut": null,
-      "priorisation": null,
+      "priorisation": "Pas urgente",
       "sprintIdeal": [
         "JANVIER 27"
       ],
@@ -5307,7 +5347,7 @@
       "titre": "Etude sur les factures et licences",
       "classification": "STACK TECH",
       "statut": null,
-      "priorisation": null,
+      "priorisation": "Pas urgente",
       "sprintIdeal": [
         "JANVIER 27"
       ],
@@ -8987,7 +9027,7 @@
       "titre": "Migration PartnerAPI en Laravel 13",
       "classification": "STACK TECH",
       "statut": null,
-      "priorisation": null,
+      "priorisation": "Pas urgente",
       "sprintIdeal": [
         "JANVIER 27"
       ],
@@ -9131,7 +9171,7 @@
       "titre": "Migration NomadPremiumAPI en Laravel 13",
       "classification": "STACK TECH",
       "statut": null,
-      "priorisation": null,
+      "priorisation": "Pas urgente",
       "sprintIdeal": [
         "JANVIER 27"
       ],
@@ -11727,7 +11767,7 @@
       "titre": "Migration UserAccountAPI en Laravel 13",
       "classification": "STACK TECH",
       "statut": null,
-      "priorisation": "Moyenne",
+      "priorisation": "Pas urgente",
       "sprintIdeal": [
         "JANVIER 27"
       ],
@@ -32224,7 +32264,7 @@
       "statut": null,
       "priorisation": "Moyenne",
       "sprintIdeal": [
-        "JANVIER 27"
+        "FEVRIER 27"
       ],
       "fonctions": null,
       "produits": [
@@ -53460,7 +53500,7 @@
     ]
   },
   "counts": {
-    "classique": 1052,
+    "classique": 1053,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
