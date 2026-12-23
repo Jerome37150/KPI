@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-23T01:44:04.065Z",
+  "generatedAt": "2026-12-23T07:51:39.488Z",
   "classique": [
+    {
+      "id": "43f8db15-623a-8106-9e88-ea9274379dd6",
+      "identifiant": "INA-1268",
+      "titre": "Suppression impossible des pièces jointes aux emails dans les préférences courriers",
+      "classification": "BUG OPERATIONNEL",
+      "statut": null,
+      "priorisation": "Pas urgente",
+      "sprintIdeal": [],
+      "fonctions": null,
+      "produits": [
+        "Naxi Gestion PMS"
+      ],
+      "client": "",
+      "dateCreation": "2026-12-23T07:30:00.000Z",
+      "estimBack": 0,
+      "estimFront": 0,
+      "estimPoTest": 0,
+      "persBack": [],
+      "persFront": [],
+      "persPoTest": [],
+      "pointAvancement": 0,
+      "pointsBlocage": "",
+      "explication": "<div><div>Impossible de supprimer une pièce jointe lorsque :&nbsp;</div></div><div><br></div><div>1. Se rendre dans le menu Paramètres &gt; Courriers / Emails</div><div>2. Dans l'onglet \"Préférences\", se positionner dans l'onglet \"Emails\".</div><div>3.&nbsp; Ajouter un email dans le tableau du bas, dans la partie \"Lié à la catégorie de séjour\".</div><div>4. Sur ce mail, ajouter une pièce jointe :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/eeb91d4f79b5469db51660231c5c133b\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div>5. Valider le paramétrage.</div><div>6. Si on réouvre ensuite les paramétrages et que l'on souhaite supprimer la pièce jointe, le clic sur la croix ne génère aucune action. Il est donc impossible de supprimer la pièce jointe :&nbsp;</div><div><img src=\"https://inaxel-arbitrage.inaxel-produits.workers.dev/img/7c562b171fb54471bd77f21cc17980eb\" style=\"opacity: 1; max-width: 100%;\" alt=\"capture\"></div><div><br></div><div><b>Reproduit sur démo Angélique en version 19.09 HF</b></div><div>Non reproduit en revanche si je me positionne sur l'onglet \"Courriers\"&nbsp;</div><div><br></div>",
+      "communication": [],
+      "initialeAjout": [],
+      "versionInter": "",
+      "versionStable": "",
+      "dateSortieInter": null,
+      "dateSortieStable": null,
+      "pieceJointe": null,
+      "url": "https://app.notion.com/p/Suppression-impossible-des-pi-ces-jointes-aux-emails-dans-les-pr-f-rences-courriers-43f8db15623a81069e88ea9274379dd6"
+    },
     {
       "id": "43e8db15-623a-818b-9a4c-c50da0663e0c",
       "identifiant": "INA-1267",
@@ -53428,7 +53460,7 @@
     ]
   },
   "counts": {
-    "classique": 1051,
+    "classique": 1052,
     "topline": 57,
     "suiviLundi": 190,
     "equipe": 19,
