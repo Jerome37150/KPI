@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:03:39.433Z",
+  "generatedAt": "2026-12-28T17:41:27.082Z",
   "classique": [
     {
       "id": "4408db15-623a-8117-ac6c-f822d38bd918",
@@ -39,8 +39,10 @@
       "titre": "Message d'erreur lors du traitement des clients en doublons",
       "classification": "BUG OPERATIONNEL",
       "statut": null,
-      "priorisation": null,
-      "sprintIdeal": [],
+      "priorisation": "Moyenne",
+      "sprintIdeal": [
+        "DECEMBRE 26"
+      ],
       "fonctions": null,
       "produits": [
         "Naxi Gestion PMS"
@@ -57,7 +59,9 @@
       "pointsBlocage": "",
       "explication": "Depuis passage en 19.10, un message d'erreur apparaît lorsque l'on souhaite traiter les clients en doublons :&nbsp;<div><br></div><div>1. S'assurer d'être en version 19.10 (HF ou SQL)&nbsp;</div><div>2. Se rendre dans le menu Administration &gt; Traitement des clients en doublons</div><div>3. Sélectionner des filtres puis lancer la rechercher à l'aide de la loupe bleue</div><div>4. La recherche s'affiche : double cliquer sur l'un des noms / NAXI affiche alors l'erreur ci dessous :&nbsp;</div><div><br></div><div><i>2026-12-24 08:50:37. Fonction : Global exception</i></div><div><i>2026-12-24 08:50:37. Paramètre 1 : Appel WL :</i></div><div><i>Traitement de 'Déclarations globales de traite_doublons' (traite_doublons), ligne 15</i></div><div><i><br></i></div><div><i>Que s'est-il passé ?</i></div><div><i>L'objet de type &lt;NaxiGestionCore.Manager.Customer.AccountMerge.NaxiGestionCore+Manager+Customer+AccountMerge+CustomerAccountMergeManager&gt; (assemblage &lt;C:\\Users\\Denis SALOMON\\Documents\\Repositories\\gds\\Shared\\CSharp\\dll\\NaxiGestionCore.dll&gt;) n'a pas pu être créé</i></div><div><i><br></i></div><div><i>Code erreur : 200005</i></div><div><i>Niveau : erreur fatale</i></div><div><i><br></i></div><div><i>Module : wd260net4.dll (01F260101d - 26.0.264.0)</i></div><div><i>Informations supplémentaires :</i></div><div><i>EIT_PILEWL :</i></div><div><i>Déclarations globales de traite_doublons (traite_doublons), ligne 15</i></div><div><i>Clic sur BT_modif (clients_doublons.BT_modif), ligne 28</i></div><div><i>EIT_DATEHEURE : 24/12/2026 08:50:37</i></div><div><i>EIT_TYPE_WDFILE : &lt;2&gt;</i></div><div><i>EIT_IDCODE : &lt;0&gt;</i></div><div><i>2026-12-24 08:50:37. Paramètre 2 :&nbsp;</i></div><div><i>-------------------------------------------------------------------</i></div><div><br></div><div><b>Reproduit sur démo Angélique en HF 19.10 + Chez CIELA en SQL 19.10&nbsp;</b></div><div><b>Non reproduit sur le camping LA LONE en SQL version 19.09</b></div>",
       "communication": [],
-      "initialeAjout": [],
+      "initialeAjout": [
+        "Ajout en cours"
+      ],
       "versionInter": "",
       "versionStable": "",
       "dateSortieInter": null,
